@@ -1,0 +1,51 @@
+{
+  "brand": "Future Step Global Edu Services",
+  "contact": {
+    "phone": "",
+    "email": "",
+    "whatsapp": ""
+  },
+  "courses": [
+    "Engineering",
+    "Medical",
+    "Dental",
+    "Nursing",
+    "Allied Health Science",
+    "Pharmacy",
+    "Arts & Science",
+    "Management",
+    "Law",
+    "Agriculture",
+    "Veterinary",
+    "Architecture",
+    "Aviation",
+    "Marine",
+    "Hotel Management"
+  ],
+  "searchCourses": [
+    "MBBS",
+    "BDS",
+    "B.E. CSE",
+    "Nursing",
+    "Law",
+    "MBA",
+    "Aviation",
+    "Engineering",
+    "Medical",
+    "Dental",
+    "Allied Health Science",
+    "Pharmacy",
+    "Arts & Science",
+    "Management",
+    "Agriculture",
+    "Veterinary",
+    "Architecture",
+    "Marine",
+    "Hotel Management"
+  ],
+  "destinations": [
+    { "name": "Tamil Nadu", "collegeCount": null },
+    { "name": "Puducherry", "collegeCount": null },
+    { "name": "Bengaluru", "collegeCount": null }
+  ]
+}

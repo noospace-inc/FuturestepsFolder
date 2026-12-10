@@ -1,0 +1,5 @@
+import type { Metadata } from "next";
+import { LegalDocument } from "@/components/legal-document";
+import { seoMetadata } from "@/data/seo";
+export const metadata: Metadata = seoMetadata("Terms & Conditions", "Draft terms and conditions template for Future Step Global Edu Services. Legal review and client details are required before publication.");
+export default function TermsPage() { return <LegalDocument title="Terms & Conditions"><section id="legal-1"><h2>Overview</h2><p>[DRAFT — REVIEW BY CLIENT’S LEGAL ADVISOR] These terms are a template for review. Confirm the contracting organisation, intended users and services covered before publication.</p></section><section id="legal-2"><h2>Information and use</h2><p>REPLACE — client counsel to define website use, advisory scope, third-party links, accuracy and update process, intellectual property, liability, governing law, dispute process and termination terms. College, fee and admission details must be confirmed against current sources.</p></section><section id="legal-3"><h2>Contact</h2><p>REPLACE — insert the client-approved business address and contact email.</p></section></LegalDocument>; }

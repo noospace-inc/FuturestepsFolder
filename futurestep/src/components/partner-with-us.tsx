@@ -1,0 +1,49 @@
+"use client";
+
+import { ArrowUpRightIcon, ArrowRightIcon } from "@/components/icons";
+import { useState, type FormEvent } from "react";
+
+const audiences = [
+  { name: "Educational Consultants", who: "Consultants who advise students and families about education options. [CONFIRM WITH CLIENT]", offers: ["[CONFIRM WITH CLIENT] Approved course and college information", "[CONFIRM WITH CLIENT] Partner communication process", "[CONFIRM WITH CLIENT] Referral and follow-up terms"], steps: ["Register your interest", "Discuss the proposed scope [CONFIRM WITH CLIENT]", "Confirm a partner process in writing [CONFIRM WITH CLIENT]"] },
+  { name: "College Representatives", who: "Representatives authorised to share college information. [CONFIRM WITH CLIENT]", offers: ["[CONFIRM WITH CLIENT] College information review", "[CONFIRM WITH CLIENT] Enquiry coordination process", "[CONFIRM WITH CLIENT] Approved partner materials"], steps: ["Register your organisation", "Share authorised college details [CONFIRM WITH CLIENT]", "Agree how enquiries are handled [CONFIRM WITH CLIENT]"] },
+  { name: "Freelancers", who: "Independent professionals interested in education referrals. [CONFIRM WITH CLIENT]", offers: ["[CONFIRM WITH CLIENT] Partner onboarding details", "[CONFIRM WITH CLIENT] Referral terms", "[CONFIRM WITH CLIENT] Contact and support process"], steps: ["Register as an individual", "Discuss eligibility and terms [CONFIRM WITH CLIENT]", "Proceed after written agreement [CONFIRM WITH CLIENT]"] },
+  { name: "Referral Partners", who: "People or organisations who may refer students to an education consultancy. [CONFIRM WITH CLIENT]", offers: ["[CONFIRM WITH CLIENT] Referral process", "[CONFIRM WITH CLIENT] Enquiry status updates", "[CONFIRM WITH CLIENT] Any applicable referral terms"], steps: ["Register your interest", "Review and agree referral terms [CONFIRM WITH CLIENT]", "Refer students using the approved process [CONFIRM WITH CLIENT]"] },
+];
+
+type PartnerType = (typeof audiences)[number]["name"];
+
+export function PartnerAudiences() {
+  const [active, setActive] = useState<PartnerType>(audiences[0].name);
+  const [partnerType, setPartnerType] = useState<PartnerType>(audiences[0].name);
+  const selected = audiences.find((item) => item.name === active) ?? audiences[0];
+  const register = () => {
+    setPartnerType(active);
+    const behavior: ScrollBehavior = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+    document.getElementById("partner-registration")?.scrollIntoView({ behavior, block: "start" });
+  };
+  return <>
+    <section className="partner-audience-section"><div className="container"><div className="partner-audience-layout"><nav className="partner-audience-tabs" role="tablist" aria-label="Partner audiences">{audiences.map((item) => <button key={item.name} id={`partner-tab-${audiences.indexOf(item)}`} role="tab" aria-selected={active === item.name} aria-controls="partner-audience-panel" onClick={() => setActive(item.name)}>{item.name}<span aria-hidden="true"><ArrowRightIcon /></span></button>)}</nav><div className="partner-audience-panel" role="tabpanel" id="partner-audience-panel" aria-labelledby={`partner-tab-${audiences.findIndex((item) => item.name === active)}`}><p className="eyebrow">Partner audience</p><h2 className="display">{selected.name}</h2><div className="partner-panel-content"><section><h3>Who it is for</h3><p>{selected.who}</p></section><section><h3>What we offer</h3><ul className="partner-offer-list">{selected.offers.map((offer) => <li key={offer}>{offer}</li>)}</ul></section><section><h3>How it works</h3><ol className="partner-steps">{selected.steps.map((step, index) => <li key={step}><span>{String(index + 1).padStart(2, "0")}</span>{step}</li>)}</ol></section></div><button className="button button-primary" onClick={register}>Register as partner <span aria-hidden="true"><ArrowUpRightIcon /></span></button></div></div></div></section>
+    <section className="partner-benefits section-warm"><div className="container"><p className="eyebrow">Partner benefits</p><div className="partner-benefit-row">{["Partner referral process", "Partner support model", "Partner resources"].map((benefit) => <div key={benefit}><strong>REPLACE</strong><span>{benefit} [CONFIRM WITH CLIENT]</span></div>)}</div></div></section>
+    <PartnerRegistrationForm partnerType={partnerType} onPartnerTypeChange={setPartnerType} />
+  </>;
+}
+
+function PartnerRegistrationForm({ partnerType, onPartnerTypeChange }: { partnerType: PartnerType; onPartnerTypeChange: (value: PartnerType) => void }) {
+  const [status, setStatus] = useState("");
+  async function submit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    setStatus("Sending registration…");
+    const form = event.currentTarget;
+    try {
+      const response = await fetch("/api/partner-registration", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(Object.fromEntries(new FormData(form).entries())) });
+      const result = await response.json();
+      if (response.ok) { window.location.assign("/thank-you/partner"); return; }
+      setStatus(result.error ?? "Please review the form and try again.");
+    } catch { setStatus("Unable to send right now. Please try again."); }
+  }
+
+  return <section className="partner-registration" id="partner-registration"><div className="container partner-registration-grid"><div><p className="eyebrow">Partner registration</p><h2 className="display">Start a conversation.</h2><p>Share your details to register interest. Partner terms and benefits need client approval before publication. [CONFIRM WITH CLIENT]</p></div><form className="partner-form" onSubmit={submit}>
+    <div className="partner-form-grid"><label className="field"><span>Name *</span><input name="name" required autoComplete="name" /></label><label className="field"><span>Organisation</span><input name="organisation" autoComplete="organization" /></label><label className="field"><span>Partner type *</span><select name="partnerType" required value={partnerType} onChange={(event) => onPartnerTypeChange(event.target.value as PartnerType)}>{audiences.map((item) => <option key={item.name}>{item.name}</option>)}</select></label><label className="field"><span>City *</span><input name="city" required autoComplete="address-level2" /></label><label className="field"><span>State *</span><input name="state" required autoComplete="address-level1" /></label><label className="field"><span>Phone *</span><input name="phone" type="tel" required autoComplete="tel" /></label><label className="field"><span>Email *</span><input name="email" type="email" required autoComplete="email" /></label><label className="field"><span>Experience (years)</span><input name="experience" type="number" min="0" step="1" inputMode="numeric" /></label><label className="field partner-message"><span>Message</span><textarea name="message" rows={4} /></label><div className="honeypot" aria-hidden="true"><label htmlFor="partner-website">Leave this field blank</label><input id="partner-website" name="website" tabIndex={-1} autoComplete="off" /></div></div>
+    <button className="button button-primary" type="submit">Submit registration <span aria-hidden="true"><ArrowUpRightIcon /></span></button><p className="partner-form-status" role="status" aria-live="polite">{status}</p>
+  </form></div></section>;
+}

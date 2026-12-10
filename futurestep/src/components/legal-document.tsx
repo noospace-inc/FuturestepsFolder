@@ -1,0 +1,5 @@
+import type { ReactNode } from "react";
+import { Breadcrumb } from "@/components/foundation";
+export function LegalDocument({ title, children }: { title: string; children: ReactNode }) {
+  return <><section className="guide-hero"><div className="container"><Breadcrumb items={[{ label: "Home", href: "/" }, { label: title }]} /><p className="eyebrow">Policy template</p><h1 className="display">{title}</h1><p className="guide-intro">Last updated: REPLACE — confirm date. This template must be reviewed and approved by the client’s legal advisor before publication.</p></div></section><section className="guide-section"><div className="container legal-layout"><nav className="legal-toc" aria-label="On this page"><p className="eyebrow">On this page</p><ol>{["Overview", "Information and use", "Contact", "Review note"].map((item, index) => <li key={item}><a href={`#legal-${index + 1}`}>{item}</a></li>)}</ol></nav><article className="legal-copy">{children}<section id="legal-4"><h2>Review note</h2><p>This is draft template text. The client’s legal advisor must review and replace it before publication.</p></section></article></div></section></>;
+}

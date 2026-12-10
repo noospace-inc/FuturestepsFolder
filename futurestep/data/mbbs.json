@@ -1,0 +1,11 @@
+{
+  "sourceStatus": "Awaiting the requirement PDF, pages 3-7",
+  "recordFields": ["id", "name", "city", "state", "category", "counselling", "type", "region"],
+  "clientNotes": [
+    "Tamil Nadu groups in the brief: Government Medical Colleges - TN Medical Selection (37); Private Medical Colleges - TN Medical Selection (27); Deemed Universities - MCC Counselling (13). College names and order still require the PDF.",
+    "Puducherry groups in the brief: Government / Central Institutions (3); Private Medical Colleges as listed in the PDF. The private list has three groups with numbering restarting at 1; merge them into one Private list and preserve source order.",
+    "Bengaluru notes in the brief: Private Medical Colleges - KEA (12 plus the extra colleges listed after); JSS Medical College, Mysuru - Deemed (MCC). Place records in the PDF's order after transcription.",
+    "The workspace does not contain the requirement PDF, so no college names have been added."
+  ],
+  "records": []
+}
