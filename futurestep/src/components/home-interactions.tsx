@@ -7,7 +7,7 @@ import siteData from "@/data/site.json";
 
 const heroSlides = [
   { before: "Your Future Step Starts", accent: "Here", after: "", eyebrow: "Admissions 2027-28", next: "Explore your course options", image: "/images/campus-placeholder.webp", alt: "Representative photo placeholder: students walking across a university campus", replace: "REPLACE: students on a college campus" },
-  { before: "100+", accent: "colleges", after: "across South India", eyebrow: "MBBS / BDS / Engineering / Nursing", next: "Free counselling for students & parents", image: "/images/library-placeholder.webp", alt: "Representative photo placeholder: students working together", replace: "REPLACE: students exploring college options" },
+  { before: "200+", accent: "colleges", after: "across South India", eyebrow: "MBBS / BDS / Engineering / Nursing", next: "Free counselling for students & parents", image: "/images/library-placeholder.webp", alt: "Representative photo placeholder: students working together", replace: "REPLACE: students exploring college options" },
   { before: "Free", accent: "counselling", after: "for students & parents", eyebrow: "Clear guidance, one step at a time", next: "Education loan guidance", image: "/images/campus-placeholder.webp", alt: "Representative photo placeholder: students sharing a conversation outdoors", replace: "REPLACE: student and parent counselling" },
   { before: "Education loan", accent: "guidance", after: "", eyebrow: "Plan your next step with confidence", next: "Your Future Step Starts Here", image: "/images/library-placeholder.webp", alt: "Representative photo placeholder: healthcare students in a clinical learning environment", replace: "REPLACE: students planning their education" },
 ];
@@ -18,13 +18,11 @@ const courseAlias: Record<string, string> = { MBBS: "Medical", BDS: "Dental", "B
 export function HomeHero() {
   const [current, setCurrent] = useState(0);
   const [hovered, setHovered] = useState(false);
-  const [manuallyPaused, setManuallyPaused] = useState(false);
-  const isPaused = hovered || manuallyPaused;
   useEffect(() => {
-    if (isPaused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const timer = window.setInterval(() => setCurrent((value) => (value + 1) % heroSlides.length), 6200);
+    if (hovered || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const timer = window.setInterval(() => setCurrent((value) => (value + 1) % heroSlides.length), 3500);
     return () => window.clearInterval(timer);
-  }, [isPaused]);
+  }, [hovered]);
   const slide = heroSlides[current];
   const move = (offset: number) => setCurrent((value) => (value + offset + heroSlides.length) % heroSlides.length);
   return <section className="home-hero" aria-label="Future Step highlights" onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)}>
@@ -32,7 +30,7 @@ export function HomeHero() {
     <svg className="hero-circuit" viewBox="0 0 360 700" preserveAspectRatio="xMinYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" strokeWidth="1"><path d="M0 78H72V154H184V228H318M0 214H42V274H132V347H264V422H360M0 428H76V480H185V552H300M0 604H108V633H255M72 154V89H179V36H292M132 347H61V398H0M184 228V174H249V112H360" /><path d="M312 218h8v8h-8zM258 343h8v8h-8zM294 548h8v8h-8zM284 32h8v8h-8zM176 150h8v8h-8z" /></g></svg>
     <div className="container hero-content">
       <div className="hero-copy" key={slide.before}><p className="hero-eyebrow">{slide.eyebrow}</p><h1 className="display">{slide.before} <span>{slide.accent}</span>{slide.after && ` ${slide.after}`}</h1><p className="hero-caption">Education guidance for students and families across Tamil Nadu, Puducherry and Bengaluru.</p><div className="hero-ctas"><a href="#enquiry" className="button button-primary">Talk to a counsellor <span aria-hidden="true"><ArrowUpRightIcon /></span></a><a href="#courses" className="hero-secondary">Explore courses <span aria-hidden="true"><ArrowRightIcon /></span></a></div></div>
-      <div className="hero-bottom"><span className="hero-replace" role="img" aria-label={slide.alt}>{slide.replace}</span><div className="hero-next"><span>Up next</span><strong>{slide.next}</strong></div><div className="hero-controls"><span className="hero-counter"><b>{String(current + 1).padStart(2, "0")}</b> / 04</span><button aria-label="Previous slide" onClick={() => move(-1)}><ArrowLeftIcon /></button><button aria-label="Next slide" onClick={() => move(1)}><ArrowRightIcon /></button><button className="hero-pause" aria-label={manuallyPaused ? "Resume carousel" : "Pause carousel"} onClick={() => setManuallyPaused(!manuallyPaused)}>{manuallyPaused ? "Play" : "Pause"}</button></div></div>
+      <div className="hero-bottom"><span className="hero-replace" role="img" aria-label={slide.alt}>{slide.replace}</span><div className="hero-next"><span>Up next</span><strong>{slide.next}</strong></div><div className="hero-controls"><span className="hero-counter"><b>{String(current + 1).padStart(2, "0")}</b> / 04</span><button aria-label="Previous slide" onClick={() => move(-1)}><ArrowLeftIcon /></button><button aria-label="Next slide" onClick={() => move(1)}><ArrowRightIcon /></button></div></div>
     </div>
   </section>;
 }
@@ -47,9 +45,30 @@ export function StudySearch() {
     document.getElementById("courses")?.scrollIntoView({ behavior, block: "start" });
   };
   const onSubmit = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); search(); };
-  return <section className="study-search container" aria-label="Search courses">
-    <form className="search-form" onSubmit={onSubmit}><h2 className="display">What do you want to study?</h2><label className="search-select"><span>Course</span><select value={course} onChange={(event) => setCourse(event.target.value)}><option value="">All courses</option>{siteData.searchCourses.map((item) => <option key={item}>{item}</option>)}</select></label><label className="search-select"><span>State</span><select value={state} onChange={(event) => setState(event.target.value)}><option value="">Any destination</option>{siteData.destinations.map((item) => <option key={item.name}>{item.name}</option>)}</select></label><button className="button button-primary" type="submit">Search <span aria-hidden="true"><ArrowRightIcon /></span></button></form>
-    <div className="popular-searches"><span>Popular searches</span><div>{popular.map((item) => <button key={item} onClick={() => { setCourse(item); search(item); }}>{item}<span aria-hidden="true"><ArrowUpRightIcon /></span></button>)}</div></div>
+  return <section className="study-search" aria-label="Search courses">
+    <div className="container">
+      <form className="search-form" onSubmit={onSubmit}><h2 className="display">What do you want to study?</h2><label className="search-select"><span>Course</span><select value={course} onChange={(event) => setCourse(event.target.value)}><option value="">All courses</option>{siteData.searchCourses.map((item) => <option key={item}>{item}</option>)}</select></label><label className="search-select"><span>State</span><select value={state} onChange={(event) => setState(event.target.value)}><option value="">Any destination</option>{siteData.destinations.map((item) => <option key={item.name}>{item.name}</option>)}</select></label><button className="button button-primary" type="submit">Search <span aria-hidden="true"><ArrowRightIcon /></span></button></form>
+    </div>
+    <div className="popular-searches">
+      <div className="container popular-searches-inner">
+        <span className="popular-searches-label">Popular courses</span>
+        <div className="popular-marquee-wrap">
+          <div className="popular-marquee-track">
+            {[...popular, ...popular].map((item, index) => (
+              <button
+                key={`${item}-${index}`}
+                aria-hidden={index >= popular.length || undefined}
+                tabIndex={index >= popular.length ? -1 : undefined}
+                onClick={() => { setCourse(item); search(item); }}
+              >
+                {item}
+                <span aria-hidden="true"><ArrowUpRightIcon /></span>
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
   </section>;
 }
 
