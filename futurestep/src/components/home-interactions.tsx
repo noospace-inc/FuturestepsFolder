@@ -3,6 +3,7 @@
 import { ArrowUpRightIcon, ArrowRightIcon, ArrowLeftIcon } from "@/components/icons";
 import { useEffect, useState, type FormEvent } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import siteData from "@/data/site.json";
 
 const heroSlides = [
@@ -13,6 +14,16 @@ const heroSlides = [
 ];
 
 const popular = ["MBBS", "BDS", "B.E. CSE", "Nursing", "Law", "MBA", "Aviation"];
+const popularAreas = [
+  { name: "Tamil Nadu", href: "/study-in-india/tamil-nadu" },
+  { name: "Puducherry", href: "/study-in-india/puducherry" },
+  { name: "Bengaluru", href: "/study-in-india/karnataka-bengaluru" },
+  { name: "Chennai", href: "/study-in-india/tamil-nadu" },
+  { name: "Coimbatore", href: "/study-in-india/tamil-nadu" },
+  { name: "Salem", href: "/study-in-india/tamil-nadu" },
+  { name: "Trichy", href: "/study-in-india/tamil-nadu" },
+  { name: "Mysuru", href: "/study-in-india/karnataka-bengaluru" },
+];
 const courseAlias: Record<string, string> = { MBBS: "Medical", BDS: "Dental", "B.E. CSE": "Engineering", MBA: "Management" };
 
 export function HomeHero() {
@@ -64,6 +75,26 @@ export function StudySearch() {
                 {item}
                 <span aria-hidden="true"><ArrowUpRightIcon /></span>
               </button>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+    <div className="popular-areas">
+      <div className="container popular-searches-inner">
+        <span className="popular-areas-label">Popular areas</span>
+        <div className="popular-marquee-wrap">
+          <div className="popular-marquee-track popular-marquee-reverse">
+            {[...popularAreas, ...popularAreas].map((area, index) => (
+              <Link
+                key={`${area.name}-${index}`}
+                href={area.href}
+                aria-hidden={index >= popularAreas.length || undefined}
+                tabIndex={index >= popularAreas.length ? -1 : undefined}
+              >
+                {area.name}
+                <span aria-hidden="true"><ArrowUpRightIcon /></span>
+              </Link>
             ))}
           </div>
         </div>
