@@ -3,7 +3,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { Accordion, AdmissionTimeline, DataTable, EnquiryForm, SectionHeader, StatRow } from "@/components/foundation";
-import { CourseScroller, HomeHero, StudySearch, TestimonialCarousel } from "@/components/home-interactions";
+import { AnimatedHero } from "@/components/animated-hero";
+import { HomeAnimatedWatermark } from "@/components/home-watermark";
+import { CourseScroller, StudySearch, TestimonialCarousel } from "@/components/home-interactions";
 import siteData from "@/data/site.json";
 import blogPosts from "@data/blog-posts.json";
 import { seoMetadata } from "@/data/seo";
@@ -66,10 +68,8 @@ const logoRows = [
 
 export default function HomePage() {
   return <>
-    <div className="home-watermark" aria-hidden="true">
-      <Image src="/images/logo-emblem.png" alt="" width={1024} height={961} sizes="(max-width: 640px) 85vw, 680px" quality={75} />
-    </div>
-    <HomeHero />
+    <HomeAnimatedWatermark />
+    <AnimatedHero />
     <StudySearch />
 
     <section className="home-about home-section" id="about">

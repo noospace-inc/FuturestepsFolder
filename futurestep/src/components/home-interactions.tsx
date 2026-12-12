@@ -46,6 +46,13 @@ export function HomeHero() {
   </section>;
 }
 
+const levelOptions = [
+  { value: "", label: "All levels" },
+  { value: "Undergraduate", label: "Undergraduate" },
+  { value: "Postgraduate", label: "Postgraduate" },
+  { value: "Diploma", label: "Diploma" },
+];
+
 const stateOptions = [
   { value: "", label: "Any destination" },
   ...siteData.destinations.map((item) => ({ value: item.name, label: item.name })),
@@ -53,17 +60,22 @@ const stateOptions = [
 
 export function StudySearch() {
   const [course, setCourse] = useState("");
+  const [level, setLevel] = useState("");
   const [state, setState] = useState("");
-  const [dropdownOpen, setDropdownOpen] = useState(false);
-  const dropdownRef = useRef<HTMLDivElement>(null);
+  const [openMenu, setOpenMenu] = useState<"level" | "state" | null>(null);
+  const levelRef = useRef<HTMLDivElement>(null);
+  const stateRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (!dropdownOpen) return;
+    if (!openMenu) return;
     const onPointerDown = (event: MouseEvent) => {
-      if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) setDropdownOpen(false);
+      const target = event.target as Node;
+      if (!levelRef.current?.contains(target) && !stateRef.current?.contains(target)) {
+        setOpenMenu(null);
+      }
     };
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setDropdownOpen(false);
+      if (event.key === "Escape") setOpenMenu(null);
     };
     document.addEventListener("mousedown", onPointerDown);
     document.addEventListener("keydown", onKeyDown);
@@ -71,17 +83,18 @@ export function StudySearch() {
       document.removeEventListener("mousedown", onPointerDown);
       document.removeEventListener("keydown", onKeyDown);
     };
-  }, [dropdownOpen]);
+  }, [openMenu]);
 
-  const search = (nextCourse = course, nextState = state) => {
+  const search = (nextCourse = course, nextState = state, nextLevel = level) => {
     const trimmed = nextCourse.trim();
     const aliasMatch = Object.entries(courseAlias).find(([key]) => key.toLowerCase() === trimmed.toLowerCase())?.[1];
     const resolvedCourse = aliasMatch ?? trimmed;
-    window.dispatchEvent(new CustomEvent("futurestep-course-search", { detail: { course: resolvedCourse, state: nextState } }));
+    window.dispatchEvent(new CustomEvent("futurestep-course-search", { detail: { course: resolvedCourse, state: nextState, level: nextLevel } }));
     const behavior: ScrollBehavior = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
     document.getElementById("courses")?.scrollIntoView({ behavior, block: "start" });
   };
-  const onSubmit = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); setDropdownOpen(false); search(); };
+  const onSubmit = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); setOpenMenu(null); search(); };
+  const selectedLevelLabel = levelOptions.find((option) => option.value === level)?.label ?? "All levels";
   const selectedStateLabel = stateOptions.find((option) => option.value === state)?.label ?? "Any destination";
 
   return <section className="study-search" aria-label="Search courses">
@@ -101,21 +114,56 @@ export function StudySearch() {
           </span>
         </label>
         <div className="search-divider" aria-hidden="true" />
-        <div className="search-dropdown" ref={dropdownRef}>
+        <div className="search-dropdown" ref={levelRef}>
           <button
             type="button"
             className="search-dropdown-trigger"
             aria-haspopup="listbox"
-            aria-expanded={dropdownOpen}
-            onClick={() => setDropdownOpen((open) => !open)}
+            aria-expanded={openMenu === "level"}
+            onClick={() => setOpenMenu((current) => (current === "level" ? null : "level"))}
+          >
+            <span>
+              <span className="search-field-label">Level</span>
+              <strong className="search-dropdown-value">{selectedLevelLabel}</strong>
+            </span>
+            <span className={`search-dropdown-chevron${openMenu === "level" ? " is-open" : ""}`} aria-hidden="true"><ChevronDownIcon /></span>
+          </button>
+          {openMenu === "level" && (
+            <ul className="search-dropdown-menu" role="listbox" aria-label="Select study level">
+              {levelOptions.map((option) => {
+                const selected = option.value === level;
+                return (
+                  <li key={option.label} role="option" aria-selected={selected}>
+                    <button
+                      type="button"
+                      className={selected ? "is-selected" : undefined}
+                      onClick={() => { setLevel(option.value); setOpenMenu(null); }}
+                    >
+                      <span>{option.label}</span>
+                      {selected && <CheckIcon aria-hidden="true" />}
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </div>
+        <div className="search-divider" aria-hidden="true" />
+        <div className="search-dropdown" ref={stateRef}>
+          <button
+            type="button"
+            className="search-dropdown-trigger"
+            aria-haspopup="listbox"
+            aria-expanded={openMenu === "state"}
+            onClick={() => setOpenMenu((current) => (current === "state" ? null : "state"))}
           >
             <span>
               <span className="search-field-label">State</span>
               <strong className="search-dropdown-value">{selectedStateLabel}</strong>
             </span>
-            <span className={`search-dropdown-chevron${dropdownOpen ? " is-open" : ""}`} aria-hidden="true"><ChevronDownIcon /></span>
+            <span className={`search-dropdown-chevron${openMenu === "state" ? " is-open" : ""}`} aria-hidden="true"><ChevronDownIcon /></span>
           </button>
-          {dropdownOpen && (
+          {openMenu === "state" && (
             <ul className="search-dropdown-menu" role="listbox" aria-label="Select destination">
               {stateOptions.map((option) => {
                 const selected = option.value === state;
@@ -124,7 +172,7 @@ export function StudySearch() {
                     <button
                       type="button"
                       className={selected ? "is-selected" : undefined}
-                      onClick={() => { setState(option.value); setDropdownOpen(false); }}
+                      onClick={() => { setState(option.value); setOpenMenu(null); }}
                     >
                       <span>{option.label}</span>
                       {selected && <CheckIcon aria-hidden="true" />}
@@ -184,14 +232,20 @@ export function StudySearch() {
 export function CourseScroller() {
   const [filter, setFilter] = useState("");
   const [destination, setDestination] = useState("");
+  const [level, setLevel] = useState("");
   useEffect(() => {
-    const onSearch = (event: Event) => { const detail = (event as CustomEvent<{ course: string; state: string }>).detail; setFilter(detail.course); setDestination(detail.state); };
+    const onSearch = (event: Event) => {
+      const detail = (event as CustomEvent<{ course: string; state: string; level?: string }>).detail;
+      setFilter(detail.course);
+      setDestination(detail.state);
+      setLevel(detail.level ?? "");
+    };
     window.addEventListener("futurestep-course-search", onSearch);
     return () => window.removeEventListener("futurestep-course-search", onSearch);
   }, []);
   const visibleCourses = siteData.courses.filter((item) => !filter || item.toLowerCase().includes(filter.toLowerCase()));
   return <>
-    {destination && <p className="course-result-note">Course selection: {filter || "all courses"} · Preferred destination: {destination}. Ask our counsellors to confirm current college availability.</p>}
+    {(destination || level) && <p className="course-result-note">Course selection: {filter || "all courses"}{level ? ` · Level: ${level}` : ""}{destination ? ` · Preferred destination: ${destination}` : ""}. Ask our counsellors to confirm current college availability.</p>}
     <div className="course-scroller" id="course-list" aria-label="Course areas">
       {visibleCourses.length ? visibleCourses.map((course, index) => { return <a className="course-tile" href="#enquiry" key={course}><Image src="/images/campus-placeholder.webp" alt="" fill sizes="(max-width: 640px) 78vw, (max-width: 1100px) 36vw, 285px" quality={60} loading="lazy" /><span className="tile-replace" aria-hidden="true">REPLACE PHOTO</span><span className="tile-number" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span><strong>{course}</strong><span className="tile-arrow" aria-hidden="true"><ArrowUpRightIcon /></span></a>; }) : <p className="course-empty">No exact course tile for this search. Contact us and we’ll help you find the right option.</p>}
     </div>
