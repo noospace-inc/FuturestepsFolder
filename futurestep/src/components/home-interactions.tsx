@@ -1,7 +1,7 @@
 "use client";
 
-import { ArrowUpRightIcon, ArrowRightIcon, ArrowLeftIcon } from "@/components/icons";
-import { useEffect, useState, type FormEvent } from "react";
+import { ArrowUpRightIcon, ArrowRightIcon, ArrowLeftIcon, ChevronDownIcon, CheckIcon, SearchIcon } from "@/components/icons";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import siteData from "@/data/site.json";
@@ -46,19 +46,97 @@ export function HomeHero() {
   </section>;
 }
 
+const stateOptions = [
+  { value: "", label: "Any destination" },
+  ...siteData.destinations.map((item) => ({ value: item.name, label: item.name })),
+];
+
 export function StudySearch() {
   const [course, setCourse] = useState("");
   const [state, setState] = useState("");
-  const search = (nextCourse = course) => {
-    const resolvedCourse = courseAlias[nextCourse] ?? nextCourse;
-    window.dispatchEvent(new CustomEvent("futurestep-course-search", { detail: { course: resolvedCourse, state } }));
+  const [dropdownOpen, setDropdownOpen] = useState(false);
+  const dropdownRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!dropdownOpen) return;
+    const onPointerDown = (event: MouseEvent) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(event.target as Node)) setDropdownOpen(false);
+    };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setDropdownOpen(false);
+    };
+    document.addEventListener("mousedown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("mousedown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [dropdownOpen]);
+
+  const search = (nextCourse = course, nextState = state) => {
+    const trimmed = nextCourse.trim();
+    const aliasMatch = Object.entries(courseAlias).find(([key]) => key.toLowerCase() === trimmed.toLowerCase())?.[1];
+    const resolvedCourse = aliasMatch ?? trimmed;
+    window.dispatchEvent(new CustomEvent("futurestep-course-search", { detail: { course: resolvedCourse, state: nextState } }));
     const behavior: ScrollBehavior = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
     document.getElementById("courses")?.scrollIntoView({ behavior, block: "start" });
   };
-  const onSubmit = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); search(); };
+  const onSubmit = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); setDropdownOpen(false); search(); };
+  const selectedStateLabel = stateOptions.find((option) => option.value === state)?.label ?? "Any destination";
+
   return <section className="study-search" aria-label="Search courses">
     <div className="container">
-      <form className="search-form" onSubmit={onSubmit}><h2 className="display">What do you want to study?</h2><label className="search-select"><span>Course</span><select value={course} onChange={(event) => setCourse(event.target.value)}><option value="">All courses</option>{siteData.searchCourses.map((item) => <option key={item}>{item}</option>)}</select></label><label className="search-select"><span>State</span><select value={state} onChange={(event) => setState(event.target.value)}><option value="">Any destination</option>{siteData.destinations.map((item) => <option key={item.name}>{item.name}</option>)}</select></label><button className="button button-primary" type="submit">Search <span aria-hidden="true"><ArrowRightIcon /></span></button></form>
+      <form className="search-bar-shell" onSubmit={onSubmit}>
+        <label className="search-input-group">
+          <span className="search-input-icon" aria-hidden="true"><SearchIcon /></span>
+          <span className="search-input-copy">
+            <span className="search-field-label">What do you want to study?</span>
+            <input
+              type="text"
+              value={course}
+              onChange={(event) => setCourse(event.target.value)}
+              placeholder='Try "MBBS", "B.E. CSE", "Nursing" or "Law"'
+              aria-label="What do you want to study?"
+            />
+          </span>
+        </label>
+        <div className="search-divider" aria-hidden="true" />
+        <div className="search-dropdown" ref={dropdownRef}>
+          <button
+            type="button"
+            className="search-dropdown-trigger"
+            aria-haspopup="listbox"
+            aria-expanded={dropdownOpen}
+            onClick={() => setDropdownOpen((open) => !open)}
+          >
+            <span>
+              <span className="search-field-label">State</span>
+              <strong className="search-dropdown-value">{selectedStateLabel}</strong>
+            </span>
+            <span className={`search-dropdown-chevron${dropdownOpen ? " is-open" : ""}`} aria-hidden="true"><ChevronDownIcon /></span>
+          </button>
+          {dropdownOpen && (
+            <ul className="search-dropdown-menu" role="listbox" aria-label="Select destination">
+              {stateOptions.map((option) => {
+                const selected = option.value === state;
+                return (
+                  <li key={option.label} role="option" aria-selected={selected}>
+                    <button
+                      type="button"
+                      className={selected ? "is-selected" : undefined}
+                      onClick={() => { setState(option.value); setDropdownOpen(false); }}
+                    >
+                      <span>{option.label}</span>
+                      {selected && <CheckIcon aria-hidden="true" />}
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </div>
+        <button className="button button-primary search-submit-btn" type="submit">Search <span aria-hidden="true"><ArrowRightIcon /></span></button>
+      </form>
     </div>
     <div className="popular-searches">
       <div className="container popular-searches-inner">
@@ -111,7 +189,7 @@ export function CourseScroller() {
     window.addEventListener("futurestep-course-search", onSearch);
     return () => window.removeEventListener("futurestep-course-search", onSearch);
   }, []);
-  const visibleCourses = siteData.courses.filter((item) => !filter || item.toLowerCase() === filter.toLowerCase());
+  const visibleCourses = siteData.courses.filter((item) => !filter || item.toLowerCase().includes(filter.toLowerCase()));
   return <>
     {destination && <p className="course-result-note">Course selection: {filter || "all courses"} · Preferred destination: {destination}. Ask our counsellors to confirm current college availability.</p>}
     <div className="course-scroller" id="course-list" aria-label="Course areas">
