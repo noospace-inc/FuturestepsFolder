@@ -1,30 +1,39 @@
 "use client";
 
-import { ArrowUpRightIcon, ArrowRightIcon, ArrowLeftIcon } from "@/components/icons";
-import { useEffect, useState, type FormEvent } from "react";
+import { ArrowUpRightIcon, ArrowRightIcon, ArrowLeftIcon, ChevronDownIcon, CheckIcon, SearchIcon } from "@/components/icons";
+import { useEffect, useRef, useState, type FormEvent } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import siteData from "@/data/site.json";
 
 const heroSlides = [
   { before: "Your Future Step Starts", accent: "Here", after: "", eyebrow: "Admissions 2027-28", next: "Explore your course options", image: "/images/campus-placeholder.webp", alt: "Representative photo placeholder: students walking across a university campus", replace: "REPLACE: students on a college campus" },
-  { before: "100+", accent: "colleges", after: "across South India", eyebrow: "MBBS / BDS / Engineering / Nursing", next: "Free counselling for students & parents", image: "/images/library-placeholder.webp", alt: "Representative photo placeholder: students working together", replace: "REPLACE: students exploring college options" },
+  { before: "200+", accent: "colleges", after: "across South India", eyebrow: "MBBS / BDS / Engineering / Nursing", next: "Free counselling for students & parents", image: "/images/library-placeholder.webp", alt: "Representative photo placeholder: students working together", replace: "REPLACE: students exploring college options" },
   { before: "Free", accent: "counselling", after: "for students & parents", eyebrow: "Clear guidance, one step at a time", next: "Education loan guidance", image: "/images/campus-placeholder.webp", alt: "Representative photo placeholder: students sharing a conversation outdoors", replace: "REPLACE: student and parent counselling" },
   { before: "Education loan", accent: "guidance", after: "", eyebrow: "Plan your next step with confidence", next: "Your Future Step Starts Here", image: "/images/library-placeholder.webp", alt: "Representative photo placeholder: healthcare students in a clinical learning environment", replace: "REPLACE: students planning their education" },
 ];
 
 const popular = ["MBBS", "BDS", "B.E. CSE", "Nursing", "Law", "MBA", "Aviation"];
+const popularAreas = [
+  { name: "Tamil Nadu", href: "/study-in-india/tamil-nadu" },
+  { name: "Puducherry", href: "/study-in-india/puducherry" },
+  { name: "Bengaluru", href: "/study-in-india/karnataka-bengaluru" },
+  { name: "Chennai", href: "/study-in-india/tamil-nadu" },
+  { name: "Coimbatore", href: "/study-in-india/tamil-nadu" },
+  { name: "Salem", href: "/study-in-india/tamil-nadu" },
+  { name: "Trichy", href: "/study-in-india/tamil-nadu" },
+  { name: "Mysuru", href: "/study-in-india/karnataka-bengaluru" },
+];
 const courseAlias: Record<string, string> = { MBBS: "Medical", BDS: "Dental", "B.E. CSE": "Engineering", MBA: "Management" };
 
 export function HomeHero() {
   const [current, setCurrent] = useState(0);
   const [hovered, setHovered] = useState(false);
-  const [manuallyPaused, setManuallyPaused] = useState(false);
-  const isPaused = hovered || manuallyPaused;
   useEffect(() => {
-    if (isPaused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const timer = window.setInterval(() => setCurrent((value) => (value + 1) % heroSlides.length), 6200);
+    if (hovered || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const timer = window.setInterval(() => setCurrent((value) => (value + 1) % heroSlides.length), 3500);
     return () => window.clearInterval(timer);
-  }, [isPaused]);
+  }, [hovered]);
   const slide = heroSlides[current];
   const move = (offset: number) => setCurrent((value) => (value + offset + heroSlides.length) % heroSlides.length);
   return <section className="home-hero" aria-label="Future Step highlights" onMouseEnter={() => setHovered(true)} onMouseLeave={() => setHovered(false)}>
@@ -32,38 +41,211 @@ export function HomeHero() {
     <svg className="hero-circuit" viewBox="0 0 360 700" preserveAspectRatio="xMinYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" strokeWidth="1"><path d="M0 78H72V154H184V228H318M0 214H42V274H132V347H264V422H360M0 428H76V480H185V552H300M0 604H108V633H255M72 154V89H179V36H292M132 347H61V398H0M184 228V174H249V112H360" /><path d="M312 218h8v8h-8zM258 343h8v8h-8zM294 548h8v8h-8zM284 32h8v8h-8zM176 150h8v8h-8z" /></g></svg>
     <div className="container hero-content">
       <div className="hero-copy" key={slide.before}><p className="hero-eyebrow">{slide.eyebrow}</p><h1 className="display">{slide.before} <span>{slide.accent}</span>{slide.after && ` ${slide.after}`}</h1><p className="hero-caption">Education guidance for students and families across Tamil Nadu, Puducherry and Bengaluru.</p><div className="hero-ctas"><a href="#enquiry" className="button button-primary">Talk to a counsellor <span aria-hidden="true"><ArrowUpRightIcon /></span></a><a href="#courses" className="hero-secondary">Explore courses <span aria-hidden="true"><ArrowRightIcon /></span></a></div></div>
-      <div className="hero-bottom"><span className="hero-replace" role="img" aria-label={slide.alt}>{slide.replace}</span><div className="hero-next"><span>Up next</span><strong>{slide.next}</strong></div><div className="hero-controls"><span className="hero-counter"><b>{String(current + 1).padStart(2, "0")}</b> / 04</span><button aria-label="Previous slide" onClick={() => move(-1)}><ArrowLeftIcon /></button><button aria-label="Next slide" onClick={() => move(1)}><ArrowRightIcon /></button><button className="hero-pause" aria-label={manuallyPaused ? "Resume carousel" : "Pause carousel"} onClick={() => setManuallyPaused(!manuallyPaused)}>{manuallyPaused ? "Play" : "Pause"}</button></div></div>
+      <div className="hero-bottom"><span className="hero-replace" role="img" aria-label={slide.alt}>{slide.replace}</span><div className="hero-next"><span>Up next</span><strong>{slide.next}</strong></div><div className="hero-controls"><span className="hero-counter"><b>{String(current + 1).padStart(2, "0")}</b> / 04</span><button aria-label="Previous slide" onClick={() => move(-1)}><ArrowLeftIcon /></button><button aria-label="Next slide" onClick={() => move(1)}><ArrowRightIcon /></button></div></div>
     </div>
   </section>;
 }
 
+const levelOptions = [
+  { value: "", label: "All levels" },
+  { value: "Undergraduate", label: "Undergraduate" },
+  { value: "Postgraduate", label: "Postgraduate" },
+  { value: "Diploma", label: "Diploma" },
+];
+
+const stateOptions = [
+  { value: "", label: "Any destination" },
+  ...siteData.destinations.map((item) => ({ value: item.name, label: item.name })),
+];
+
 export function StudySearch() {
   const [course, setCourse] = useState("");
+  const [level, setLevel] = useState("");
   const [state, setState] = useState("");
-  const search = (nextCourse = course) => {
-    const resolvedCourse = courseAlias[nextCourse] ?? nextCourse;
-    window.dispatchEvent(new CustomEvent("futurestep-course-search", { detail: { course: resolvedCourse, state } }));
+  const [openMenu, setOpenMenu] = useState<"level" | "state" | null>(null);
+  const levelRef = useRef<HTMLDivElement>(null);
+  const stateRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!openMenu) return;
+    const onPointerDown = (event: MouseEvent) => {
+      const target = event.target as Node;
+      if (!levelRef.current?.contains(target) && !stateRef.current?.contains(target)) {
+        setOpenMenu(null);
+      }
+    };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpenMenu(null);
+    };
+    document.addEventListener("mousedown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("mousedown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [openMenu]);
+
+  const search = (nextCourse = course, nextState = state, nextLevel = level) => {
+    const trimmed = nextCourse.trim();
+    const aliasMatch = Object.entries(courseAlias).find(([key]) => key.toLowerCase() === trimmed.toLowerCase())?.[1];
+    const resolvedCourse = aliasMatch ?? trimmed;
+    window.dispatchEvent(new CustomEvent("futurestep-course-search", { detail: { course: resolvedCourse, state: nextState, level: nextLevel } }));
     const behavior: ScrollBehavior = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
     document.getElementById("courses")?.scrollIntoView({ behavior, block: "start" });
   };
-  const onSubmit = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); search(); };
-  return <section className="study-search container" aria-label="Search courses">
-    <form className="search-form" onSubmit={onSubmit}><h2 className="display">What do you want to study?</h2><label className="search-select"><span>Course</span><select value={course} onChange={(event) => setCourse(event.target.value)}><option value="">All courses</option>{siteData.searchCourses.map((item) => <option key={item}>{item}</option>)}</select></label><label className="search-select"><span>State</span><select value={state} onChange={(event) => setState(event.target.value)}><option value="">Any destination</option>{siteData.destinations.map((item) => <option key={item.name}>{item.name}</option>)}</select></label><button className="button button-primary" type="submit">Search <span aria-hidden="true"><ArrowRightIcon /></span></button></form>
-    <div className="popular-searches"><span>Popular searches</span><div>{popular.map((item) => <button key={item} onClick={() => { setCourse(item); search(item); }}>{item}<span aria-hidden="true"><ArrowUpRightIcon /></span></button>)}</div></div>
+  const onSubmit = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); setOpenMenu(null); search(); };
+  const selectedLevelLabel = levelOptions.find((option) => option.value === level)?.label ?? "All levels";
+  const selectedStateLabel = stateOptions.find((option) => option.value === state)?.label ?? "Any destination";
+
+  return <section className="study-search" aria-label="Search courses">
+    <div className="container">
+      <form className="search-bar-shell" onSubmit={onSubmit}>
+        <label className="search-input-group">
+          <span className="search-input-icon" aria-hidden="true"><SearchIcon /></span>
+          <span className="search-input-copy">
+            <span className="search-field-label">What do you want to study?</span>
+            <input
+              type="text"
+              value={course}
+              onChange={(event) => setCourse(event.target.value)}
+              placeholder='Try "MBBS", "B.E. CSE", "Nursing" or "Law"'
+              aria-label="What do you want to study?"
+            />
+          </span>
+        </label>
+        <div className="search-divider" aria-hidden="true" />
+        <div className="search-dropdown" ref={levelRef}>
+          <button
+            type="button"
+            className="search-dropdown-trigger"
+            aria-haspopup="listbox"
+            aria-expanded={openMenu === "level"}
+            onClick={() => setOpenMenu((current) => (current === "level" ? null : "level"))}
+          >
+            <span>
+              <span className="search-field-label">Level</span>
+              <strong className="search-dropdown-value">{selectedLevelLabel}</strong>
+            </span>
+            <span className={`search-dropdown-chevron${openMenu === "level" ? " is-open" : ""}`} aria-hidden="true"><ChevronDownIcon /></span>
+          </button>
+          {openMenu === "level" && (
+            <ul className="search-dropdown-menu" role="listbox" aria-label="Select study level">
+              {levelOptions.map((option) => {
+                const selected = option.value === level;
+                return (
+                  <li key={option.label} role="option" aria-selected={selected}>
+                    <button
+                      type="button"
+                      className={selected ? "is-selected" : undefined}
+                      onClick={() => { setLevel(option.value); setOpenMenu(null); }}
+                    >
+                      <span>{option.label}</span>
+                      {selected && <CheckIcon aria-hidden="true" />}
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </div>
+        <div className="search-divider" aria-hidden="true" />
+        <div className="search-dropdown" ref={stateRef}>
+          <button
+            type="button"
+            className="search-dropdown-trigger"
+            aria-haspopup="listbox"
+            aria-expanded={openMenu === "state"}
+            onClick={() => setOpenMenu((current) => (current === "state" ? null : "state"))}
+          >
+            <span>
+              <span className="search-field-label">State</span>
+              <strong className="search-dropdown-value">{selectedStateLabel}</strong>
+            </span>
+            <span className={`search-dropdown-chevron${openMenu === "state" ? " is-open" : ""}`} aria-hidden="true"><ChevronDownIcon /></span>
+          </button>
+          {openMenu === "state" && (
+            <ul className="search-dropdown-menu" role="listbox" aria-label="Select destination">
+              {stateOptions.map((option) => {
+                const selected = option.value === state;
+                return (
+                  <li key={option.label} role="option" aria-selected={selected}>
+                    <button
+                      type="button"
+                      className={selected ? "is-selected" : undefined}
+                      onClick={() => { setState(option.value); setOpenMenu(null); }}
+                    >
+                      <span>{option.label}</span>
+                      {selected && <CheckIcon aria-hidden="true" />}
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+        </div>
+        <button className="button button-primary search-submit-btn" type="submit">Search <span aria-hidden="true"><ArrowRightIcon /></span></button>
+      </form>
+    </div>
+    <div className="popular-searches">
+      <div className="container popular-searches-inner">
+        <span className="popular-searches-label">Popular courses</span>
+        <div className="popular-marquee-wrap">
+          <div className="popular-marquee-track">
+            {[...popular, ...popular].map((item, index) => (
+              <button
+                key={`${item}-${index}`}
+                aria-hidden={index >= popular.length || undefined}
+                tabIndex={index >= popular.length ? -1 : undefined}
+                onClick={() => { setCourse(item); search(item); }}
+              >
+                {item}
+                <span aria-hidden="true"><ArrowUpRightIcon /></span>
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+    <div className="popular-areas">
+      <div className="container popular-searches-inner">
+        <span className="popular-areas-label">Popular areas</span>
+        <div className="popular-marquee-wrap">
+          <div className="popular-marquee-track popular-marquee-reverse">
+            {[...popularAreas, ...popularAreas].map((area, index) => (
+              <Link
+                key={`${area.name}-${index}`}
+                href={area.href}
+                aria-hidden={index >= popularAreas.length || undefined}
+                tabIndex={index >= popularAreas.length ? -1 : undefined}
+              >
+                {area.name}
+                <span aria-hidden="true"><ArrowUpRightIcon /></span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
   </section>;
 }
 
 export function CourseScroller() {
   const [filter, setFilter] = useState("");
   const [destination, setDestination] = useState("");
+  const [level, setLevel] = useState("");
   useEffect(() => {
-    const onSearch = (event: Event) => { const detail = (event as CustomEvent<{ course: string; state: string }>).detail; setFilter(detail.course); setDestination(detail.state); };
+    const onSearch = (event: Event) => {
+      const detail = (event as CustomEvent<{ course: string; state: string; level?: string }>).detail;
+      setFilter(detail.course);
+      setDestination(detail.state);
+      setLevel(detail.level ?? "");
+    };
     window.addEventListener("futurestep-course-search", onSearch);
     return () => window.removeEventListener("futurestep-course-search", onSearch);
   }, []);
-  const visibleCourses = siteData.courses.filter((item) => !filter || item.toLowerCase() === filter.toLowerCase());
+  const visibleCourses = siteData.courses.filter((item) => !filter || item.toLowerCase().includes(filter.toLowerCase()));
   return <>
-    {destination && <p className="course-result-note">Course selection: {filter || "all courses"} · Preferred destination: {destination}. Ask our counsellors to confirm current college availability.</p>}
+    {(destination || level) && <p className="course-result-note">Course selection: {filter || "all courses"}{level ? ` · Level: ${level}` : ""}{destination ? ` · Preferred destination: ${destination}` : ""}. Ask our counsellors to confirm current college availability.</p>}
     <div className="course-scroller" id="course-list" aria-label="Course areas">
       {visibleCourses.length ? visibleCourses.map((course, index) => { return <a className="course-tile" href="#enquiry" key={course}><Image src="/images/campus-placeholder.webp" alt="" fill sizes="(max-width: 640px) 78vw, (max-width: 1100px) 36vw, 285px" quality={60} loading="lazy" /><span className="tile-replace" aria-hidden="true">REPLACE PHOTO</span><span className="tile-number" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span><strong>{course}</strong><span className="tile-arrow" aria-hidden="true"><ArrowUpRightIcon /></span></a>; }) : <p className="course-empty">No exact course tile for this search. Contact us and we’ll help you find the right option.</p>}
     </div>

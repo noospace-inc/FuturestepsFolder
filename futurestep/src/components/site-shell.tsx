@@ -1,6 +1,7 @@
 "use client";
 
 import { ArrowUpRightIcon, ArrowRightIcon, ChevronDownIcon, MinusIcon, PlusIcon, CloseIcon } from "@/components/icons";
+import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState, type FormEvent, type HTMLAttributes } from "react";
 import siteData from "@/data/site.json";
@@ -13,6 +14,7 @@ const stateHref = (state: string) => `/study-in-india/${state === "Bengaluru" ? 
 const phoneHref = siteData.contact.phone ? `tel:${siteData.contact.phone}` : "#contact";
 const emailHref = siteData.contact.email ? `mailto:${siteData.contact.email}` : "#contact";
 const whatsappHref = siteData.contact.whatsapp ? `https://wa.me/${siteData.contact.whatsapp.replace(/\D/g, "")}` : "#contact";
+const instagramHref = siteData.contact.instagram || "#contact";
 const navItems = ["About Us", "Courses", "Study in India", "Student Services", "Partner With Us", "Contact Us"];
 const footerGroups = [
   { title: "About", links: ["Our approach", "Student guidance", "Partner with us"] },
@@ -21,8 +23,19 @@ const footerGroups = [
   { title: "Support", links: ["Student services", "Blog", "FAQs", "Privacy Policy", "Terms & Conditions"] },
 ];
 
-function LogoPlaceholder({ inverse = false }: { inverse?: boolean }) {
-  return <span className={`placeholder-mark${inverse ? " logo-on-plate" : ""}`}>Future Step Global Edu Services logo — REPLACE with supplied artwork</span>;
+function BrandLogo({ priority = false }: { priority?: boolean }) {
+  return (
+    <Image
+      src="/images/Logo copy.png"
+      alt="Future Step Global Edu Services"
+      width={2000}
+      height={2000}
+      sizes="(max-width: 640px) 80px, 140px"
+      quality={75}
+      priority={priority}
+      className="brand-logo"
+    />
+  );
 }
 
 export function SiteHeader({ onEnquire }: { onEnquire: () => void }) {
@@ -56,7 +69,7 @@ export function SiteHeader({ onEnquire }: { onEnquire: () => void }) {
     </div>
     <header className={`site-header${compact ? " is-compact" : ""}`}>
       <div className="container header-inner">
-        <Link href="/" className="brand-link"><LogoPlaceholder /></Link>
+        <Link href="/" className="brand-link"><BrandLogo priority /></Link>
         <nav className="desktop-nav" aria-label="Main navigation">
           <Link href="/">Home</Link>
           {navItems.map((item) => item === "Courses" || item === "Study in India" ? <button key={item} aria-expanded={activeMenu === item} onMouseEnter={() => setActiveMenu(item)} onFocus={() => setActiveMenu(item)} onClick={() => setActiveMenu(activeMenu === item ? null : item)}>{item}<span className="chevron" aria-hidden="true"><ChevronDownIcon /></span></button> : <Link key={item} href={item === "Contact Us" ? "/contact-us" : item === "About Us" ? "/about-us" : item === "Student Services" ? "/student-services" : item === "Partner With Us" ? "/partner-with-us" : "#"}>{item}</Link>)}
@@ -88,7 +101,7 @@ export function SiteFooter() {
   return <footer className="site-footer" id="contact">
     <div className="footer-copper-line" />
     <div className="container footer-main">
-      <div className="footer-brand"><div className="footer-logo-plate"><LogoPlaceholder inverse /></div><p>{siteData.brand}</p><address>Address details pending<br />Tamil Nadu · Puducherry · Bengaluru</address><div className="footer-contact"><a href={phoneHref}>{siteData.contact.phone || "Phone details pending"}</a><a href={emailHref}>{siteData.contact.email || "Email details pending"}</a><a href={whatsappHref}>WhatsApp {siteData.contact.whatsapp ? <ArrowUpRightIcon /> : "· details pending"}</a></div><div className="social-links"><span>Instagram — REPLACE profile link</span><span>LinkedIn — REPLACE profile link</span></div></div>
+      <div className="footer-brand"><div className="footer-logo-plate"><BrandLogo /></div><p>{siteData.brand}</p><address>Address details pending<br />Tamil Nadu · Puducherry · Bengaluru</address><div className="footer-contact"><a href={phoneHref}>{siteData.contact.phone || "Phone details pending"}</a><a href={emailHref}>{siteData.contact.email || "Email details pending"}</a><a href={whatsappHref}>WhatsApp {siteData.contact.whatsapp ? <ArrowUpRightIcon /> : "· details pending"}</a></div><div className="social-links"><span>Instagram — REPLACE profile link</span><span>LinkedIn — REPLACE profile link</span></div></div>
       <div className="footer-links">{footerGroups.map((group) => <div key={group.title}><p className="footer-heading">{group.title}</p><ul>{group.links.map((link) => <li key={link}><Link href={group.title === "Courses" ? courseHref(link) : group.title === "Study in India" ? stateHref(link) : link === "FAQs" ? "/faqs" : link === "Blog" ? "/blog" : link === "Privacy Policy" ? "/privacy-policy" : link === "Terms & Conditions" ? "/terms-and-conditions" : link === "Partner with us" ? "/partner-with-us" : link === "Student services" ? "/student-services" : group.title === "About" ? "/about-us" : "/contact-us"}>{link}</Link></li>)}</ul></div>)}</div>
     </div>
     <div className="container footer-bottom"><span>© Future Step Global Edu Services</span><span>Guidance for your next step.</span></div>
@@ -129,7 +142,7 @@ export function EnquiryDrawer({ open, onClose, onOpen, prefillCollege = "" }: { 
   }
   const wa = whatsappHref;
   return <>
-    <div className="floating-actions"><a href={wa} target={siteData.contact.whatsapp ? "_blank" : undefined} rel="noreferrer" className="whatsapp-action">WhatsApp <span aria-hidden="true"><ArrowUpRightIcon /></span></a><button className="enquire-tab" onClick={onOpen}>Enquire Now <span aria-hidden="true"><ArrowUpRightIcon /></span></button></div>
+    <div className="floating-actions"><a href={wa} target={siteData.contact.whatsapp ? "_blank" : undefined} rel="noreferrer" className="whatsapp-action">WhatsApp <span aria-hidden="true"><ArrowUpRightIcon /></span></a><a href={instagramHref} target={siteData.contact.instagram ? "_blank" : undefined} rel="noreferrer" className="instagram-action">Instagram <span aria-hidden="true"><ArrowUpRightIcon /></span></a><button className="enquire-tab" onClick={onOpen}>Enquire Now <span aria-hidden="true"><ArrowUpRightIcon /></span></button></div>
     <div className="mobile-action-bar"><a href={phoneHref} aria-label="Call Future Step" aria-disabled={!siteData.contact.phone}>Call</a><a href={wa} target={siteData.contact.whatsapp ? "_blank" : undefined} rel="noreferrer">WhatsApp</a><button onClick={onOpen}>Enquire Now</button></div>
     {open && <div className="drawer-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) onClose(); }}>
       <aside ref={drawerRef} className="enquiry-drawer" role="dialog" aria-modal="true" aria-labelledby="enquiry-heading"><div className="drawer-top"><div><p className="eyebrow">Start a conversation</p><h2 id="enquiry-heading" className="display">Enquire now</h2></div><button className="drawer-close" onClick={onClose} aria-label="Close enquiry form"><CloseIcon /></button></div>

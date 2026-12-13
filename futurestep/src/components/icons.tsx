@@ -33,3 +33,7 @@ export function CloseIcon(props: IconProps) {
 export function CheckIcon(props: IconProps) {
   return <svg viewBox="0 0 20 20" fill="none" aria-hidden="true" {...props}><path d="m4 10 4 4 8-8" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" /></svg>;
 }
+
+export function SearchIcon(props: IconProps) {
+  return <svg viewBox="0 0 20 20" fill="none" aria-hidden="true" {...props}><circle cx="8.75" cy="8.75" r="5.25" stroke="currentColor" strokeWidth="1.6" /><path d="m12.75 12.75 3.75 3.75" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>;
+}

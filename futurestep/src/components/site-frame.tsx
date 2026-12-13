@@ -17,6 +17,7 @@ export function SiteFrame({ children }: { children: React.ReactNode }) {
   }, []);
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
+    const observed = new WeakSet<HTMLElement>();
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (!entry.isIntersecting) return;
@@ -25,8 +26,8 @@ export function SiteFrame({ children }: { children: React.ReactNode }) {
       });
     }, { threshold: 0.01, rootMargin: "0px 0px -36px 0px" });
     const observeSection = (section: HTMLElement) => {
-      if (!section.closest("#main-content") || section.dataset.motionObserved) return;
-      section.dataset.motionObserved = "true";
+      if (!section.closest("#main-content") || observed.has(section)) return;
+      observed.add(section);
       observer.observe(section);
     };
     const observeSections = (root: ParentNode) => {
@@ -34,15 +35,18 @@ export function SiteFrame({ children }: { children: React.ReactNode }) {
         observeSection(section);
       });
     };
-    observeSections(document);
+    const frame = requestAnimationFrame(() => {
+      observeSections(document);
+      document.documentElement.classList.add("motion-ready");
+    });
     const mutations = new MutationObserver((records) => records.forEach((record) => record.addedNodes.forEach((node) => {
       if (!(node instanceof HTMLElement)) return;
       if (node.matches("section, article")) observeSection(node);
       observeSections(node);
     })));
     mutations.observe(document.querySelector("#main-content") ?? document.body, { childList: true, subtree: true });
-    document.documentElement.classList.add("motion-ready");
     return () => {
+      cancelAnimationFrame(frame);
       observer.disconnect();
       mutations.disconnect();
       document.documentElement.classList.remove("motion-ready");

@@ -3,7 +3,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { Accordion, AdmissionTimeline, DataTable, EnquiryForm, SectionHeader, StatRow } from "@/components/foundation";
-import { CourseScroller, HomeHero, StudySearch, TestimonialCarousel } from "@/components/home-interactions";
+import { AnimatedHero } from "@/components/animated-hero";
+import { HomeAnimatedWatermark } from "@/components/home-watermark";
+import { CourseScroller, StudySearch, TestimonialCarousel } from "@/components/home-interactions";
 import siteData from "@/data/site.json";
 import blogPosts from "@data/blog-posts.json";
 import { seoMetadata } from "@/data/seo";
@@ -35,9 +37,39 @@ const statesPhoto = [
   { name: "Bengaluru", alt: "Representative photo placeholder: university campus in Bengaluru" },
 ];
 
+const institutionLogos = [
+  { file: "VIT.png", name: "VIT" },
+  { file: "AMRITA.png", name: "Amrita Vishwa Vidyapeetham" },
+  { file: "SRM.png", name: "SRM" },
+  { file: "PSG.png", name: "PSG" },
+  { file: "KARPAGAM.png", name: "Karpagam" },
+  { file: "RATHINAM_GROUP.png", name: "Rathinam Group" },
+  { file: "ABIRAMI.png", name: "Abirami" },
+  { file: "GANAMANI.png", name: "Gnanamani" },
+  { file: "HINDUSTAN_COIMBATORE.png", name: "Hindustan Coimbatore" },
+  { file: "MUTHAYAMMAL.png", name: "Muthayammal" },
+  { file: "PAAVAI.png", name: "Paavai" },
+  { file: "DS_COIMBATORE.png", name: "Dhanalakshmi Srinivasan Coimbatore" },
+  { file: "MAHENDRA.png", name: "Mahendra" },
+  { file: "SATHYABAMA.png", name: "Sathyabama" },
+  { file: "EASA.png", name: "EASA" },
+  { file: "SAVEETHA.png", name: "Saveetha" },
+  { file: "NEHRU.png", name: "Nehru Group" },
+  { file: "DS_TRICHY.png", name: "Dhanalakshmi Srinivasan Trichy" },
+  { file: "ACHARIYA.png", name: "Achariya" },
+  { file: "EAST_POINT.png", name: "East Point" },
+];
+
+const logoRows = [
+  { items: institutionLogos, variant: "lg", direction: "ltr" },
+  { items: [...institutionLogos.slice(7), ...institutionLogos.slice(0, 7)], variant: "sm", direction: "rtl" },
+  { items: [...institutionLogos.slice(14), ...institutionLogos.slice(0, 14)], variant: "sm", direction: "ltr" },
+] as const;
+
 export default function HomePage() {
   return <>
-    <HomeHero />
+    <HomeAnimatedWatermark />
+    <AnimatedHero />
     <StudySearch />
 
     <section className="home-about home-section" id="about">
@@ -83,7 +115,32 @@ export default function HomePage() {
 
     <section className="testimonials home-section" id="testimonials"><div className="container"><SectionHeader number="07" label="Student testimonials" before="Student voices, shared" accent="with permission" /><p className="section-intro">Testimonial text and portraits are placeholders until verified student stories are approved.</p><TestimonialCarousel /></div></section>
 
-    <section className="partner-marquee home-section" aria-label="Partner colleges"><div className="container"><p className="eyebrow">Partner colleges</p><h2 className="display">A network built on <span className="accent-word">good guidance.</span></h2></div><div className="partner-track" aria-label="Text wordmark placeholders for partner colleges">{["REPLACE: partner college name", "REPLACE: partner college name", "REPLACE: partner college name", "REPLACE: partner college name", "REPLACE: partner college name", "REPLACE: partner college name"].map((name, index) => <span key={index}>{name}<i /></span>)}</div></section>
+    <section className="partner-marquee home-section" aria-label="Partner colleges">
+      <div className="container">
+        <p className="eyebrow">Partner colleges</p>
+        <h2 className="display">A network built on <span className="accent-word">good guidance.</span></h2>
+      </div>
+      <div className="partner-logos-stack">
+        {logoRows.map((row, rowIndex) => (
+          <div className={`partner-logo-row is-${row.variant}`} key={rowIndex}>
+            <div className={`partner-logo-track is-${row.direction}`}>
+              {[...row.items, ...row.items].map((logo, itemIndex) => (
+                <div className="partner-logo-item" key={`${rowIndex}-${logo.file}-${itemIndex}`} aria-hidden={itemIndex >= row.items.length || undefined}>
+                  <Image
+                    src={`/institution_logos/${logo.file}`}
+                    alt={itemIndex < row.items.length ? logo.name : ""}
+                    width={row.variant === "lg" ? 240 : 105}
+                    height={row.variant === "lg" ? 96 : 32}
+                    unoptimized
+                    loading="lazy"
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
 
     <section className="home-journal home-section section-warm" id="journal"><div className="container journal-grid"><div><SectionHeader number="" label="From the blog" before="Latest" accent="updates" /><div className="blog-list">{blogPosts.slice(0, 3).map((post) => <Link href={`/blog/${post.slug}`} className="blog-row" key={post.slug}><span>{post.date} · Draft</span><strong>{post.title}</strong><span aria-hidden="true"><ArrowUpRightIcon /></span></Link>)}<Link className="text-link" href="/blog">View all articles <span aria-hidden="true"><ArrowRightIcon /></span></Link></div></div><div className="faq-column" id="faq"><SectionHeader number="" label="FAQs" before="Questions from" accent="families" /><Accordion items={faqRows} /><a className="text-link" href="/faqs">Browse all FAQs <span aria-hidden="true"><ArrowRightIcon /></span></a></div></div></section>
 
