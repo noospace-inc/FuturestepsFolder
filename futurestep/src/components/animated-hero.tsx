@@ -2,6 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import Link from "next/link";
+import { ArrowRightIcon } from "@/components/icons";
 import { HERO_ANIMATION_CONFIG, initHeroAnimation } from "@/components/hero-animation";
 import "./hero.css";
 
@@ -12,15 +14,17 @@ import "./hero.css";
  * ============================================================================
  */
 export const HERO_CONFIG = {
-  headline: {
-    line1Prefix: "Your ",
-    line1Highlight: "Tamil Nadu",
-    line2: "College Journey",
-    line3: "Starts Here",
-  },
+  slideIntervalMs: 4000,
+  slides: [
+    { eyebrow: "Admissions 2027-28", before: "Your Future Step Starts", accent: "Here", after: "" },
+    { eyebrow: "MBBS / BDS / Engineering / Nursing", before: "200+", accent: "colleges", after: "across Tamil Nadu" },
+    { eyebrow: "Clear guidance, one step at a time", before: "Free", accent: "counselling", after: "for students & parents" },
+    { eyebrow: "Plan your next step with confidence", before: "Education loan", accent: "guidance", after: "" },
+  ],
   subtext:
-    "Clear admission guidance, college shortlisting, and end-to-end counselling for students and families across Tamil Nadu.",
+    "Clear admission guidance, college shortlisting, and end-to-end counselling across Tamil Nadu.",
   primaryCta: "Book Free Consultation",
+  secondaryCta: "Explore Services",
   guidancePill: "Admission Guidance",
 
   // Popular Courses card toggles (first 3 animate ON, 4th stays OFF by default)
@@ -42,6 +46,7 @@ export const HERO_CONFIG = {
   stats: [
     { id: "students", value: 1000, suffix: "+", label: "Students Guided" },
     { id: "colleges", value: 200, suffix: "+", label: "Colleges" },
+    { id: "experience", value: 6, suffix: "+", label: "Years Experience" },
   ],
 
   // Animation timings
@@ -89,12 +94,24 @@ function CourseBadgeIcon({ id, color }: { id: string; color: string }) {
 
 export function AnimatedHero() {
   const heroRef = useRef<HTMLElement>(null);
+  const [slideIndex, setSlideIndex] = useState(0);
+  const [hovered, setHovered] = useState(false);
   const [activeCourses, setActiveCourses] = useState<Record<string, boolean>>({
     mbbs: false,
     bds: false,
     engineering: false,
     nursing: false,
   });
+
+  useEffect(() => {
+    if (hovered || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const timer = window.setInterval(() => {
+      setSlideIndex((current) => (current + 1) % HERO_CONFIG.slides.length);
+    }, HERO_CONFIG.slideIntervalMs);
+    return () => window.clearInterval(timer);
+  }, [hovered]);
+
+  const slide = HERO_CONFIG.slides[slideIndex];
 
   useEffect(() => {
     const root = heroRef.current;
@@ -136,17 +153,69 @@ export function AnimatedHero() {
   };
 
   return (
-    <section ref={heroRef} className="fs-hero" aria-label="Future Step Global Edu Services hero">
-      {/* Pale-blue background rectangles (top-left & bottom-right) + drifting dots */}
+    <section
+      ref={heroRef}
+      className="fs-hero"
+      aria-label="Future Step Global Edu Services hero"
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => setHovered(false)}
+    >
+      {/* Staircase-style animated background: gradient mesh, drifting circuits, orbit rings, black dots & hexagons */}
       <div className="fs-bg-layer" aria-hidden="true">
-        <div className="fs-bg-block fs-bg-block-tl" />
-        <div className="fs-bg-block fs-bg-block-br" />
-        <svg className="fs-bg-dots" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice" fill="none">
-          <circle className="fs-dot fs-dot-1" cx="120" cy="610" r="5" fill="#4FD8E8" fillOpacity="0.45" />
-          <circle className="fs-dot fs-dot-2" cx="670" cy="110" r="4" fill="#1E6FD9" fillOpacity="0.28" />
-          <circle className="fs-dot fs-dot-3" cx="1310" cy="630" r="5" fill="#1E6FD9" fillOpacity="0.22" />
-          <circle className="fs-dot fs-dot-4" cx="560" cy="660" r="3.5" fill="#4FD8E8" fillOpacity="0.5" />
-          <circle className="fs-dot fs-dot-5" cx="1340" cy="140" r="4" fill="#C98B4A" fillOpacity="0.35" />
+        <div className="fs-hero-mesh" />
+        <svg className="fs-hero-circuit-bg" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid slice" fill="none">
+          <g stroke="#1E6FD9" strokeOpacity="0.09" strokeWidth="1.2" strokeLinecap="round">
+            <path d="M0 120H180V220H360V150H540M120 0V120M360 220V380H220V520H80M760 0V140H920V260H1200M640 720V560H820V440H1040V580H1200M460 720V600H620" />
+            <circle cx="540" cy="150" r="4" fill="#1E6FD9" fillOpacity="0.16" />
+            <circle cx="80" cy="520" r="4" fill="#1E6FD9" fillOpacity="0.16" />
+            <circle cx="920" cy="260" r="4" fill="#1E6FD9" fillOpacity="0.16" />
+            <circle cx="620" cy="600" r="4" fill="#1E6FD9" fillOpacity="0.16" />
+          </g>
+        </svg>
+        <svg className="fs-hero-orbits-bg" viewBox="0 0 600 470" fill="none">
+          <circle
+            className="fs-bg-orbit"
+            cx="325"
+            cy="235"
+            r="205"
+            stroke="#0B1F4B"
+            strokeOpacity="0.09"
+            strokeWidth="1.2"
+            strokeDasharray="8 8"
+          />
+          <circle
+            className="fs-bg-orbit-inner"
+            cx="325"
+            cy="235"
+            r="160"
+            stroke="#4FD8E8"
+            strokeOpacity="0.24"
+            strokeWidth="1.2"
+            strokeDasharray="44 18"
+          />
+          <g stroke="#1E6FD9" strokeOpacity="0.12" strokeWidth="1.2" strokeLinecap="round">
+            <path d="M24 90 H112 V146 H194" />
+            <path d="M40 420 H156 V392 H242" />
+            <path d="M398 46 H490 V86 H564" />
+            <path d="M430 412 H534 V332 H578" />
+            <circle cx="194" cy="146" r="3" fill="#1E6FD9" fillOpacity="0.18" />
+            <circle cx="242" cy="392" r="3" fill="#1E6FD9" fillOpacity="0.18" />
+            <circle cx="564" cy="86" r="3" fill="#1E6FD9" fillOpacity="0.18" />
+          </g>
+          <g className="fs-bg-particles">
+            <circle className="fs-dot fs-dot-1" cx="76" cy="172" r="5" fill="#0A0A0A" />
+            <circle className="fs-dot fs-dot-2" cx="236" cy="84" r="3.5" fill="#0A0A0A" />
+            <circle className="fs-dot fs-dot-3" cx="562" cy="256" r="5" fill="#0A0A0A" />
+            <circle className="fs-dot fs-dot-4" cx="316" cy="414" r="4" fill="#0A0A0A" />
+            <polygon className="fs-dot fs-dot-5" points="58,266 66,261 74,266 74,276 66,281 58,276" fill="#0A0A0A" />
+            <polygon
+              className="fs-dot fs-dot-2"
+              points="464,366 472,361 480,366 480,376 472,381 464,376"
+              fill="#0A0A0A"
+              stroke="#4FD8E8"
+              strokeWidth="1.2"
+            />
+          </g>
         </svg>
       </div>
 
@@ -154,43 +223,13 @@ export function AnimatedHero() {
         <div className="fs-hero-grid">
           {/* LEFT COLUMN (~48%) */}
           <div className="fs-hero-copy">
-            <h1 className="fs-h1">
-              <span className="fs-line-mask">
-                <span className="fs-line-inner">
-                  {HERO_CONFIG.headline.line1Prefix}
-                  <span className="fs-grad-sweep">{HERO_CONFIG.headline.line1Highlight}</span>
-                </span>
-              </span>
-              <span className="fs-line-mask">
-                <span className="fs-line-inner">
-                  <span className="fs-grad-sweep">{HERO_CONFIG.headline.line2}</span>
-                </span>
-              </span>
-              <span className="fs-line-mask fs-line-underlined">
-                <span className="fs-line-inner">
-                  {HERO_CONFIG.headline.line3}
-                  <svg className="fs-underline-svg" viewBox="0 0 280 18" fill="none" aria-hidden="true">
-                    <path
-                      className="fs-underline-path"
-                      d="M4 12 C86 3, 194 3, 274 11"
-                      stroke="#1E6FD9"
-                      strokeWidth="4.5"
-                      strokeLinecap="round"
-                    />
-                  </svg>
-                  {/* Small blue cursor/pointer mark near end of headline */}
-                  <svg className="fs-cursor-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                    <path
-                      d="M5 3.5 19.5 11l-6.4 1.8-2.3 6.2L5 3.5Z"
-                      fill="#1E6FD9"
-                      stroke="#FFFFFF"
-                      strokeWidth="1.6"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
-                </span>
-              </span>
-            </h1>
+            <div key={slide.before} className="fs-slide-swap">
+              <p className="fs-hero-tag">{slide.eyebrow}</p>
+              <h1 className="fs-h1">
+                {slide.before} <span className="fs-grad-sweep">{slide.accent}</span>
+                {slide.after ? ` ${slide.after}` : ""}
+              </h1>
+            </div>
 
             <p className="fs-sub">{HERO_CONFIG.subtext}</p>
 
@@ -209,6 +248,10 @@ export function AnimatedHero() {
                   </svg>
                 </span>
               </button>
+              <Link href="/#services" className="fs-btn-outline">
+                <span>{HERO_CONFIG.secondaryCta}</span>
+                <ArrowRightIcon aria-hidden="true" />
+              </Link>
             </div>
           </div>
 

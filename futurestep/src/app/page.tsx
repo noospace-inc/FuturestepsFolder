@@ -61,8 +61,8 @@ const institutionLogos = [
 ];
 
 const logoRows = [
-  { items: institutionLogos, variant: "lg", direction: "ltr" },
-  { items: [...institutionLogos.slice(7), ...institutionLogos.slice(0, 7)], variant: "sm", direction: "rtl" },
+  { items: [...institutionLogos.slice(7), ...institutionLogos.slice(0, 7)], variant: "sm", direction: "ltr" },
+  { items: institutionLogos, variant: "lg", direction: "rtl" },
   { items: [...institutionLogos.slice(14), ...institutionLogos.slice(0, 14)], variant: "sm", direction: "ltr" },
 ] as const;
 
@@ -129,8 +129,8 @@ export default function HomePage() {
                   <Image
                     src={`/institution_logos/${logo.file}`}
                     alt={itemIndex < row.items.length ? logo.name : ""}
-                    width={row.variant === "lg" ? 240 : 105}
-                    height={row.variant === "lg" ? 96 : 32}
+                    width={row.variant === "lg" ? 240 : 150}
+                    height={row.variant === "lg" ? 96 : 52}
                     unoptimized
                     loading="lazy"
                   />

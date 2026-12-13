@@ -142,7 +142,17 @@ export function EnquiryDrawer({ open, onClose, onOpen, prefillCollege = "" }: { 
   }
   const wa = whatsappHref;
   return <>
-    <div className="floating-actions"><a href={wa} target={siteData.contact.whatsapp ? "_blank" : undefined} rel="noreferrer" className="whatsapp-action">WhatsApp <span aria-hidden="true"><ArrowUpRightIcon /></span></a><a href={instagramHref} target={siteData.contact.instagram ? "_blank" : undefined} rel="noreferrer" className="instagram-action">Instagram <span aria-hidden="true"><ArrowUpRightIcon /></span></a><button className="enquire-tab" onClick={onOpen}>Enquire Now <span aria-hidden="true"><ArrowUpRightIcon /></span></button></div>
+    <div className="floating-actions" aria-label="Quick actions">
+      <a href={wa} target={siteData.contact.whatsapp ? "_blank" : undefined} rel="noreferrer" className="whatsapp-action" aria-label="WhatsApp" title="WhatsApp">
+        <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path fillRule="evenodd" clipRule="evenodd" d="M16.01 4C9.39 4 4 9.38 4 16c0 2.13.56 4.21 1.62 6.04L4 28l6.13-1.6A11.96 11.96 0 0 0 16 28h.01C22.62 28 28 22.62 28 16c0-3.2-1.25-6.21-3.51-8.48A11.9 11.9 0 0 0 16.01 4Zm0 21.97h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.64.95.97-3.55-.24-.37A9.88 9.88 0 0 1 6.03 16c0-5.5 4.48-9.98 9.98-9.98 2.67 0 5.17 1.04 7.06 2.93A9.92 9.92 0 0 1 25.98 16c0 5.5-4.48 9.97-9.97 9.97Zm5.47-7.47c-.3-.15-1.77-.87-2.05-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.18-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.63-.93-2.23-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.23 5.12 4.53.72.31 1.28.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+      </a>
+      <button type="button" className="enquire-tab" onClick={onOpen} aria-label="Enquire Now" title="Enquire Now">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v8A2.5 2.5 0 0 1 17.5 17H9l-4.5 3.5V17H6.5A2.5 2.5 0 0 1 4 14.5v-8Z" stroke="currentColor" strokeWidth="1.9" strokeLinejoin="round"/><path d="M8.5 9.5h7M8.5 12.5h4.5" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round"/></svg>
+      </button>
+      <a href={instagramHref} target={siteData.contact.instagram ? "_blank" : undefined} rel="noreferrer" className="instagram-action" aria-label="Instagram" title="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" strokeWidth="1.9"/><circle cx="12" cy="12" r="4" stroke="currentColor" strokeWidth="1.9"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg>
+      </a>
+    </div>
     <div className="mobile-action-bar"><a href={phoneHref} aria-label="Call Future Step" aria-disabled={!siteData.contact.phone}>Call</a><a href={wa} target={siteData.contact.whatsapp ? "_blank" : undefined} rel="noreferrer">WhatsApp</a><button onClick={onOpen}>Enquire Now</button></div>
     {open && <div className="drawer-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) onClose(); }}>
       <aside ref={drawerRef} className="enquiry-drawer" role="dialog" aria-modal="true" aria-labelledby="enquiry-heading"><div className="drawer-top"><div><p className="eyebrow">Start a conversation</p><h2 id="enquiry-heading" className="display">Enquire now</h2></div><button className="drawer-close" onClick={onClose} aria-label="Close enquiry form"><CloseIcon /></button></div>

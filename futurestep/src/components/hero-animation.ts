@@ -171,9 +171,7 @@ export function initHeroAnimation(root: HTMLElement, callbacks: HeroAnimationCal
     );
 
     // Initial states
-    gsap.set(".fs-bg-block-tl", { opacity: 0, x: -24, y: -16 });
-    gsap.set(".fs-bg-block-br", { opacity: 0, x: 24, y: 16 });
-    gsap.set(".fs-bg-dots", { opacity: 0 });
+    gsap.set(".fs-bg-layer", { opacity: 0 });
     gsap.set([".fs-sub", ".fs-actions"], { opacity: 0, y: 20 });
     gsap.set(".fs-btn-arrow", { opacity: 0, x: -8 });
     gsap.set(lines, { yPercent: 115 });
@@ -218,9 +216,7 @@ export function initHeroAnimation(root: HTMLElement, callbacks: HeroAnimationCal
     const tl = gsap.timeline({ defaults: { ease: cfg.intro.ease } });
 
     // Background & left column
-    tl.to(".fs-bg-block-tl", { opacity: 1, x: 0, y: 0, duration: 0.65 }, 0)
-      .to(".fs-bg-block-br", { opacity: 1, x: 0, y: 0, duration: 0.65 }, 0.05)
-      .to(".fs-bg-dots", { opacity: 1, duration: 0.6 }, 0.1)
+    tl.to(".fs-bg-layer", { opacity: 1, duration: 0.65 }, 0)
       .to(lines, { yPercent: 0, duration: 0.62, stagger: 0.12 }, 0.1)
       .to(gradWords, { backgroundPosition: "0% 50%", duration: 0.85, ease: "power2.out" }, 0.22)
       .to(underline, { strokeDashoffset: 0, duration: 0.55, ease: "power2.out" }, 0.55)

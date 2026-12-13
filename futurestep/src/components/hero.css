@@ -3,7 +3,7 @@
    ========================================================================== */
 
 .fs-hero {
-  --fs-bg: #F4F8FF;
+  --fs-bg: #eef6ff;
   --fs-navy: #0B1F4B;
   --fs-blue: #1E6FD9;
   --fs-cyan: #4FD8E8;
@@ -23,7 +23,7 @@
   padding-block: clamp(32px, 4.5vw, 60px);
 }
 
-/* Soft pale-blue background rectangles (top-left & bottom-right) + drifting dots */
+/* Staircase-style animated background: gradient mesh, drifting circuits, orbit rings, black dots & hexagons */
 .fs-bg-layer {
   position: absolute;
   inset: 0;
@@ -32,45 +32,109 @@
   overflow: hidden;
 }
 
-.fs-bg-block {
+.fs-hero-mesh {
   position: absolute;
-  border-radius: 28px;
-  background: linear-gradient(135deg, rgba(30, 111, 217, 0.085) 0%, rgba(79, 216, 232, 0.09) 100%);
+  inset: -12%;
+  background:
+    radial-gradient(circle at 76% 32%, rgba(79, 216, 232, 0.18), transparent 44%),
+    radial-gradient(circle at 20% 78%, rgba(30, 111, 217, 0.11), transparent 46%),
+    radial-gradient(circle at 52% 16%, rgba(201, 139, 74, 0.06), transparent 40%);
+  animation: fs-mesh-drift 16s ease-in-out infinite alternate;
 }
 
-.fs-bg-block-tl {
-  top: -64px;
-  left: -48px;
-  width: clamp(220px, 28vw, 420px);
-  height: clamp(220px, 28vw, 380px);
+@keyframes fs-mesh-drift {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  100% {
+    transform: translate3d(-2%, 2%, 0) scale(1.04);
+  }
 }
 
-.fs-bg-block-br {
-  right: -56px;
-  bottom: -72px;
-  width: clamp(240px, 32vw, 460px);
-  height: clamp(220px, 28vw, 380px);
-}
-
-.fs-bg-dots {
+.fs-hero-circuit-bg {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
+  animation: fs-circuit-drift 28s linear infinite alternate;
+}
+
+@keyframes fs-circuit-drift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  100% {
+    transform: translate3d(-28px, -18px, 0);
+  }
+}
+
+.fs-hero-orbits-bg {
+  position: absolute;
+  top: 50%;
+  right: 2%;
+  width: min(56vw, 720px);
+  height: auto;
+  transform: translateY(-50%);
+}
+
+.fs-bg-orbit {
+  transform-origin: 325px 235px;
+  animation: fs-orbit-cw 64s linear infinite;
+}
+
+.fs-bg-orbit-inner {
+  transform-origin: 325px 235px;
+  animation: fs-orbit-ccw 46s linear infinite;
+}
+
+@keyframes fs-orbit-cw {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fs-orbit-ccw {
+  to {
+    transform: rotate(-360deg);
+  }
 }
 
 .fs-dot {
   animation: fs-dot-drift 6.2s ease-in-out infinite;
 }
 
-.fs-dot-2 { animation-duration: 7.4s; animation-delay: -1.5s; }
-.fs-dot-3 { animation-duration: 5.8s; animation-delay: -2.4s; }
-.fs-dot-4 { animation-duration: 6.8s; animation-delay: -0.9s; }
-.fs-dot-5 { animation-duration: 7.1s; animation-delay: -3.2s; }
+.fs-dot-2 {
+  animation-duration: 7.4s;
+  animation-delay: -1.5s;
+}
+
+.fs-dot-3 {
+  animation-duration: 5.8s;
+  animation-delay: -2.4s;
+}
+
+.fs-dot-4 {
+  animation-duration: 6.8s;
+  animation-delay: -0.9s;
+}
+
+.fs-dot-5 {
+  animation-duration: 7.1s;
+  animation-delay: -3.2s;
+}
 
 @keyframes fs-dot-drift {
-  0%, 100% { transform: translate3d(0, -6px, 0); }
-  50% { transform: translate3d(0, 6px, 0); }
+
+  0%,
+  100% {
+    transform: translate3d(0, -6px, 0);
+  }
+
+  50% {
+    transform: translate3d(0, 6px, 0);
+  }
 }
 
 .fs-parallax-slot {
@@ -102,14 +166,54 @@
   align-items: flex-start;
 }
 
+.fs-slide-swap {
+  animation: fs-slide-in 480ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes fs-slide-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.fs-hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  border: 1px solid rgba(30, 111, 217, 0.25);
+  border-radius: 999px;
+  background: rgba(79, 216, 232, 0.14);
+  padding: 8px 16px;
+  color: var(--fs-navy);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.fs-hero-tag::before {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--fs-cyan), var(--fs-blue));
+  content: "";
+}
+
 .fs-h1 {
   margin: 0;
   color: var(--fs-navy);
   font-family: var(--font-display), "Plus Jakarta Sans", "Inter", sans-serif;
-  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-size: clamp(2.45rem, 4.4vw, 4.1rem);
   font-weight: 800;
   letter-spacing: -0.04em;
-  line-height: 1.05;
+  line-height: 1.06;
 }
 
 .fs-line-mask {
@@ -128,8 +232,7 @@
 }
 
 .fs-grad-sweep {
-  background: linear-gradient(105deg, var(--fs-blue) 0%, #2894FF 45%, var(--fs-cyan) 75%, var(--fs-blue) 100%);
-  background-size: 220% 100%;
+  background: linear-gradient(110deg, var(--fs-blue) 0%, var(--fs-cyan) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -164,6 +267,10 @@
 }
 
 .fs-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
   margin-top: 28px;
 }
 
@@ -174,21 +281,43 @@
   justify-content: center;
   gap: 10px;
   border: 0;
-  border-radius: 12px;
-  background: var(--fs-navy);
+  border-radius: 999px;
+  background: linear-gradient(110deg, var(--fs-blue) 0%, var(--fs-cyan) 100%);
   padding: 13px 26px;
   color: #FFFFFF;
   font-size: 14.5px;
   font-weight: 650;
   cursor: pointer;
-  box-shadow: 0 12px 26px rgba(11, 31, 75, 0.22);
-  transition: transform 200ms ease, box-shadow 200ms ease, background-color 200ms ease;
+  box-shadow: 0 12px 26px rgba(30, 111, 217, 0.28);
+  transition: transform 200ms ease, box-shadow 200ms ease;
 }
 
 .fs-btn-navy:hover {
   transform: translate3d(0, -3px, 0);
-  background: #102a63;
-  box-shadow: 0 16px 32px rgba(30, 111, 217, 0.3);
+  box-shadow: 0 16px 32px rgba(30, 111, 217, 0.36);
+}
+
+.fs-btn-outline {
+  display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1.5px solid rgba(11, 31, 75, 0.22);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.88);
+  padding: 13px 24px;
+  color: var(--fs-navy);
+  font-size: 14.5px;
+  font-weight: 650;
+  text-decoration: none;
+  transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.fs-btn-outline:hover {
+  transform: translate3d(0, -3px, 0);
+  border-color: var(--fs-blue);
+  box-shadow: 0 10px 24px rgba(11, 31, 75, 0.1);
 }
 
 .fs-btn-arrow {
@@ -259,8 +388,8 @@
   height: 100%;
   overflow: hidden;
   border-radius: 24px;
-  background: linear-gradient(155deg, #1E6FD9 0%, #0F4096 52%, var(--fs-navy) 100%);
-  box-shadow: 0 22px 48px rgba(11, 31, 75, 0.22);
+  background: linear-gradient(155deg, #38BDF8 0%, #1E6FD9 52%, #1659B8 100%);
+  box-shadow: 0 22px 48px rgba(30, 111, 217, 0.24);
 }
 
 .fs-card-waves {
@@ -438,7 +567,7 @@
   flex: 0 0 30px;
   place-items: center;
   border-radius: 999px;
-  background: linear-gradient(135deg, var(--fs-navy), var(--fs-blue));
+  background: linear-gradient(135deg, var(--fs-blue), var(--fs-cyan));
   color: #FFFFFF;
   font-size: 10.5px;
   font-weight: 700;
@@ -490,8 +619,15 @@
 }
 
 @keyframes fs-pill-glow {
-  0%, 100% { box-shadow: 0 12px 28px rgba(30, 111, 217, 0.36); }
-  50% { box-shadow: 0 14px 36px rgba(79, 216, 232, 0.58); }
+
+  0%,
+  100% {
+    box-shadow: 0 12px 28px rgba(30, 111, 217, 0.36);
+  }
+
+  50% {
+    box-shadow: 0 14px 36px rgba(79, 216, 232, 0.58);
+  }
 }
 
 .fs-cap-icon {
@@ -592,8 +728,9 @@
   }
 
   .fs-stats-col {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     justify-items: center;
+    gap: 16px;
     padding-left: 0;
     text-align: center;
   }
@@ -604,6 +741,14 @@
   .fs-hero {
     min-height: auto;
     padding-block: 28px 44px;
+  }
+
+  .fs-hero-orbits-bg {
+    top: auto;
+    right: 50%;
+    bottom: 24px;
+    width: 110vw;
+    transform: translateX(50%);
   }
 
   .fs-hero-grid {
@@ -622,7 +767,8 @@
   }
 
   .fs-actions,
-  .fs-btn-navy {
+  .fs-btn-navy,
+  .fs-btn-outline {
     width: 100%;
   }
 
@@ -689,13 +835,20 @@
 
 /* Accessibility: Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
+
   .fs-dot,
+  .fs-hero-mesh,
+  .fs-hero-circuit-bg,
+  .fs-bg-orbit,
+  .fs-bg-orbit-inner,
+  .fs-slide-swap,
   .fs-guidance-pill {
     animation: none !important;
   }
 
   .fs-hover-card,
   .fs-btn-navy,
+  .fs-btn-outline,
   .fs-btn-arrow,
   .fs-toggle,
   .fs-toggle-knob {
