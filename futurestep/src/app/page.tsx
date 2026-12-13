@@ -72,6 +72,33 @@ export default function HomePage() {
     <AnimatedHero />
     <StudySearch />
 
+    <section className="partner-marquee home-section" aria-label="Partner colleges">
+      <div className="container">
+        <p className="eyebrow">Partner colleges</p>
+        <h2 className="display">A network built on <span className="accent-word">good guidance.</span></h2>
+      </div>
+      <div className="partner-logos-stack">
+        {logoRows.map((row, rowIndex) => (
+          <div className={`partner-logo-row is-${row.variant}`} key={rowIndex}>
+            <div className={`partner-logo-track is-${row.direction}`}>
+              {[...row.items, ...row.items].map((logo, itemIndex) => (
+                <div className="partner-logo-item" key={`${rowIndex}-${logo.file}-${itemIndex}`} aria-hidden={itemIndex >= row.items.length || undefined}>
+                  <Image
+                    src={`/institution_logos/${logo.file}`}
+                    alt={itemIndex < row.items.length ? logo.name : ""}
+                    width={row.variant === "lg" ? 240 : 150}
+                    height={row.variant === "lg" ? 96 : 52}
+                    unoptimized
+                    loading="eager"
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
     <section className="home-about home-section" id="about">
       <div className="container about-grid">
         <div className="about-copy"><SectionHeader number="01" label="About us" before="Guidance for" accent="what comes next" /><p>Choosing a course and college raises big questions for students and families. Future Step Global Edu Services offers practical guidance through course choices, college options and admission steps across Tamil Nadu, Puducherry and Bengaluru.</p><a className="text-link" href="#contact">Know more about us <span aria-hidden="true"><ArrowRightIcon /></span></a></div>
@@ -114,33 +141,6 @@ export default function HomePage() {
     })}</section>
 
     <section className="testimonials home-section" id="testimonials"><div className="container"><SectionHeader number="07" label="Student testimonials" before="Student voices, shared" accent="with permission" /><p className="section-intro">Testimonial text and portraits are placeholders until verified student stories are approved.</p><TestimonialCarousel /></div></section>
-
-    <section className="partner-marquee home-section" aria-label="Partner colleges">
-      <div className="container">
-        <p className="eyebrow">Partner colleges</p>
-        <h2 className="display">A network built on <span className="accent-word">good guidance.</span></h2>
-      </div>
-      <div className="partner-logos-stack">
-        {logoRows.map((row, rowIndex) => (
-          <div className={`partner-logo-row is-${row.variant}`} key={rowIndex}>
-            <div className={`partner-logo-track is-${row.direction}`}>
-              {[...row.items, ...row.items].map((logo, itemIndex) => (
-                <div className="partner-logo-item" key={`${rowIndex}-${logo.file}-${itemIndex}`} aria-hidden={itemIndex >= row.items.length || undefined}>
-                  <Image
-                    src={`/institution_logos/${logo.file}`}
-                    alt={itemIndex < row.items.length ? logo.name : ""}
-                    width={row.variant === "lg" ? 240 : 150}
-                    height={row.variant === "lg" ? 96 : 52}
-                    unoptimized
-                    loading="lazy"
-                  />
-                </div>
-              ))}
-            </div>
-          </div>
-        ))}
-      </div>
-    </section>
 
     <section className="home-journal home-section section-warm" id="journal"><div className="container journal-grid"><div><SectionHeader number="" label="From the blog" before="Latest" accent="updates" /><div className="blog-list">{blogPosts.slice(0, 3).map((post) => <Link href={`/blog/${post.slug}`} className="blog-row" key={post.slug}><span>{post.date} · Draft</span><strong>{post.title}</strong><span aria-hidden="true"><ArrowUpRightIcon /></span></Link>)}<Link className="text-link" href="/blog">View all articles <span aria-hidden="true"><ArrowRightIcon /></span></Link></div></div><div className="faq-column" id="faq"><SectionHeader number="" label="FAQs" before="Questions from" accent="families" /><Accordion items={faqRows} /><a className="text-link" href="/faqs">Browse all FAQs <span aria-hidden="true"><ArrowRightIcon /></span></a></div></div></section>
 
