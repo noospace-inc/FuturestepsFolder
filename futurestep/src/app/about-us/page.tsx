@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { SectionHeader, StatRow } from "@/components/foundation";
-import { AnimatedHero } from "@/components/animated-hero";
+import { AboutSteppingHero } from "@/components/about-stepping-hero/about-stepping-hero";
 import { AboutGallery } from "@/components/about-gallery";
 import { seoMetadata } from "@/data/seo";
 
@@ -22,7 +22,7 @@ const milestones = [
 
 export default function AboutUsPage() {
   return <div className="about-page">
-    <AnimatedHero />
+    <AboutSteppingHero />
 
     <section className="about-profile about-section" id="company-profile"><div className="container about-profile-grid"><div className="about-profile-copy"><SectionHeader number="01" label="Company Profile" before="A clearer way to" accent="choose your next step" /><p>Future Step Global Edu Services is an education consultancy for students considering MBBS, BDS, engineering and other admission routes. <strong>[CONFIRM WITH CLIENT]</strong></p><p>The profile, counselling process and services on this page should be reviewed by the Future Step team before publication. <strong>[CONFIRM WITH CLIENT]</strong></p><blockquote className="about-pullquote">“A considered choice begins with the right questions.” <span>[CONFIRM WITH CLIENT]</span></blockquote></div><div className="about-profile-photo"><Image src="/images/library-placeholder.webp" alt="Representative placeholder: students in a campus learning space" fill sizes="(max-width: 900px) 100vw, 42vw" quality={60} loading="lazy" /><span>REPLACE: students in a campus learning space</span></div></div></section>
 
