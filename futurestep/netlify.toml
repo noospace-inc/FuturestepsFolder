@@ -1,4 +1,4 @@
-88877777776666[build]
+[build]
   command = "npm run build"
   publish = ".next"
 
