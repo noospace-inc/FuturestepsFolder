@@ -6,10 +6,14 @@ import { EnquiryDrawer, SiteFooter, SiteHeader } from "@/components/site-shell";
 export function SiteFrame({ children }: { children: React.ReactNode }) {
   const [enquiryOpen, setEnquiryOpen] = useState(false);
   const [prefillCollege, setPrefillCollege] = useState("");
+  const [prefillCourse, setPrefillCourse] = useState("");
+  const [downloadPdfOnSuccess, setDownloadPdfOnSuccess] = useState(false);
   useEffect(() => {
     const openWithCollege = (event: Event) => {
-      const detail = (event as CustomEvent<{ collegeName?: string }>).detail;
+      const detail = (event as CustomEvent<{ collegeName?: string; course?: string; downloadPdf?: boolean }>).detail;
       setPrefillCollege(detail?.collegeName ?? "");
+      setPrefillCourse(detail?.course ?? "");
+      setDownloadPdfOnSuccess(Boolean(detail?.downloadPdf));
       setEnquiryOpen(true);
     };
     window.addEventListener("futurestep-open-enquiry", openWithCollege);
@@ -100,6 +104,6 @@ export function SiteFrame({ children }: { children: React.ReactNode }) {
       if (audioContext && audioContext.state !== "closed") void audioContext.close();
     };
   }, []);
-  const openEnquiry = () => { setPrefillCollege(""); setEnquiryOpen(true); };
-  return <><a className="skip-link" href="#main-content">Skip to content</a><SiteHeader onEnquire={openEnquiry} /><main id="main-content">{children}</main><SiteFooter /><EnquiryDrawer open={enquiryOpen} prefillCollege={prefillCollege} onClose={() => setEnquiryOpen(false)} onOpen={openEnquiry} /></>;
+  const openEnquiry = () => { setPrefillCollege(""); setPrefillCourse(""); setDownloadPdfOnSuccess(false); setEnquiryOpen(true); };
+  return <><a className="skip-link" href="#main-content">Skip to content</a><SiteHeader onEnquire={openEnquiry} /><main id="main-content">{children}</main><SiteFooter /><EnquiryDrawer open={enquiryOpen} prefillCollege={prefillCollege} prefillCourse={prefillCourse} downloadPdfOnSuccess={downloadPdfOnSuccess} onClose={() => setEnquiryOpen(false)} onOpen={openEnquiry} /></>;
 }

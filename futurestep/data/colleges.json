@@ -1,17 +1,2150 @@
 {
   "medical": {
     "programme": "MBBS",
-    "sourceStatus": "Awaiting approved college data",
-    "colleges": []
+    "sourceStatus": "Loaded from requirement PDF",
+    "count": 102,
+    "colleges": [
+      {
+        "id": "mbbs-tamil-nadu-chengalpattu-medical-college-1",
+        "name": "Chengalpattu Medical College",
+        "city": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-coimbatore-medical-college-2",
+        "name": "Coimbatore Medical College",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-esic-medical-college-chennai-3",
+        "name": "ESIC Medical College, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-dharmapuri-medical-college-4",
+        "name": "Government Dharmapuri Medical College",
+        "city": "Dharmapuri",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-erode-medical-college-perundurai-5",
+        "name": "Government Erode Medical College, Perundurai",
+        "city": "Perundurai",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-medical-college-tiruppur-6",
+        "name": "Government Medical College, Tiruppur",
+        "city": "Tiruppur",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-medical-college-esic-hospital-coimbatore-7",
+        "name": "Government Medical College & ESIC Hospital, Coimbatore",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-medical-college-dindigul-8",
+        "name": "Government Medical College, Dindigul",
+        "city": "Dindigul",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-medical-college-kallakurichi-9",
+        "name": "Government Medical College, Kallakurichi",
+        "city": "Kallakurichi",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-medical-college-karur-10",
+        "name": "Government Medical College, Karur",
+        "city": "Karur",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-medical-college-krishnagiri-11",
+        "name": "Government Medical College, Krishnagiri",
+        "city": "Krishnagiri",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-medical-college-nagapattinam-12",
+        "name": "Government Medical College, Nagapattinam",
+        "city": "Nagapattinam",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-medical-college-namakkal-13",
+        "name": "Government Medical College, Namakkal",
+        "city": "Namakkal",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-medical-college-omandurar-chennai-14",
+        "name": "Government Medical College, Omandurar, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-medical-college-pudukkottai-15",
+        "name": "Government Medical College, Pudukkottai",
+        "city": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-medical-college-ramanathapuram-16",
+        "name": "Government Medical College, Ramanathapuram",
+        "city": "Ramanathapuram",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-medical-college-the-nilgiris-17",
+        "name": "Government Medical College, The Nilgiris",
+        "city": "The Nilgiris",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-medical-college-thiruvallur-18",
+        "name": "Government Medical College, Thiruvallur",
+        "city": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-medical-college-virudhunagar-19",
+        "name": "Government Medical College, Virudhunagar",
+        "city": "Virudhunagar",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-medical-college-ariyalur-20",
+        "name": "Government Medical College, Ariyalur",
+        "city": "Ariyalur",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-sivagangai-medical-college-21",
+        "name": "Government Sivagangai Medical College",
+        "city": "Sivagangai",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-thiruvannamalai-medical-college-22",
+        "name": "Government Thiruvannamalai Medical College",
+        "city": "Thiruvannamalai",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-vellore-medical-college-23",
+        "name": "Government Vellore Medical College",
+        "city": "Vellore",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-villupuram-medical-college-24",
+        "name": "Government Villupuram Medical College",
+        "city": "Villupuram",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-k-a-p-viswanathan-government-medical-college-trichy-25",
+        "name": "K.A.P. Viswanathan Government Medical College, Trichy",
+        "city": "Trichy",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-kanyakumari-government-medical-college-26",
+        "name": "Kanyakumari Government Medical College",
+        "city": "Kanyakumari",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-kilpauk-medical-college-chennai-27",
+        "name": "Kilpauk Medical College, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-madras-medical-college-chennai-28",
+        "name": "Madras Medical College, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-madurai-medical-college-29",
+        "name": "Madurai Medical College",
+        "city": "Madurai",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-mohan-kumaramangalam-medical-college-salem-30",
+        "name": "Mohan Kumaramangalam Medical College, Salem",
+        "city": "Salem",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-government-medical-college-cuddalore-31",
+        "name": "Government Medical College, Cuddalore",
+        "city": "Cuddalore",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-stanley-medical-college-chennai-32",
+        "name": "Stanley Medical College, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-thanjavur-medical-college-33",
+        "name": "Thanjavur Medical College",
+        "city": "Thanjavur",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-theni-government-medical-college-34",
+        "name": "Theni Government Medical College",
+        "city": "Theni",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-thiruvarur-government-medical-college-35",
+        "name": "Thiruvarur Government Medical College",
+        "city": "Thiruvarur",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-thoothukudi-medical-college-36",
+        "name": "Thoothukudi Medical College",
+        "city": "Thoothukudi",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-tirunelveli-medical-college-37",
+        "name": "Tirunelveli Medical College",
+        "city": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-annai-medical-college-sriperumbudur-38",
+        "name": "Annai Medical College, Sriperumbudur",
+        "city": "Sriperumbudur",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-annapoorna-medical-college-salem-39",
+        "name": "Annapoorna Medical College, Salem",
+        "city": "Salem",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-arunai-medical-college-tiruvannamalai-40",
+        "name": "Arunai Medical College, Tiruvannamalai",
+        "city": "Tiruvannamalai",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-christian-medical-college-vellore-41",
+        "name": "Christian Medical College, Vellore",
+        "city": "Vellore",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-dhanalakshmi-srinivasan-institute-of-medical-sciences-perambalur-42",
+        "name": "Dhanalakshmi Srinivasan Institute of Medical Sciences, Perambalur",
+        "city": "Perambalur",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-dhanalakshmi-srinivasan-medical-college-perambalur-43",
+        "name": "Dhanalakshmi Srinivasan Medical College, Perambalur",
+        "city": "Perambalur",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-indira-medical-college-thiruvallur-44",
+        "name": "Indira Medical College, Thiruvallur",
+        "city": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-kanyakumari-medical-mission-research-centre-45",
+        "name": "Kanyakumari Medical Mission Research Centre",
+        "city": "Kanyakumari",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-karpaga-vinayaga-institute-of-medical-sciences-46",
+        "name": "Karpaga Vinayaga Institute of Medical Sciences",
+        "city": "Tamil Nadu",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-karpagam-faculty-of-medical-sciences-coimbatore-47",
+        "name": "Karpagam Faculty of Medical Sciences, Coimbatore",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-kmch-institute-of-health-sciences-coimbatore-48",
+        "name": "KMCH Institute of Health Sciences, Coimbatore",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-madha-medical-college-chennai-49",
+        "name": "Madha Medical College, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-melmaruvathur-adhiparasakthi-institute-of-medical-sciences-50",
+        "name": "Melmaruvathur Adhiparasakthi Institute of Medical Sciences",
+        "city": "Melmaruvathur",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-nandha-medical-college-erode-51",
+        "name": "Nandha Medical College, Erode",
+        "city": "Erode",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-panimalar-medical-college-chennai-52",
+        "name": "Panimalar Medical College, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-psg-institute-of-medical-sciences-coimbatore-53",
+        "name": "PSG Institute of Medical Sciences, Coimbatore",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-psp-medical-college-kanchipuram-54",
+        "name": "PSP Medical College, Kanchipuram",
+        "city": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-sree-mookambika-institute-of-medical-sciences-55",
+        "name": "Sree Mookambika Institute of Medical Sciences",
+        "city": "Tamil Nadu",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-sri-muthukumaran-medical-college-chennai-56",
+        "name": "Sri Muthukumaran Medical College, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-sri-venkateswaraa-medical-college-chennai-57",
+        "name": "Sri Venkateswaraa Medical College, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-srinivasan-medical-college-trichy-58",
+        "name": "Srinivasan Medical College, Trichy",
+        "city": "Trichy",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-st-peters-medical-college-krishnagiri-59",
+        "name": "St. Peters Medical College, Krishnagiri",
+        "city": "Krishnagiri",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-swamy-vivekanandha-medical-college-namakkal-60",
+        "name": "Swamy Vivekanandha Medical College, Namakkal",
+        "city": "Namakkal",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-tagore-medical-college-chennai-61",
+        "name": "Tagore Medical College, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-takshashila-medical-college-villupuram-62",
+        "name": "Takshashila Medical College, Villupuram",
+        "city": "Villupuram",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-trichy-srm-medical-college-trichy-63",
+        "name": "Trichy SRM Medical College, Trichy",
+        "city": "Trichy",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-velammal-medical-college-madurai-64",
+        "name": "Velammal Medical College, Madurai",
+        "city": "Madurai",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-acs-medical-college-chennai-65",
+        "name": "ACS Medical College, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-bhaarath-medical-college-chennai-66",
+        "name": "Bhaarath Medical College, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-chettinad-hospital-research-institute-67",
+        "name": "Chettinad Hospital & Research Institute",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-j-r-medical-college-villupuram-68",
+        "name": "J.R. Medical College, Villupuram",
+        "city": "Villupuram",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-meenakshi-medical-college-kanchipuram-69",
+        "name": "Meenakshi Medical College, Kanchipuram",
+        "city": "Kanchipuram",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-saveetha-medical-college-70",
+        "name": "Saveetha Medical College",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-shri-sathya-sai-medical-college-71",
+        "name": "Shri Sathya Sai Medical College",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-sree-balaji-medical-college-chennai-72",
+        "name": "Sree Balaji Medical College, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-sri-lalithambigai-medical-college-chennai-73",
+        "name": "Sri Lalithambigai Medical College, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-sri-ramachandra-medical-college-chennai-74",
+        "name": "Sri Ramachandra Medical College, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-srm-medical-college-kattankulathur-75",
+        "name": "SRM Medical College, Kattankulathur",
+        "city": "Kattankulathur",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-tamil-nadu-vels-medical-college-chennai-76",
+        "name": "VELS Medical College, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-tamil-nadu-vmkv-medical-college-salem-77",
+        "name": "VMKV Medical College, Salem",
+        "city": "Salem",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-puducherry-indira-gandhi-medical-college-research-institute-government-78",
+        "name": "Indira Gandhi Medical College & Research Institute – Government",
+        "city": "Puducherry",
+        "state": "Puducherry",
+        "type": "Government",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-puducherry-jipmer-puducherry-central-institution-79",
+        "name": "JIPMER, Puducherry – Central Institution",
+        "city": "Puducherry",
+        "state": "Puducherry",
+        "type": "Government",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-puducherry-jipmer-karaikal-central-institution-80",
+        "name": "JIPMER, Karaikal – Central Institution",
+        "city": "Karaikal",
+        "state": "Puducherry",
+        "type": "Government",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-puducherry-pondicherry-institute-of-medical-sciences-81",
+        "name": "Pondicherry Institute of Medical Sciences",
+        "city": "Puducherry",
+        "state": "Puducherry",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-puducherry-sri-manakula-vinayagar-medical-college-82",
+        "name": "Sri Manakula Vinayagar Medical College",
+        "city": "Puducherry",
+        "state": "Puducherry",
+        "type": "Private",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-puducherry-sri-venkateswaraa-medical-college-83",
+        "name": "Sri Venkateswaraa Medical College",
+        "city": "Puducherry",
+        "state": "Puducherry",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-puducherry-aarupadai-veedu-medical-college-84",
+        "name": "Aarupadai Veedu Medical College",
+        "city": "Puducherry",
+        "state": "Puducherry",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-puducherry-mahatma-gandhi-medical-college-research-institute-85",
+        "name": "Mahatma Gandhi Medical College & Research Institute",
+        "city": "Puducherry",
+        "state": "Puducherry",
+        "type": "Private",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-puducherry-sri-lakshmi-narayana-institute-of-medical-sciences-86",
+        "name": "Sri Lakshmi Narayana Institute of Medical Sciences",
+        "city": "Puducherry",
+        "state": "Puducherry",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-puducherry-vinayaka-missions-medical-college-karaikal-87",
+        "name": "Vinayaka Missions Medical College, Karaikal",
+        "city": "Karaikal",
+        "state": "Puducherry",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-karnataka-bengaluru-st-john-s-medical-college-88",
+        "name": "St. John's Medical College",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "type": "Private",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-karnataka-bengaluru-m-s-ramaiah-medical-college-89",
+        "name": "M.S. Ramaiah Medical College",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-karnataka-bengaluru-kempegowda-institute-of-medical-sciences-90",
+        "name": "Kempegowda Institute of Medical Sciences",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-karnataka-bengaluru-dr-b-r-ambedkar-medical-college-91",
+        "name": "Dr. B.R. Ambedkar Medical College",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "type": "Private",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-karnataka-bengaluru-vydehi-institute-of-medical-sciences-92",
+        "name": "Vydehi Institute of Medical Sciences",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-karnataka-bengaluru-mvj-medical-college-93",
+        "name": "MVJ Medical College",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-karnataka-bengaluru-the-oxford-medical-college-94",
+        "name": "The Oxford Medical College",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "type": "Private",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-karnataka-bengaluru-east-point-college-of-medical-sciences-95",
+        "name": "East Point College of Medical Sciences",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-karnataka-bengaluru-akash-institute-of-medical-sciences-96",
+        "name": "Akash Institute of Medical Sciences",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-karnataka-bengaluru-sapthagiri-institute-of-medical-sciences-97",
+        "name": "Sapthagiri Institute of Medical Sciences",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "type": "Private",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-karnataka-bengaluru-pes-university-institute-of-medical-sciences-98",
+        "name": "PES University Institute of Medical Sciences",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-karnataka-bengaluru-bgs-medical-college-hospital-99",
+        "name": "BGS Medical College & Hospital",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "mbbs-karnataka-bengaluru-rajarajeswari-medical-college-hospital-100",
+        "name": "RajaRajeswari Medical College & Hospital",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "type": "Private",
+        "photo": "/images/campus-medical.jpg"
+      },
+      {
+        "id": "mbbs-karnataka-bengaluru-sri-siddhartha-institute-of-medical-sciences-research-centre-t-begur-bengaluru-rural-101",
+        "name": "Sri Siddhartha Institute of Medical Sciences & Research Centre, T. Begur (Bengaluru Rural)",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "mbbs-karnataka-bengaluru-jss-medical-college-mysuru-deemed-university-mcc-102",
+        "name": "JSS Medical College, Mysuru – Deemed University (MCC)",
+        "city": "Mysuru",
+        "state": "Karnataka",
+        "type": "Deemed",
+        "photo": "/images/library-placeholder.webp"
+      }
+    ]
   },
   "dental": {
     "programme": "BDS",
-    "sourceStatus": "Awaiting approved college data",
-    "colleges": []
+    "sourceStatus": "Loaded from requirement PDF",
+    "count": 30,
+    "colleges": [
+      {
+        "id": "bds-tamil-nadu-tamil-nadu-government-dental-college-hospital-chennai-1",
+        "name": "Tamil Nadu Government Dental College & Hospital, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/campus-dental.jpg"
+      },
+      {
+        "id": "bds-tamil-nadu-government-dental-college-hospital-cuddalore-2",
+        "name": "Government Dental College & Hospital, Cuddalore",
+        "city": "Cuddalore",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-government-dental-college-pudukkottai-3",
+        "name": "Government Dental College, Pudukkottai",
+        "city": "Pudukkottai",
+        "state": "Tamil Nadu",
+        "type": "Government",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-adhiparasakthi-dental-college-hospital-melmaruvathur-4",
+        "name": "Adhiparasakthi Dental College & Hospital, Melmaruvathur",
+        "city": "Melmaruvathur",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-dental.jpg"
+      },
+      {
+        "id": "bds-tamil-nadu-asan-memorial-dental-college-hospital-chengalpattu-5",
+        "name": "Asan Memorial Dental College & Hospital, Chengalpattu",
+        "city": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-best-dental-science-college-madurai-6",
+        "name": "Best Dental Science College, Madurai",
+        "city": "Madurai",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-c-s-i-college-of-dental-sciences-research-madurai-7",
+        "name": "C.S.I. College of Dental Sciences & Research, Madurai",
+        "city": "Madurai",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-dental.jpg"
+      },
+      {
+        "id": "bds-tamil-nadu-dhanalakshmi-srinivasan-dental-college-perambalur-8",
+        "name": "Dhanalakshmi Srinivasan Dental College, Perambalur",
+        "city": "Perambalur",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-j-k-k-nataraja-dental-college-hospital-komarapalayam-9",
+        "name": "J.K.K. Nataraja Dental College & Hospital, Komarapalayam",
+        "city": "Komarapalayam",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-k-s-r-institute-of-dental-science-research-tiruchengode-10",
+        "name": "K.S.R. Institute of Dental Science & Research, Tiruchengode",
+        "city": "Tiruchengode",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-dental.jpg"
+      },
+      {
+        "id": "bds-tamil-nadu-karpaga-vinayaga-institute-of-dental-sciences-kancheepuram-11",
+        "name": "Karpaga Vinayaga Institute of Dental Sciences, Kancheepuram",
+        "city": "Kancheepuram",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-madha-dental-college-hospital-chennai-12",
+        "name": "Madha Dental College & Hospital, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-nandha-dental-college-hospital-erode-13",
+        "name": "Nandha Dental College & Hospital, Erode",
+        "city": "Erode",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-dental.jpg"
+      },
+      {
+        "id": "bds-tamil-nadu-priyadarshini-dental-college-hospital-thiruvallur-14",
+        "name": "Priyadarshini Dental College & Hospital, Thiruvallur",
+        "city": "Thiruvallur",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-r-v-s-dental-college-hospital-coimbatore-15",
+        "name": "R.V.S. Dental College & Hospital, Coimbatore",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-ragas-dental-college-hospital-chennai-16",
+        "name": "Ragas Dental College & Hospital, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-dental.jpg"
+      },
+      {
+        "id": "bds-tamil-nadu-rajas-dental-college-hospital-tirunelveli-17",
+        "name": "Rajas Dental College & Hospital, Tirunelveli",
+        "city": "Tirunelveli",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-sri-ramakrishna-dental-college-hospital-coimbatore-18",
+        "name": "Sri Ramakrishna Dental College & Hospital, Coimbatore",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-sri-venkateswara-dental-college-hospital-chennai-19",
+        "name": "Sri Venkateswara Dental College & Hospital, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-dental.jpg"
+      },
+      {
+        "id": "bds-tamil-nadu-tagore-dental-college-hospital-chennai-20",
+        "name": "Tagore Dental College & Hospital, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-vivekanandha-dental-college-for-women-namakkal-21",
+        "name": "Vivekanandha Dental College for Women, Namakkal",
+        "city": "Namakkal",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-sree-mookambika-institute-of-dental-sciences-kanyakumari-22",
+        "name": "Sree Mookambika Institute of Dental Sciences, Kanyakumari",
+        "city": "Kanyakumari",
+        "state": "Tamil Nadu",
+        "type": "Private",
+        "photo": "/images/campus-dental.jpg"
+      },
+      {
+        "id": "bds-tamil-nadu-meenakshi-ammal-dental-college-hospital-chennai-23",
+        "name": "Meenakshi Ammal Dental College & Hospital, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-saveetha-dental-college-hospital-chennai-24",
+        "name": "Saveetha Dental College & Hospital, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-sree-balaji-dental-college-hospital-chennai-25",
+        "name": "Sree Balaji Dental College & Hospital, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/images/campus-dental.jpg"
+      },
+      {
+        "id": "bds-tamil-nadu-sri-ramachandra-dental-college-hospital-chennai-26",
+        "name": "Sri Ramachandra Dental College & Hospital, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-srm-dental-college-ramapuram-chennai-27",
+        "name": "SRM Dental College, Ramapuram, Chennai",
+        "city": "Ramapuram",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/images/library-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-srm-kattankulathur-dental-college-hospital-28",
+        "name": "SRM Kattankulathur Dental College & Hospital",
+        "city": "Kattankulathur",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/images/campus-dental.jpg"
+      },
+      {
+        "id": "bds-tamil-nadu-thai-moogambigai-dental-college-hospital-chennai-29",
+        "name": "Thai Moogambigai Dental College & Hospital, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "bds-tamil-nadu-vinayaka-mission-s-sankarachariyar-dental-college-salem-30",
+        "name": "Vinayaka Mission's Sankarachariyar Dental College, Salem",
+        "city": "Salem",
+        "state": "Tamil Nadu",
+        "type": "Deemed",
+        "photo": "/images/library-placeholder.webp"
+      }
+    ]
   },
   "engineering": {
     "programme": "Engineering",
-    "sourceStatus": "Awaiting approved college data",
-    "colleges": []
+    "sourceStatus": "Loaded from requirement PDF",
+    "count": 119,
+    "colleges": [
+      {
+        "id": "eng-tamil-nadu-vellore-institute-of-technology-vit-1",
+        "name": "Vellore Institute of Technology (VIT)",
+        "city": "Vellore",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Deemed",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-srm-university-kattankulathur-2",
+        "name": "SRM University, Kattankulathur",
+        "city": "Kattankulathur",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Deemed",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-srm-university-ramapuram-3",
+        "name": "SRM University, Ramapuram",
+        "city": "Ramapuram",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Deemed",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-srm-university-vadapalani-4",
+        "name": "SRM University, Vadapalani",
+        "city": "Vadapalani",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Deemed",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-sathyabama-institute-of-science-and-technology-chennai-5",
+        "name": "Sathyabama Institute of Science and Technology, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Deemed",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-dhanalakshmi-srinivasan-university-chengalpattu-6",
+        "name": "Dhanalakshmi Srinivasan University, Chengalpattu",
+        "city": "Chengalpattu",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-dhanalakshmi-srinivasan-college-of-engineering-technology-ecr-7",
+        "name": "Dhanalakshmi Srinivasan College of Engineering & Technology, ECR",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-saveetha-university-chennai-8",
+        "name": "Saveetha University, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Deemed",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-chettinad-academy-of-research-and-education-chennai-9",
+        "name": "Chettinad Academy of Research and Education, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Deemed",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-kalasalingam-academy-of-research-and-education-chennai-10",
+        "name": "Kalasalingam Academy of Research and Education, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Deemed",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-vinayaka-mission-s-research-foundation-chennai-11",
+        "name": "Vinayaka Mission's Research Foundation, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Deemed",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-vel-tech-rangarajan-dr-sagunthala-r-d-institute-chennai-12",
+        "name": "Vel Tech Rangarajan Dr. Sagunthala R&D Institute, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Deemed",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-vels-institute-of-science-technology-and-advanced-studies-chennai-13",
+        "name": "Vels Institute of Science, Technology and Advanced Studies, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Deemed",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-dr-m-g-r-educational-and-research-institute-chennai-14",
+        "name": "Dr. M.G.R. Educational and Research Institute, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Deemed",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-takshashila-university-villupuram-15",
+        "name": "Takshashila University, Villupuram",
+        "city": "Villupuram",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-sree-balaji-institute-of-science-and-technology-chromepet-16",
+        "name": "Sree Balaji Institute of Science and Technology, Chromepet",
+        "city": "Chromepet",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-bharath-institute-of-higher-education-and-research-chennai-17",
+        "name": "Bharath Institute of Higher Education and Research, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Deemed",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-jeppiaar-university-chennai-18",
+        "name": "Jeppiaar University, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Deemed",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-amet-university-chennai-19",
+        "name": "AMET University, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Deemed",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-agni-college-of-technology-chennai-20",
+        "name": "Agni College of Technology, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-anand-institute-of-higher-technology-chennai-21",
+        "name": "Anand Institute of Higher Technology, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-sri-balaji-arts-science-college-co-education-chennai-22",
+        "name": "Sri Balaji Arts & Science College (Co-Education), Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-peri-institute-of-technology-chennai-23",
+        "name": "Peri Institute of Technology, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-sri-venkateswara-college-of-technology-chennai-24",
+        "name": "Sri Venkateswara College of Technology, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-dhaanish-college-of-engineering-chennai-25",
+        "name": "DhaanIsh College of Engineering, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-j-n-n-institute-of-engineering-chennai-26",
+        "name": "J.N.N. Institute of Engineering, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-p-b-college-of-engineering-chennai-27",
+        "name": "P.B. College of Engineering, Chennai",
+        "city": "Chennai",
+        "state": "Tamil Nadu",
+        "zone": "Chennai Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-amrita-school-of-engineering-coimbatore-28",
+        "name": "Amrita School of Engineering, Coimbatore",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Deemed",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-psg-college-of-technology-coimbatore-29",
+        "name": "PSG College of Technology, Coimbatore",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-kumaraguru-college-of-technology-coimbatore-30",
+        "name": "Kumaraguru College of Technology, Coimbatore",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-sri-krishna-college-of-technology-coimbatore-31",
+        "name": "Sri Krishna College of Technology, Coimbatore",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-kpr-institute-of-engineering-and-technology-coimbatore-32",
+        "name": "KPR Institute of Engineering and Technology, Coimbatore",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-sri-eshwar-college-of-engineering-coimbatore-33",
+        "name": "Sri Eshwar College of Engineering, Coimbatore",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-karpagam-group-of-institutions-34",
+        "name": "Karpagam Group of Institutions",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-dhanalakshmi-srinivasan-college-of-engineering-35",
+        "name": "Dhanalakshmi Srinivasan College of Engineering",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-rathinam-group-of-institutions-36",
+        "name": "Rathinam Group of Institutions",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-hindusthan-college-of-engineering-and-technology-37",
+        "name": "Hindusthan College of Engineering and Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-study-world-college-of-engineering-38",
+        "name": "Study World College of Engineering",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-easa-college-of-engineering-and-technology-39",
+        "name": "EASA College of Engineering and Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-sree-sakthi-engineering-college-40",
+        "name": "Sree Sakthi Engineering College",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-kit-kalaignar-karunanidhi-institute-of-technology-41",
+        "name": "KIT – Kalaignar Karunanidhi Institute of Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-dr-n-g-p-institute-of-technology-42",
+        "name": "Dr. N.G.P. Institute of Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-kgisl-institute-of-technology-43",
+        "name": "KGISL Institute of Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-nehru-institute-of-engineering-and-technology-44",
+        "name": "Nehru Institute of Engineering and Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-rvs-college-of-engineering-and-technology-45",
+        "name": "RVS College of Engineering and Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-sri-ranganathar-institute-of-engineering-and-technology-46",
+        "name": "Sri Ranganathar Institute of Engineering and Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-ppg-institute-of-technology-47",
+        "name": "PPG Institute of Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-info-institute-of-engineering-48",
+        "name": "Info Institute of Engineering",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-adithya-institute-of-technology-49",
+        "name": "Adithya Institute of Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-akshaya-college-of-engineering-and-technology-50",
+        "name": "Akshaya College of Engineering and Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-suguna-college-of-engineering-51",
+        "name": "Suguna College of Engineering",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-jct-college-of-engineering-technology-52",
+        "name": "JCT College of Engineering & Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-ciet-coimbatore-institute-of-engineering-and-technology-53",
+        "name": "CIET – Coimbatore Institute of Engineering and Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-united-institute-of-technology-54",
+        "name": "United Institute of Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-jansons-institute-of-technology-55",
+        "name": "Jansons Institute of Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-sns-college-of-engineering-56",
+        "name": "SNS College of Engineering",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-cms-college-of-engineering-and-technology-57",
+        "name": "CMS College of Engineering and Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-christ-the-king-engineering-college-58",
+        "name": "Christ The King Engineering College",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Deemed",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-kathir-college-of-engineering-autonomous-59",
+        "name": "Kathir College of Engineering (Autonomous)",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-sasurie-group-of-institutions-60",
+        "name": "Sasurie Group of Institutions",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-dhaanish-ahmed-institute-of-technology-61",
+        "name": "DhaanIsh Ahmed Institute of Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-vsb-college-of-engineering-62",
+        "name": "VSB College of Engineering",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-arjun-college-of-technology-63",
+        "name": "Arjun College of Technology",
+        "city": "Coimbatore",
+        "state": "Tamil Nadu",
+        "zone": "Coimbatore Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-mahendra-groups-of-institutions-64",
+        "name": "Mahendra Groups of Institutions",
+        "city": "Salem / Namakkal",
+        "state": "Tamil Nadu",
+        "zone": "Salem–Namakkal–Erode Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-paavai-groups-of-institutions-65",
+        "name": "Paavai Groups of Institutions",
+        "city": "Salem / Namakkal",
+        "state": "Tamil Nadu",
+        "zone": "Salem–Namakkal–Erode Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-muthayammal-engineering-college-66",
+        "name": "Muthayammal Engineering College",
+        "city": "Salem / Namakkal",
+        "state": "Tamil Nadu",
+        "zone": "Salem–Namakkal–Erode Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-erode-sengunthar-engineering-college-67",
+        "name": "Erode Sengunthar Engineering College",
+        "city": "Erode",
+        "state": "Tamil Nadu",
+        "zone": "Salem–Namakkal–Erode Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-sengunthar-engineering-college-tiruchengode-68",
+        "name": "Sengunthar Engineering College, Tiruchengode",
+        "city": "Tiruchengode",
+        "state": "Tamil Nadu",
+        "zone": "Salem–Namakkal–Erode Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-ganamani-college-of-technology-69",
+        "name": "Ganamani College of Technology",
+        "city": "Salem / Namakkal",
+        "state": "Tamil Nadu",
+        "zone": "Salem–Namakkal–Erode Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-r-p-sarathy-college-of-engineering-70",
+        "name": "R.P. Sarathy College of Engineering",
+        "city": "Salem / Namakkal",
+        "state": "Tamil Nadu",
+        "zone": "Salem–Namakkal–Erode Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-excel-engineering-college-71",
+        "name": "Excel Engineering College",
+        "city": "Salem / Namakkal",
+        "state": "Tamil Nadu",
+        "zone": "Salem–Namakkal–Erode Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-selvam-college-of-technology-72",
+        "name": "Selvam College of Technology",
+        "city": "Salem / Namakkal",
+        "state": "Tamil Nadu",
+        "zone": "Salem–Namakkal–Erode Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-ganesh-college-of-engineering-73",
+        "name": "Ganesh College of Engineering",
+        "city": "Salem / Namakkal",
+        "state": "Tamil Nadu",
+        "zone": "Salem–Namakkal–Erode Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-vinayaka-mission-s-kirupananda-variyar-engineering-college-74",
+        "name": "Vinayaka Mission's Kirupananda Variyar Engineering College",
+        "city": "Salem / Namakkal",
+        "state": "Tamil Nadu",
+        "zone": "Salem–Namakkal–Erode Zone",
+        "type": "Deemed",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-sri-shanmugha-college-of-engineering-and-technology-75",
+        "name": "Sri Shanmugha College of Engineering and Technology",
+        "city": "Salem / Namakkal",
+        "state": "Tamil Nadu",
+        "zone": "Salem–Namakkal–Erode Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-avs-engineering-college-76",
+        "name": "AVS Engineering College",
+        "city": "Salem / Namakkal",
+        "state": "Tamil Nadu",
+        "zone": "Salem–Namakkal–Erode Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-annapoorana-engineering-college-77",
+        "name": "Annapoorana Engineering College",
+        "city": "Salem / Namakkal",
+        "state": "Tamil Nadu",
+        "zone": "Salem–Namakkal–Erode Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-sri-venkateswara-college-of-engineering-and-technology-78",
+        "name": "Sri Venkateswara College of Engineering and Technology",
+        "city": "Salem / Namakkal",
+        "state": "Tamil Nadu",
+        "zone": "Salem–Namakkal–Erode Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-dhanalakshmi-srinivasan-engineering-college-trichy-79",
+        "name": "Dhanalakshmi Srinivasan Engineering College, Trichy",
+        "city": "Trichy",
+        "state": "Tamil Nadu",
+        "zone": "Trichy Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-dhanalakshmi-srinivasan-engineering-college-perambalur-80",
+        "name": "Dhanalakshmi Srinivasan Engineering College, Perambalur",
+        "city": "Perambalur",
+        "state": "Tamil Nadu",
+        "zone": "Trichy Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-care-group-of-institutions-trichy-81",
+        "name": "CARE Group of Institutions, Trichy",
+        "city": "Trichy",
+        "state": "Tamil Nadu",
+        "zone": "Trichy Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-m-a-m-college-of-engineering-and-technology-trichy-82",
+        "name": "M.A.M. College of Engineering and Technology, Trichy",
+        "city": "Trichy",
+        "state": "Tamil Nadu",
+        "zone": "Trichy Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-indra-ganesan-college-of-engineering-trichy-83",
+        "name": "Indra Ganesan College of Engineering, Trichy",
+        "city": "Trichy",
+        "state": "Tamil Nadu",
+        "zone": "Trichy Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-shivani-engineering-college-trichy-84",
+        "name": "Shivani Engineering College, Trichy",
+        "city": "Trichy",
+        "state": "Tamil Nadu",
+        "zone": "Trichy Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-imayam-college-of-engineering-trichy-85",
+        "name": "Imayam College of Engineering, Trichy",
+        "city": "Trichy",
+        "state": "Tamil Nadu",
+        "zone": "Trichy Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-j-j-college-of-engineering-and-technology-trichy-86",
+        "name": "J.J. College of Engineering and Technology, Trichy",
+        "city": "Trichy",
+        "state": "Tamil Nadu",
+        "zone": "Trichy Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-oxford-engineering-college-trichy-87",
+        "name": "Oxford Engineering College, Trichy",
+        "city": "Trichy",
+        "state": "Tamil Nadu",
+        "zone": "Trichy Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-mother-teresa-college-of-engineering-and-technology-pudukottai-88",
+        "name": "Mother Teresa College of Engineering and Technology, Pudukottai",
+        "city": "Pudukottai",
+        "state": "Tamil Nadu",
+        "zone": "Trichy Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-chendurann-college-of-engineering-pudukottai-89",
+        "name": "Chendurann College of Engineering, Pudukottai",
+        "city": "Pudukottai",
+        "state": "Tamil Nadu",
+        "zone": "Trichy Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-periyar-maniammai-institute-of-science-and-technology-thanjavur-90",
+        "name": "Periyar Maniammai Institute of Science and Technology, Thanjavur",
+        "city": "Thanjavur",
+        "state": "Tamil Nadu",
+        "zone": "Trichy Zone",
+        "type": "Deemed",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-jamal-mohamed-college-trichy-91",
+        "name": "Jamal Mohamed College, Trichy",
+        "city": "Trichy",
+        "state": "Tamil Nadu",
+        "zone": "Trichy Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-gtn-engineering-college-dindigul-92",
+        "name": "GTN Engineering College, Dindigul",
+        "city": "Dindigul",
+        "state": "Tamil Nadu",
+        "zone": "Trichy Zone",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-tamil-nadu-m-i-e-t-engineering-college-trichy-93",
+        "name": "M.I.E.T. Engineering College, Trichy",
+        "city": "Trichy",
+        "state": "Tamil Nadu",
+        "zone": "Trichy Zone",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-tamil-nadu-sudharsan-engineering-college-pudukottai-94",
+        "name": "Sudharsan Engineering College, Pudukottai",
+        "city": "Pudukottai",
+        "state": "Tamil Nadu",
+        "zone": "Trichy Zone",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-christ-deemed-to-be-university-bengaluru-95",
+        "name": "CHRIST (Deemed to be University), Bengaluru",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Deemed",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-b-m-s-college-of-engineering-96",
+        "name": "B.M.S. College of Engineering",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-ramaiah-institute-of-technology-97",
+        "name": "Ramaiah Institute of Technology",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-r-v-college-of-engineering-98",
+        "name": "R.V. College of Engineering",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-bangalore-institute-of-technology-99",
+        "name": "Bangalore Institute of Technology",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-nitte-meenakshi-institute-of-technology-100",
+        "name": "Nitte Meenakshi Institute of Technology",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-dayananda-sagar-college-of-engineering-101",
+        "name": "Dayananda Sagar College of Engineering",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-cmr-institute-of-technology-102",
+        "name": "CMR Institute of Technology",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-m-s-ramaiah-university-of-applied-sciences-103",
+        "name": "M.S. Ramaiah University of Applied Sciences",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Deemed",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-jss-academy-of-technical-education-104",
+        "name": "JSS Academy of Technical Education",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-the-oxford-college-of-engineering-105",
+        "name": "The Oxford College of Engineering",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-m-v-j-college-of-engineering-106",
+        "name": "M.V.J. College of Engineering",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-r-n-s-institute-of-technology-107",
+        "name": "R.N.S. Institute of Technology",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-sri-sairam-college-of-engineering-108",
+        "name": "Sri Sairam College of Engineering",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-presidency-university-109",
+        "name": "Presidency University",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Deemed",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-cambridge-institute-of-technology-110",
+        "name": "Cambridge Institute of Technology",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-dayananda-sagar-academy-of-technology-and-management-111",
+        "name": "Dayananda Sagar Academy of Technology and Management",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-t-john-institute-of-technology-112",
+        "name": "T. John Institute of Technology",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-pes-university-113",
+        "name": "PES University",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Deemed",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-new-horizon-college-of-engineering-114",
+        "name": "New Horizon College of Engineering",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-bms-institute-of-technology-and-management-115",
+        "name": "BMS Institute of Technology and Management",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-reva-university-116",
+        "name": "REVA University",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Deemed",
+        "photo": "/assets/campus.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-dr-ambedkar-institute-of-technology-117",
+        "name": "Dr. Ambedkar Institute of Technology",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/images/campus-placeholder.webp"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-jain-deemed-to-be-university-118",
+        "name": "JAIN (Deemed-to-be University)",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Deemed",
+        "photo": "/images/campus-engineering.jpg"
+      },
+      {
+        "id": "eng-karnataka-bengaluru-acharya-institute-of-technology-119",
+        "name": "Acharya Institute of Technology",
+        "city": "Bengaluru",
+        "state": "Karnataka",
+        "zone": "Bengaluru",
+        "type": "Private",
+        "photo": "/assets/campus.jpg"
+      }
+    ]
   }
 }

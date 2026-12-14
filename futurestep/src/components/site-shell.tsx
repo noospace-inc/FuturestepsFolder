@@ -108,7 +108,21 @@ export function SiteFooter() {
   </footer>;
 }
 
-export function EnquiryDrawer({ open, onClose, onOpen, prefillCollege = "" }: { open: boolean; onClose: () => void; onOpen: () => void; prefillCollege?: string }) {
+export function EnquiryDrawer({
+  open,
+  onClose,
+  onOpen,
+  prefillCollege = "",
+  prefillCourse = "",
+  downloadPdfOnSuccess = false,
+}: {
+  open: boolean;
+  onClose: () => void;
+  onOpen: () => void;
+  prefillCollege?: string;
+  prefillCourse?: string;
+  downloadPdfOnSuccess?: boolean;
+}) {
   const [status, setStatus] = useState("");
   const drawerRef = useRef<HTMLElement>(null);
   useEffect(() => {
@@ -136,7 +150,18 @@ export function EnquiryDrawer({ open, onClose, onOpen, prefillCollege = "" }: { 
     try {
       const response = await fetch("/api/enquiry", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
       const result = await response.json();
-      if (response.ok) { window.location.assign("/thank-you/enquiry"); return; }
+      if (response.ok) {
+        if (downloadPdfOnSuccess) {
+          onClose();
+          const cleanup = () => document.body.classList.remove("print-college-list");
+          document.body.classList.add("print-college-list");
+          window.addEventListener("afterprint", cleanup, { once: true });
+          window.setTimeout(() => window.print(), 180);
+          return;
+        }
+        window.location.assign("/thank-you/enquiry");
+        return;
+      }
       setStatus(result.error ?? "Please check the form and try again.");
     } catch { setStatus("We could not send your enquiry. Please try again."); }
   }
@@ -155,10 +180,10 @@ export function EnquiryDrawer({ open, onClose, onOpen, prefillCollege = "" }: { 
     </div>
     <div className="mobile-action-bar"><a href={phoneHref} aria-label="Call Future Step" aria-disabled={!siteData.contact.phone}>Call</a><a href={wa} target={siteData.contact.whatsapp ? "_blank" : undefined} rel="noreferrer">WhatsApp</a><button onClick={onOpen}>Enquire Now</button></div>
     {open && <div className="drawer-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) onClose(); }}>
-      <aside ref={drawerRef} className="enquiry-drawer" role="dialog" aria-modal="true" aria-labelledby="enquiry-heading"><div className="drawer-top"><div><p className="eyebrow">Start a conversation</p><h2 id="enquiry-heading" className="display">Enquire now</h2></div><button className="drawer-close" onClick={onClose} aria-label="Close enquiry form"><CloseIcon /></button></div>
-        <form className="enquiry-form" onSubmit={submit}>
-          <div className="form-grid"><Field label="Name" name="name" required autoComplete="name"/><Field label="Phone" name="phone" type="tel" required autoComplete="tel"/><Field label="Email" name="email" type="email" autoComplete="email"/><Field label="Course interested in" name="course" as="select" options={["MBBS", "BDS", "Engineering", "Nursing", "Law", "Other"]}/><Field label="College interested in" name="college" defaultValue={prefillCollege}/><Field label="Preferred state" name="state" as="select" options={states}/><Field label="Class 12 percentage" name="marks" inputMode="decimal"/><Field label="Message" name="message" as="textarea" className="field-full"/><div className="honeypot" aria-hidden="true"><label htmlFor="website">Leave this field blank</label><input id="website" name="website" tabIndex={-1} autoComplete="off"/></div></div>
-          <label className="consent-row"><input type="checkbox" name="consent" required/><span>I agree to be contacted about my education enquiry.</span></label><button className="button button-primary" type="submit">Send enquiry <span aria-hidden="true"><ArrowUpRightIcon /></span></button><p className="form-status" role="status" aria-live="polite">{status}</p>
+      <aside ref={drawerRef} className="enquiry-drawer" role="dialog" aria-modal="true" aria-labelledby="enquiry-heading"><div className="drawer-top"><div><p className="eyebrow">{downloadPdfOnSuccess ? "Download college list (PDF)" : "Start a conversation"}</p><h2 id="enquiry-heading" className="display">{downloadPdfOnSuccess ? "Fill course details to download" : "Enquire now"}</h2></div><button className="drawer-close" onClick={onClose} aria-label="Close enquiry form"><CloseIcon /></button></div>
+        <form key={`${prefillCourse}-${prefillCollege}-${downloadPdfOnSuccess}`} className="enquiry-form" onSubmit={submit}>
+          <div className="form-grid"><Field label="Name" name="name" required autoComplete="name"/><Field label="Phone" name="phone" type="tel" required autoComplete="tel"/><Field label="Email" name="email" type="email" autoComplete="email"/><Field label="Course interested in" name="course" as="select" defaultValue={prefillCourse} options={["MBBS", "BDS", "Engineering", "Nursing", "Law", "Other"]}/><Field label="College interested in" name="college" defaultValue={prefillCollege}/><Field label="Preferred state" name="state" as="select" options={states}/><Field label="Class 12 percentage" name="marks" inputMode="decimal"/><Field label="Message" name="message" as="textarea" className="field-full"/><div className="honeypot" aria-hidden="true"><label htmlFor="website">Leave this field blank</label><input id="website" name="website" tabIndex={-1} autoComplete="off"/></div></div>
+          <label className="consent-row"><input type="checkbox" name="consent" required/><span>I agree to be contacted about my education enquiry.</span></label><button className="button button-primary" type="submit">{downloadPdfOnSuccess ? "Submit & Download PDF" : "Send enquiry"} <span aria-hidden="true"><ArrowUpRightIcon /></span></button><p className="form-status" role="status" aria-live="polite">{status}</p>
         </form>
       </aside>
     </div>}

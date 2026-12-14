@@ -37,7 +37,8 @@ function CountValue({ value, suffix = "" }: { value: number | string; suffix?: s
     observer.observe(node);
     return () => { observer?.disconnect(); cancelAnimationFrame(frame); };
   }, [value, suffix]);
-  return <span className={typeof value === "number" ? undefined : "stat-pending"} ref={ref}>{typeof value === "number" ? `0${suffix}` : value}</span>;
+  const isPlaceholder = typeof value === "string" && /REPLACE|CONFIRM|PENDING/i.test(value);
+  return <span className={isPlaceholder ? "stat-pending" : undefined} ref={ref}>{typeof value === "number" ? `0${suffix}` : value}</span>;
 }
 
 export function RuledList({ items }: { items: { title: string; text: string }[] }) {

@@ -1,11 +1,1965 @@
 {
-  "sourceStatus": "Awaiting the requirement PDF, pages 3-7",
-  "recordFields": ["id", "name", "city", "state", "category", "counselling", "type", "region"],
-  "clientNotes": [
-    "Tamil Nadu groups in the brief: Government Medical Colleges - TN Medical Selection (37); Private Medical Colleges - TN Medical Selection (27); Deemed Universities - MCC Counselling (13). College names and order still require the PDF.",
-    "Puducherry groups in the brief: Government / Central Institutions (3); Private Medical Colleges as listed in the PDF. The private list has three groups with numbering restarting at 1; merge them into one Private list and preserve source order.",
-    "Bengaluru notes in the brief: Private Medical Colleges - KEA (12 plus the extra colleges listed after); JSS Medical College, Mysuru - Deemed (MCC). Place records in the PDF's order after transcription.",
-    "The workspace does not contain the requirement PDF, so no college names have been added."
+  "sourceStatus": "Loaded from Future Step Global Edu Services requirement PDF (pages 3-7)",
+  "recordFields": [
+    "id",
+    "name",
+    "city",
+    "state",
+    "category",
+    "counselling",
+    "type",
+    "region",
+    "photo",
+    "logo",
+    "info"
   ],
-  "records": []
+  "totalCount": 102,
+  "records": [
+    {
+      "id": "mbbs-tamil-nadu-chengalpattu-medical-college-1",
+      "name": "Chengalpattu Medical College",
+      "city": "Chengalpattu",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Chengalpattu Medical College offers the undergraduate MBBS degree programme in Chengalpattu, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Chengalpattu Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-coimbatore-medical-college-2",
+      "name": "Coimbatore Medical College",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Coimbatore Medical College offers the undergraduate MBBS degree programme in Coimbatore, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Coimbatore Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-esic-medical-college-chennai-3",
+      "name": "ESIC Medical College, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "ESIC Medical College, Chennai offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for ESIC Medical College, Chennai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-dharmapuri-medical-college-4",
+      "name": "Government Dharmapuri Medical College",
+      "city": "Dharmapuri",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Government Dharmapuri Medical College offers the undergraduate MBBS degree programme in Dharmapuri, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Dharmapuri Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-erode-medical-college-perundurai-5",
+      "name": "Government Erode Medical College, Perundurai",
+      "city": "Perundurai",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Government Erode Medical College, Perundurai offers the undergraduate MBBS degree programme in Perundurai, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Erode Medical College, Perundurai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-medical-college-tiruppur-6",
+      "name": "Government Medical College, Tiruppur",
+      "city": "Tiruppur",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Government Medical College, Tiruppur offers the undergraduate MBBS degree programme in Tiruppur, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Medical College, Tiruppur.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-medical-college-esic-hospital-coimbatore-7",
+      "name": "Government Medical College & ESIC Hospital, Coimbatore",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Government Medical College & ESIC Hospital, Coimbatore offers the undergraduate MBBS degree programme in Coimbatore, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Medical College & ESIC Hospital, Coimbatore.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-medical-college-dindigul-8",
+      "name": "Government Medical College, Dindigul",
+      "city": "Dindigul",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Government Medical College, Dindigul offers the undergraduate MBBS degree programme in Dindigul, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Medical College, Dindigul.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-medical-college-kallakurichi-9",
+      "name": "Government Medical College, Kallakurichi",
+      "city": "Kallakurichi",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Government Medical College, Kallakurichi offers the undergraduate MBBS degree programme in Kallakurichi, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Medical College, Kallakurichi.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-medical-college-karur-10",
+      "name": "Government Medical College, Karur",
+      "city": "Karur",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Government Medical College, Karur offers the undergraduate MBBS degree programme in Karur, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Medical College, Karur.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-medical-college-krishnagiri-11",
+      "name": "Government Medical College, Krishnagiri",
+      "city": "Krishnagiri",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Government Medical College, Krishnagiri offers the undergraduate MBBS degree programme in Krishnagiri, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Medical College, Krishnagiri.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-medical-college-nagapattinam-12",
+      "name": "Government Medical College, Nagapattinam",
+      "city": "Nagapattinam",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Government Medical College, Nagapattinam offers the undergraduate MBBS degree programme in Nagapattinam, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Medical College, Nagapattinam.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-medical-college-namakkal-13",
+      "name": "Government Medical College, Namakkal",
+      "city": "Namakkal",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Government Medical College, Namakkal offers the undergraduate MBBS degree programme in Namakkal, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Medical College, Namakkal.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-medical-college-omandurar-chennai-14",
+      "name": "Government Medical College, Omandurar, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Government Medical College, Omandurar, Chennai offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Medical College, Omandurar, Chennai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-medical-college-pudukkottai-15",
+      "name": "Government Medical College, Pudukkottai",
+      "city": "Pudukkottai",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Government Medical College, Pudukkottai offers the undergraduate MBBS degree programme in Pudukkottai, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Medical College, Pudukkottai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-medical-college-ramanathapuram-16",
+      "name": "Government Medical College, Ramanathapuram",
+      "city": "Ramanathapuram",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Government Medical College, Ramanathapuram offers the undergraduate MBBS degree programme in Ramanathapuram, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Medical College, Ramanathapuram.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-medical-college-the-nilgiris-17",
+      "name": "Government Medical College, The Nilgiris",
+      "city": "The Nilgiris",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Government Medical College, The Nilgiris offers the undergraduate MBBS degree programme in The Nilgiris, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Medical College, The Nilgiris.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-medical-college-thiruvallur-18",
+      "name": "Government Medical College, Thiruvallur",
+      "city": "Thiruvallur",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Government Medical College, Thiruvallur offers the undergraduate MBBS degree programme in Thiruvallur, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Medical College, Thiruvallur.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-medical-college-virudhunagar-19",
+      "name": "Government Medical College, Virudhunagar",
+      "city": "Virudhunagar",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Government Medical College, Virudhunagar offers the undergraduate MBBS degree programme in Virudhunagar, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Medical College, Virudhunagar.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-medical-college-ariyalur-20",
+      "name": "Government Medical College, Ariyalur",
+      "city": "Ariyalur",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Government Medical College, Ariyalur offers the undergraduate MBBS degree programme in Ariyalur, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Medical College, Ariyalur.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-sivagangai-medical-college-21",
+      "name": "Government Sivagangai Medical College",
+      "city": "Sivagangai",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Government Sivagangai Medical College offers the undergraduate MBBS degree programme in Sivagangai, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Sivagangai Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-thiruvannamalai-medical-college-22",
+      "name": "Government Thiruvannamalai Medical College",
+      "city": "Thiruvannamalai",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Government Thiruvannamalai Medical College offers the undergraduate MBBS degree programme in Thiruvannamalai, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Thiruvannamalai Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-vellore-medical-college-23",
+      "name": "Government Vellore Medical College",
+      "city": "Vellore",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Government Vellore Medical College offers the undergraduate MBBS degree programme in Vellore, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Vellore Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-villupuram-medical-college-24",
+      "name": "Government Villupuram Medical College",
+      "city": "Villupuram",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Government Villupuram Medical College offers the undergraduate MBBS degree programme in Villupuram, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Villupuram Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-k-a-p-viswanathan-government-medical-college-trichy-25",
+      "name": "K.A.P. Viswanathan Government Medical College, Trichy",
+      "city": "Trichy",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "K.A.P. Viswanathan Government Medical College, Trichy offers the undergraduate MBBS degree programme in Trichy, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for K.A.P. Viswanathan Government Medical College, Trichy.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-kanyakumari-government-medical-college-26",
+      "name": "Kanyakumari Government Medical College",
+      "city": "Kanyakumari",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Kanyakumari Government Medical College offers the undergraduate MBBS degree programme in Kanyakumari, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Kanyakumari Government Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-kilpauk-medical-college-chennai-27",
+      "name": "Kilpauk Medical College, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Kilpauk Medical College, Chennai offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Kilpauk Medical College, Chennai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-madras-medical-college-chennai-28",
+      "name": "Madras Medical College, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Madras Medical College, Chennai offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Madras Medical College, Chennai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-madurai-medical-college-29",
+      "name": "Madurai Medical College",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Madurai Medical College offers the undergraduate MBBS degree programme in Madurai, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Madurai Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-mohan-kumaramangalam-medical-college-salem-30",
+      "name": "Mohan Kumaramangalam Medical College, Salem",
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Mohan Kumaramangalam Medical College, Salem offers the undergraduate MBBS degree programme in Salem, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Mohan Kumaramangalam Medical College, Salem.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-government-medical-college-cuddalore-31",
+      "name": "Government Medical College, Cuddalore",
+      "city": "Cuddalore",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Government Medical College, Cuddalore offers the undergraduate MBBS degree programme in Cuddalore, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Government Medical College, Cuddalore.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-stanley-medical-college-chennai-32",
+      "name": "Stanley Medical College, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Stanley Medical College, Chennai offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Stanley Medical College, Chennai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-thanjavur-medical-college-33",
+      "name": "Thanjavur Medical College",
+      "city": "Thanjavur",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Thanjavur Medical College offers the undergraduate MBBS degree programme in Thanjavur, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Thanjavur Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-theni-government-medical-college-34",
+      "name": "Theni Government Medical College",
+      "city": "Theni",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Theni Government Medical College offers the undergraduate MBBS degree programme in Theni, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Theni Government Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-thiruvarur-government-medical-college-35",
+      "name": "Thiruvarur Government Medical College",
+      "city": "Thiruvarur",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Thiruvarur Government Medical College offers the undergraduate MBBS degree programme in Thiruvarur, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Thiruvarur Government Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-thoothukudi-medical-college-36",
+      "name": "Thoothukudi Medical College",
+      "city": "Thoothukudi",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Thoothukudi Medical College offers the undergraduate MBBS degree programme in Thoothukudi, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Thoothukudi Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-tirunelveli-medical-college-37",
+      "name": "Tirunelveli Medical College",
+      "city": "Tirunelveli",
+      "state": "Tamil Nadu",
+      "category": "Government Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Tirunelveli Medical College offers the undergraduate MBBS degree programme in Tirunelveli, Tamil Nadu.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are conducted through TN Medical Selection under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Tirunelveli Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-annai-medical-college-sriperumbudur-38",
+      "name": "Annai Medical College, Sriperumbudur",
+      "city": "Sriperumbudur",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Annai Medical College, Sriperumbudur offers the undergraduate MBBS degree programme in Sriperumbudur, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Annai Medical College, Sriperumbudur.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-annapoorna-medical-college-salem-39",
+      "name": "Annapoorna Medical College, Salem",
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Annapoorna Medical College, Salem offers the undergraduate MBBS degree programme in Salem, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Annapoorna Medical College, Salem.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-arunai-medical-college-tiruvannamalai-40",
+      "name": "Arunai Medical College, Tiruvannamalai",
+      "city": "Tiruvannamalai",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Arunai Medical College, Tiruvannamalai offers the undergraduate MBBS degree programme in Tiruvannamalai, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Arunai Medical College, Tiruvannamalai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-christian-medical-college-vellore-41",
+      "name": "Christian Medical College, Vellore",
+      "city": "Vellore",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Christian Medical College, Vellore offers the undergraduate MBBS degree programme in Vellore, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Christian Medical College, Vellore.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-dhanalakshmi-srinivasan-institute-of-medical-sciences-perambalur-42",
+      "name": "Dhanalakshmi Srinivasan Institute of Medical Sciences, Perambalur",
+      "city": "Perambalur",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "logo": "/institution_logos/DS_TRICHY.png",
+      "info": [
+        "Dhanalakshmi Srinivasan Institute of Medical Sciences, Perambalur offers the undergraduate MBBS degree programme in Perambalur, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Dhanalakshmi Srinivasan Institute of Medical Sciences, Perambalur.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-dhanalakshmi-srinivasan-medical-college-perambalur-43",
+      "name": "Dhanalakshmi Srinivasan Medical College, Perambalur",
+      "city": "Perambalur",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "logo": "/institution_logos/DS_TRICHY.png",
+      "info": [
+        "Dhanalakshmi Srinivasan Medical College, Perambalur offers the undergraduate MBBS degree programme in Perambalur, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Dhanalakshmi Srinivasan Medical College, Perambalur.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-indira-medical-college-thiruvallur-44",
+      "name": "Indira Medical College, Thiruvallur",
+      "city": "Thiruvallur",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Indira Medical College, Thiruvallur offers the undergraduate MBBS degree programme in Thiruvallur, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Indira Medical College, Thiruvallur.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-kanyakumari-medical-mission-research-centre-45",
+      "name": "Kanyakumari Medical Mission Research Centre",
+      "city": "Kanyakumari",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Kanyakumari Medical Mission Research Centre offers the undergraduate MBBS degree programme in Kanyakumari, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Kanyakumari Medical Mission Research Centre.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-karpaga-vinayaga-institute-of-medical-sciences-46",
+      "name": "Karpaga Vinayaga Institute of Medical Sciences",
+      "city": "Tamil Nadu",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Karpaga Vinayaga Institute of Medical Sciences offers the undergraduate MBBS degree programme in Tamil Nadu, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Karpaga Vinayaga Institute of Medical Sciences.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-karpagam-faculty-of-medical-sciences-coimbatore-47",
+      "name": "Karpagam Faculty of Medical Sciences, Coimbatore",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "logo": "/institution_logos/KARPAGAM.png",
+      "info": [
+        "Karpagam Faculty of Medical Sciences, Coimbatore offers the undergraduate MBBS degree programme in Coimbatore, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Karpagam Faculty of Medical Sciences, Coimbatore.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-kmch-institute-of-health-sciences-coimbatore-48",
+      "name": "KMCH Institute of Health Sciences, Coimbatore",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "KMCH Institute of Health Sciences, Coimbatore offers the undergraduate MBBS degree programme in Coimbatore, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for KMCH Institute of Health Sciences, Coimbatore.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-madha-medical-college-chennai-49",
+      "name": "Madha Medical College, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Madha Medical College, Chennai offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Madha Medical College, Chennai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-melmaruvathur-adhiparasakthi-institute-of-medical-sciences-50",
+      "name": "Melmaruvathur Adhiparasakthi Institute of Medical Sciences",
+      "city": "Melmaruvathur",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Melmaruvathur Adhiparasakthi Institute of Medical Sciences offers the undergraduate MBBS degree programme in Melmaruvathur, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Melmaruvathur Adhiparasakthi Institute of Medical Sciences.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-nandha-medical-college-erode-51",
+      "name": "Nandha Medical College, Erode",
+      "city": "Erode",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Nandha Medical College, Erode offers the undergraduate MBBS degree programme in Erode, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Nandha Medical College, Erode.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-panimalar-medical-college-chennai-52",
+      "name": "Panimalar Medical College, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Panimalar Medical College, Chennai offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Panimalar Medical College, Chennai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-psg-institute-of-medical-sciences-coimbatore-53",
+      "name": "PSG Institute of Medical Sciences, Coimbatore",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "logo": "/institution_logos/PSG.png",
+      "info": [
+        "PSG Institute of Medical Sciences, Coimbatore offers the undergraduate MBBS degree programme in Coimbatore, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for PSG Institute of Medical Sciences, Coimbatore.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-psp-medical-college-kanchipuram-54",
+      "name": "PSP Medical College, Kanchipuram",
+      "city": "Kanchipuram",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "PSP Medical College, Kanchipuram offers the undergraduate MBBS degree programme in Kanchipuram, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for PSP Medical College, Kanchipuram.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-sree-mookambika-institute-of-medical-sciences-55",
+      "name": "Sree Mookambika Institute of Medical Sciences",
+      "city": "Tamil Nadu",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Sree Mookambika Institute of Medical Sciences offers the undergraduate MBBS degree programme in Tamil Nadu, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Sree Mookambika Institute of Medical Sciences.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-sri-muthukumaran-medical-college-chennai-56",
+      "name": "Sri Muthukumaran Medical College, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Sri Muthukumaran Medical College, Chennai offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Sri Muthukumaran Medical College, Chennai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-sri-venkateswaraa-medical-college-chennai-57",
+      "name": "Sri Venkateswaraa Medical College, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Sri Venkateswaraa Medical College, Chennai offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Sri Venkateswaraa Medical College, Chennai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-srinivasan-medical-college-trichy-58",
+      "name": "Srinivasan Medical College, Trichy",
+      "city": "Trichy",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Srinivasan Medical College, Trichy offers the undergraduate MBBS degree programme in Trichy, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Srinivasan Medical College, Trichy.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-st-peters-medical-college-krishnagiri-59",
+      "name": "St. Peters Medical College, Krishnagiri",
+      "city": "Krishnagiri",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "St. Peters Medical College, Krishnagiri offers the undergraduate MBBS degree programme in Krishnagiri, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for St. Peters Medical College, Krishnagiri.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-swamy-vivekanandha-medical-college-namakkal-60",
+      "name": "Swamy Vivekanandha Medical College, Namakkal",
+      "city": "Namakkal",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Swamy Vivekanandha Medical College, Namakkal offers the undergraduate MBBS degree programme in Namakkal, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Swamy Vivekanandha Medical College, Namakkal.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-tagore-medical-college-chennai-61",
+      "name": "Tagore Medical College, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Tagore Medical College, Chennai offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Tagore Medical College, Chennai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-takshashila-medical-college-villupuram-62",
+      "name": "Takshashila Medical College, Villupuram",
+      "city": "Villupuram",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Takshashila Medical College, Villupuram offers the undergraduate MBBS degree programme in Villupuram, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Takshashila Medical College, Villupuram.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-trichy-srm-medical-college-trichy-63",
+      "name": "Trichy SRM Medical College, Trichy",
+      "city": "Trichy",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "logo": "/institution_logos/SRM.png",
+      "info": [
+        "Trichy SRM Medical College, Trichy offers the undergraduate MBBS degree programme in Trichy, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Trichy SRM Medical College, Trichy.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-velammal-medical-college-madurai-64",
+      "name": "Velammal Medical College, Madurai",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "category": "Private Medical College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Velammal Medical College, Madurai offers the undergraduate MBBS degree programme in Madurai, Tamil Nadu.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions follow TN Medical Selection for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Velammal Medical College, Madurai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-acs-medical-college-chennai-65",
+      "name": "ACS Medical College, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "ACS Medical College, Chennai offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are centralised through MCC Counselling based on All India NEET UG scores and choice filling.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for ACS Medical College, Chennai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-bhaarath-medical-college-chennai-66",
+      "name": "Bhaarath Medical College, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Bhaarath Medical College, Chennai offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are centralised through MCC Counselling based on All India NEET UG scores and choice filling.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Bhaarath Medical College, Chennai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-chettinad-hospital-research-institute-67",
+      "name": "Chettinad Hospital & Research Institute",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Chettinad Hospital & Research Institute offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are centralised through MCC Counselling based on All India NEET UG scores and choice filling.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Chettinad Hospital & Research Institute.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-j-r-medical-college-villupuram-68",
+      "name": "J.R. Medical College, Villupuram",
+      "city": "Villupuram",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "J.R. Medical College, Villupuram offers the undergraduate MBBS degree programme in Villupuram, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are centralised through MCC Counselling based on All India NEET UG scores and choice filling.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for J.R. Medical College, Villupuram.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-meenakshi-medical-college-kanchipuram-69",
+      "name": "Meenakshi Medical College, Kanchipuram",
+      "city": "Kanchipuram",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Meenakshi Medical College, Kanchipuram offers the undergraduate MBBS degree programme in Kanchipuram, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are centralised through MCC Counselling based on All India NEET UG scores and choice filling.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Meenakshi Medical College, Kanchipuram.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-saveetha-medical-college-70",
+      "name": "Saveetha Medical College",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "logo": "/institution_logos/SAVEETHA.png",
+      "info": [
+        "Saveetha Medical College offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are centralised through MCC Counselling based on All India NEET UG scores and choice filling.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Saveetha Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-shri-sathya-sai-medical-college-71",
+      "name": "Shri Sathya Sai Medical College",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Shri Sathya Sai Medical College offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are centralised through MCC Counselling based on All India NEET UG scores and choice filling.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Shri Sathya Sai Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-sree-balaji-medical-college-chennai-72",
+      "name": "Sree Balaji Medical College, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Sree Balaji Medical College, Chennai offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are centralised through MCC Counselling based on All India NEET UG scores and choice filling.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Sree Balaji Medical College, Chennai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-sri-lalithambigai-medical-college-chennai-73",
+      "name": "Sri Lalithambigai Medical College, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Sri Lalithambigai Medical College, Chennai offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are centralised through MCC Counselling based on All India NEET UG scores and choice filling.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Sri Lalithambigai Medical College, Chennai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-sri-ramachandra-medical-college-chennai-74",
+      "name": "Sri Ramachandra Medical College, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Sri Ramachandra Medical College, Chennai offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are centralised through MCC Counselling based on All India NEET UG scores and choice filling.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Sri Ramachandra Medical College, Chennai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-srm-medical-college-kattankulathur-75",
+      "name": "SRM Medical College, Kattankulathur",
+      "city": "Kattankulathur",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "logo": "/institution_logos/SRM.png",
+      "info": [
+        "SRM Medical College, Kattankulathur offers the undergraduate MBBS degree programme in Kattankulathur, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are centralised through MCC Counselling based on All India NEET UG scores and choice filling.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for SRM Medical College, Kattankulathur.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-vels-medical-college-chennai-76",
+      "name": "VELS Medical College, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "VELS Medical College, Chennai offers the undergraduate MBBS degree programme in Chennai, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are centralised through MCC Counselling based on All India NEET UG scores and choice filling.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for VELS Medical College, Chennai.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-tamil-nadu-vmkv-medical-college-salem-77",
+      "name": "VMKV Medical College, Salem",
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "VMKV Medical College, Salem offers the undergraduate MBBS degree programme in Salem, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed sector) serving medical aspirants across Tamil Nadu.",
+        "Admissions are centralised through MCC Counselling based on All India NEET UG scores and choice filling.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for VMKV Medical College, Salem.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-puducherry-indira-gandhi-medical-college-research-institute-government-78",
+      "name": "Indira Gandhi Medical College & Research Institute – Government",
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "category": "Government Medical College",
+      "counselling": "CENTAC Puducherry",
+      "type": "Government",
+      "region": "puducherry",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Indira Gandhi Medical College & Research Institute – Government offers the undergraduate MBBS degree programme in Puducherry, Puducherry.",
+        "Institution classification: Government Medical College (Government sector) serving medical aspirants across Puducherry.",
+        "Admissions are conducted through CENTAC Puducherry under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Indira Gandhi Medical College & Research Institute – Government.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-puducherry-jipmer-puducherry-central-institution-79",
+      "name": "JIPMER, Puducherry – Central Institution",
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "category": "Central Institution",
+      "counselling": "MCC Counselling",
+      "type": "Government",
+      "region": "puducherry",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "JIPMER, Puducherry – Central Institution offers the undergraduate MBBS degree programme in Puducherry, Puducherry.",
+        "Institution classification: Central Institution (Government sector) serving medical aspirants across Puducherry.",
+        "Admissions are conducted through MCC Counselling under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for JIPMER, Puducherry – Central Institution.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-puducherry-jipmer-karaikal-central-institution-80",
+      "name": "JIPMER, Karaikal – Central Institution",
+      "city": "Karaikal",
+      "state": "Puducherry",
+      "category": "Central Institution",
+      "counselling": "MCC Counselling",
+      "type": "Government",
+      "region": "puducherry",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "JIPMER, Karaikal – Central Institution offers the undergraduate MBBS degree programme in Karaikal, Puducherry.",
+        "Institution classification: Central Institution (Government sector) serving medical aspirants across Puducherry.",
+        "Admissions are conducted through MCC Counselling under state and All India Quota NEET UG merit lists.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for JIPMER, Karaikal – Central Institution.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-puducherry-pondicherry-institute-of-medical-sciences-81",
+      "name": "Pondicherry Institute of Medical Sciences",
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "category": "Private Medical College",
+      "counselling": "CENTAC / MCC Counselling",
+      "type": "Private",
+      "region": "puducherry",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Pondicherry Institute of Medical Sciences offers the undergraduate MBBS degree programme in Puducherry, Puducherry.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Puducherry.",
+        "Admissions follow CENTAC / MCC Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Pondicherry Institute of Medical Sciences.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-puducherry-sri-manakula-vinayagar-medical-college-82",
+      "name": "Sri Manakula Vinayagar Medical College",
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "category": "Private Medical College",
+      "counselling": "CENTAC / MCC Counselling",
+      "type": "Private",
+      "region": "puducherry",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Sri Manakula Vinayagar Medical College offers the undergraduate MBBS degree programme in Puducherry, Puducherry.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Puducherry.",
+        "Admissions follow CENTAC / MCC Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Sri Manakula Vinayagar Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-puducherry-sri-venkateswaraa-medical-college-83",
+      "name": "Sri Venkateswaraa Medical College",
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "category": "Private Medical College",
+      "counselling": "CENTAC / MCC Counselling",
+      "type": "Private",
+      "region": "puducherry",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Sri Venkateswaraa Medical College offers the undergraduate MBBS degree programme in Puducherry, Puducherry.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Puducherry.",
+        "Admissions follow CENTAC / MCC Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Sri Venkateswaraa Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-puducherry-aarupadai-veedu-medical-college-84",
+      "name": "Aarupadai Veedu Medical College",
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "category": "Private Medical College",
+      "counselling": "CENTAC / MCC Counselling",
+      "type": "Private",
+      "region": "puducherry",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Aarupadai Veedu Medical College offers the undergraduate MBBS degree programme in Puducherry, Puducherry.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Puducherry.",
+        "Admissions follow CENTAC / MCC Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Aarupadai Veedu Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-puducherry-mahatma-gandhi-medical-college-research-institute-85",
+      "name": "Mahatma Gandhi Medical College & Research Institute",
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "category": "Private Medical College",
+      "counselling": "CENTAC / MCC Counselling",
+      "type": "Private",
+      "region": "puducherry",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Mahatma Gandhi Medical College & Research Institute offers the undergraduate MBBS degree programme in Puducherry, Puducherry.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Puducherry.",
+        "Admissions follow CENTAC / MCC Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Mahatma Gandhi Medical College & Research Institute.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-puducherry-sri-lakshmi-narayana-institute-of-medical-sciences-86",
+      "name": "Sri Lakshmi Narayana Institute of Medical Sciences",
+      "city": "Puducherry",
+      "state": "Puducherry",
+      "category": "Private Medical College",
+      "counselling": "CENTAC / MCC Counselling",
+      "type": "Private",
+      "region": "puducherry",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Sri Lakshmi Narayana Institute of Medical Sciences offers the undergraduate MBBS degree programme in Puducherry, Puducherry.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Puducherry.",
+        "Admissions follow CENTAC / MCC Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Sri Lakshmi Narayana Institute of Medical Sciences.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-puducherry-vinayaka-missions-medical-college-karaikal-87",
+      "name": "Vinayaka Missions Medical College, Karaikal",
+      "city": "Karaikal",
+      "state": "Puducherry",
+      "category": "Private Medical College",
+      "counselling": "CENTAC / MCC Counselling",
+      "type": "Private",
+      "region": "puducherry",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Vinayaka Missions Medical College, Karaikal offers the undergraduate MBBS degree programme in Karaikal, Puducherry.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Puducherry.",
+        "Admissions follow CENTAC / MCC Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Vinayaka Missions Medical College, Karaikal.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-karnataka-bengaluru-st-john-s-medical-college-88",
+      "name": "St. John's Medical College",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "category": "Private Medical College",
+      "counselling": "KEA Counselling",
+      "type": "Private",
+      "region": "karnataka-bengaluru",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "St. John's Medical College offers the undergraduate MBBS degree programme in Bengaluru, Karnataka.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Karnataka.",
+        "Admissions follow KEA Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for St. John's Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-karnataka-bengaluru-m-s-ramaiah-medical-college-89",
+      "name": "M.S. Ramaiah Medical College",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "category": "Private Medical College",
+      "counselling": "KEA Counselling",
+      "type": "Private",
+      "region": "karnataka-bengaluru",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "M.S. Ramaiah Medical College offers the undergraduate MBBS degree programme in Bengaluru, Karnataka.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Karnataka.",
+        "Admissions follow KEA Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for M.S. Ramaiah Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-karnataka-bengaluru-kempegowda-institute-of-medical-sciences-90",
+      "name": "Kempegowda Institute of Medical Sciences",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "category": "Private Medical College",
+      "counselling": "KEA Counselling",
+      "type": "Private",
+      "region": "karnataka-bengaluru",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Kempegowda Institute of Medical Sciences offers the undergraduate MBBS degree programme in Bengaluru, Karnataka.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Karnataka.",
+        "Admissions follow KEA Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Kempegowda Institute of Medical Sciences.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-karnataka-bengaluru-dr-b-r-ambedkar-medical-college-91",
+      "name": "Dr. B.R. Ambedkar Medical College",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "category": "Private Medical College",
+      "counselling": "KEA Counselling",
+      "type": "Private",
+      "region": "karnataka-bengaluru",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Dr. B.R. Ambedkar Medical College offers the undergraduate MBBS degree programme in Bengaluru, Karnataka.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Karnataka.",
+        "Admissions follow KEA Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Dr. B.R. Ambedkar Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-karnataka-bengaluru-vydehi-institute-of-medical-sciences-92",
+      "name": "Vydehi Institute of Medical Sciences",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "category": "Private Medical College",
+      "counselling": "KEA Counselling",
+      "type": "Private",
+      "region": "karnataka-bengaluru",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Vydehi Institute of Medical Sciences offers the undergraduate MBBS degree programme in Bengaluru, Karnataka.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Karnataka.",
+        "Admissions follow KEA Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Vydehi Institute of Medical Sciences.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-karnataka-bengaluru-mvj-medical-college-93",
+      "name": "MVJ Medical College",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "category": "Private Medical College",
+      "counselling": "KEA Counselling",
+      "type": "Private",
+      "region": "karnataka-bengaluru",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "MVJ Medical College offers the undergraduate MBBS degree programme in Bengaluru, Karnataka.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Karnataka.",
+        "Admissions follow KEA Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for MVJ Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-karnataka-bengaluru-the-oxford-medical-college-94",
+      "name": "The Oxford Medical College",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "category": "Private Medical College",
+      "counselling": "KEA Counselling",
+      "type": "Private",
+      "region": "karnataka-bengaluru",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "The Oxford Medical College offers the undergraduate MBBS degree programme in Bengaluru, Karnataka.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Karnataka.",
+        "Admissions follow KEA Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for The Oxford Medical College.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-karnataka-bengaluru-east-point-college-of-medical-sciences-95",
+      "name": "East Point College of Medical Sciences",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "category": "Private Medical College",
+      "counselling": "KEA Counselling",
+      "type": "Private",
+      "region": "karnataka-bengaluru",
+      "photo": "/assets/campus.jpg",
+      "logo": "/institution_logos/EAST_POINT.png",
+      "info": [
+        "East Point College of Medical Sciences offers the undergraduate MBBS degree programme in Bengaluru, Karnataka.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Karnataka.",
+        "Admissions follow KEA Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for East Point College of Medical Sciences.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-karnataka-bengaluru-akash-institute-of-medical-sciences-96",
+      "name": "Akash Institute of Medical Sciences",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "category": "Private Medical College",
+      "counselling": "KEA Counselling",
+      "type": "Private",
+      "region": "karnataka-bengaluru",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Akash Institute of Medical Sciences offers the undergraduate MBBS degree programme in Bengaluru, Karnataka.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Karnataka.",
+        "Admissions follow KEA Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Akash Institute of Medical Sciences.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-karnataka-bengaluru-sapthagiri-institute-of-medical-sciences-97",
+      "name": "Sapthagiri Institute of Medical Sciences",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "category": "Private Medical College",
+      "counselling": "KEA Counselling",
+      "type": "Private",
+      "region": "karnataka-bengaluru",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "Sapthagiri Institute of Medical Sciences offers the undergraduate MBBS degree programme in Bengaluru, Karnataka.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Karnataka.",
+        "Admissions follow KEA Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Sapthagiri Institute of Medical Sciences.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-karnataka-bengaluru-pes-university-institute-of-medical-sciences-98",
+      "name": "PES University Institute of Medical Sciences",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "category": "Private Medical College",
+      "counselling": "KEA Counselling",
+      "type": "Private",
+      "region": "karnataka-bengaluru",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "PES University Institute of Medical Sciences offers the undergraduate MBBS degree programme in Bengaluru, Karnataka.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Karnataka.",
+        "Admissions follow KEA Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for PES University Institute of Medical Sciences.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-karnataka-bengaluru-bgs-medical-college-hospital-99",
+      "name": "BGS Medical College & Hospital",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "category": "Private Medical College",
+      "counselling": "KEA Counselling",
+      "type": "Private",
+      "region": "karnataka-bengaluru",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "BGS Medical College & Hospital offers the undergraduate MBBS degree programme in Bengaluru, Karnataka.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Karnataka.",
+        "Admissions follow KEA Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for BGS Medical College & Hospital.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-karnataka-bengaluru-rajarajeswari-medical-college-hospital-100",
+      "name": "RajaRajeswari Medical College & Hospital",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "category": "Private Medical College",
+      "counselling": "KEA Counselling",
+      "type": "Private",
+      "region": "karnataka-bengaluru",
+      "photo": "/images/campus-medical.jpg",
+      "info": [
+        "RajaRajeswari Medical College & Hospital offers the undergraduate MBBS degree programme in Bengaluru, Karnataka.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Karnataka.",
+        "Admissions follow KEA Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for RajaRajeswari Medical College & Hospital.",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-karnataka-bengaluru-sri-siddhartha-institute-of-medical-sciences-research-centre-t-begur-bengaluru-rural-101",
+      "name": "Sri Siddhartha Institute of Medical Sciences & Research Centre, T. Begur (Bengaluru Rural)",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "category": "Private Medical College",
+      "counselling": "KEA Counselling",
+      "type": "Private",
+      "region": "karnataka-bengaluru",
+      "photo": "/assets/campus.jpg",
+      "info": [
+        "Sri Siddhartha Institute of Medical Sciences & Research Centre, T. Begur (Bengaluru Rural) offers the undergraduate MBBS degree programme in Bengaluru, Karnataka.",
+        "Institution classification: Private Medical College (Private sector) serving medical aspirants across Karnataka.",
+        "Admissions follow KEA Counselling for government quota, management quota, and NRI seats based on NEET UG.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for Sri Siddhartha Institute of Medical Sciences & Research Centre, T. Begur (Bengaluru Rural).",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    },
+    {
+      "id": "mbbs-karnataka-bengaluru-jss-medical-college-mysuru-deemed-university-mcc-102",
+      "name": "JSS Medical College, Mysuru – Deemed University (MCC)",
+      "city": "Mysuru",
+      "state": "Karnataka",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "karnataka-bengaluru",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "JSS Medical College, Mysuru – Deemed University (MCC) offers the undergraduate MBBS degree programme in Mysuru, Karnataka.",
+        "Institution classification: Deemed University (Deemed sector) serving medical aspirants across Karnataka.",
+        "Admissions are centralised through MCC Counselling based on All India NEET UG scores and choice filling.",
+        "Eligibility requires passing Class 12 with Physics, Chemistry, Biology/Biotechnology, and qualifying in NEET UG.",
+        "Future Step provides rank-based shortlisting, fee structure comparison, and document checklist support for JSS Medical College, Mysuru – Deemed University (MCC).",
+        "Parents and students can request one-on-one counselling for round-wise seat allotment and admission reporting."
+      ]
+    }
+  ]
 }

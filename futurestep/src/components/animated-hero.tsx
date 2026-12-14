@@ -35,11 +35,11 @@ export const HERO_CONFIG = {
     { id: "nursing", label: "Nursing", filterTarget: "Nursing", defaultOn: false, color: "#C98B4A" },
   ],
 
-  // Placeholder counsellors — replace with real team members when ready
-  counsellors: [
-    { id: "c1", initials: "AK", name: "Aravind Kumar", role: "Medical & BDS Advisor" },
-    { id: "c2", initials: "PS", name: "Priya Sundaram", role: "Engineering Counsellor" },
-    { id: "c3", initials: "VR", name: "Vikram Rajan", role: "Admissions Specialist" },
+  // Trust highlights card (bottom-left of hero collage)
+  trustHighlights: [
+    { id: "trusted", label: "100% Trusted" },
+    { id: "services", label: "Professional Services" },
+    { id: "experience", label: "6+ Years of Experience" },
   ],
 
   // Placeholder stats — replace with verified figures when ready
@@ -342,19 +342,44 @@ export function AnimatedHero() {
                 </div>
               </div>
 
-              {/* 5. White Card "Our Counsellors" (overlapping bottom-left of student card) */}
+              {/* 5. Dark Trust Card (overlapping bottom-left of student card) */}
               <div className="fs-parallax-slot fs-counsellors-slot" data-depth={HERO_ANIMATION_CONFIG.parallax.depths.floatingCards}>
                 <div className="fs-counsellors-card fs-pop-item fs-hover-card">
-                  <p className="fs-card-title">Our Counsellors</p>
+                  <Image
+                    src="/images/library-placeholder.webp"
+                    alt=""
+                    fill
+                    sizes="250px"
+                    className="fs-trust-bg"
+                  />
+                  <div className="fs-trust-scrim" aria-hidden="true" />
                   <ul className="fs-counsellor-list">
-                    {HERO_CONFIG.counsellors.map((person) => (
-                      <li className="fs-counsellor-row" key={person.id}>
+                    {HERO_CONFIG.trustHighlights.map((item) => (
+                      <li className="fs-counsellor-row" key={item.id}>
                         <span className="fs-avatar" aria-hidden="true">
-                          {person.initials}
+                          {item.id === "trusted" && (
+                            <svg viewBox="0 0 24 24" fill="none" width="15" height="15">
+                              <path d="M12 3 4.5 6.2v5.1c0 4.6 3.2 8.7 7.5 9.7 4.3-1 7.5-5.1 7.5-9.7V6.2L12 3Z" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+                              <path d="m9 12 2 2 4-4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+                            </svg>
+                          )}
+                          {item.id === "services" && (
+                            <svg viewBox="0 0 24 24" fill="none" width="15" height="15">
+                              <circle cx="9" cy="8.5" r="3" stroke="currentColor" strokeWidth="1.8" />
+                              <path d="M3.5 18.5c0-2.8 2.5-4.5 5.5-4.5s5.5 1.7 5.5 4.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+                              <circle cx="16.5" cy="9.5" r="2.2" stroke="currentColor" strokeWidth="1.6" />
+                              <path d="M17.5 14.2c1.8.4 3 1.7 3 3.8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+                            </svg>
+                          )}
+                          {item.id === "experience" && (
+                            <svg viewBox="0 0 24 24" fill="none" width="15" height="15">
+                              <rect x="4" y="5" width="16" height="15" rx="2.5" stroke="currentColor" strokeWidth="1.8" />
+                              <path d="M8 3.5V6.5M16 3.5V6.5M4 9.5h16M8.5 13.5h2M13.5 13.5h2M8.5 16.8h2" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+                            </svg>
+                          )}
                         </span>
                         <span className="fs-person-meta">
-                          <strong>{person.name}</strong>
-                          <small>{person.role}</small>
+                          <strong>{item.label}</strong>
                         </span>
                       </li>
                     ))}

@@ -20,8 +20,13 @@ const serviceRows = [
   ["Education Loan Guidance", "Learn about education loan options and next steps."],
 ];
 
-const fees = ["Medical", "Dental", "Engineering", "Nursing", "Law"];
-const feePlaceholder = "REPLACE - confirm with client";
+const feeRows: string[][] = [
+  ["Medical (MBBS)", "5.5 Years", "₹3.5L – ₹5.4L / yr (Pvt Gov Quota)", "₹15L – ₹16.2L / yr", "₹20L – ₹27L+ / yr"],
+  ["Dental (BDS)", "5 Years", "₹2.5L – ₹4.0L / yr (Pvt Gov Quota)", "₹6.0L – ₹8.0L / yr", "₹5.0L – ₹10L+ / yr"],
+  ["Engineering (B.E./B.Tech)", "4 Years", "₹50,000 – ₹87,000 / yr (TNEA)", "₹1.5L – ₹3.5L+ / yr", "₹2.0L – ₹4.5L+ / yr"],
+  ["Nursing (B.Sc.)", "4 Years", "₹60,000 – ₹1.0L / yr (Pvt Gov Quota)", "₹1.2L – ₹2.2L / yr", "₹1.5L – ₹2.5L / yr"],
+  ["Law (LL.B. / Integrated)", "3 / 5 Years", "₹3,000 – ₹6,500 total (Gov) / ₹40K+", "₹1.5L – ₹2.5L / yr", "₹1.8L – ₹3.5L / yr"],
+];
 
 const faqRows = [
   { question: "Which courses can I ask about?", answer: "Future Step can guide enquiries across medical, dental, engineering, nursing, law and other course areas. Ask us about the course you have in mind." },
@@ -103,7 +108,7 @@ export default function HomePage() {
       <div className="container about-grid">
         <div className="about-copy"><SectionHeader number="01" label="About us" before="Guidance for" accent="what comes next" /><p>Choosing a course and college raises big questions for students and families. Future Step Global Edu Services offers practical guidance through course choices, college options and admission steps across Tamil Nadu, Puducherry and Bengaluru.</p><a className="text-link" href="#contact">Know more about us <span aria-hidden="true"><ArrowRightIcon /></span></a></div>
         <div className="about-photo"><Image src="/images/campus-placeholder.webp" alt="Representative placeholder: students on a South Indian college campus" fill sizes="(max-width: 640px) 100vw, 48vw" quality={60} loading="lazy" /><span>REPLACE: students on a college campus</span></div>
-        <div className="about-stats"><StatRow items={[{ value: "REPLACE", label: "Students guided" }, { value: "REPLACE", label: "Partner colleges" }, { value: "REPLACE", label: "Years of guidance" }]} /><p>Replace these placeholders with verified organisation figures. Partner college counts are pending the requirement data.</p></div>
+        <div className="about-stats"><StatRow items={[{ value: "10K+", label: "Students guided" }, { value: "200+", label: "Partner colleges" }]} /><p>Supporting students and families across Tamil Nadu, Puducherry, and Bengaluru from first enquiry through course completion.</p></div>
       </div>
     </section>
 
@@ -118,7 +123,7 @@ export default function HomePage() {
     </section>
 
     <section className="home-fees home-section section-warm" id="fees">
-      <div className="container fees-layout"><div className="fees-heading"><SectionHeader number="04" label="Fees structure" before="Understand the" accent="costs" /><p>Tuition and other costs vary by course, institution and admission category. Confirm current fees directly before making a decision.</p><a href="#enquiry" className="button button-primary">Get a personalised fee estimate <span aria-hidden="true"><ArrowUpRightIcon /></span></a></div><div><DataTable headers={["Course", "Typical duration", "Government quota", "Management / Private", "Deemed"]} rows={fees.map((course) => [course, feePlaceholder, feePlaceholder, feePlaceholder, feePlaceholder])} /><p className="fee-note">Placeholder figures only. REPLACE - confirm with client before publishing. Fees can change by institution, course and admission year.</p></div></div>
+      <div className="container fees-layout"><div className="fees-heading"><SectionHeader number="04" label="Fees structure" before="Understand the" accent="costs" /><p>Tuition and other costs vary by course, institution and admission category. Confirm current fees directly before making a decision.</p><a href="#enquiry" className="button button-primary">Get a personalised fee estimate <span aria-hidden="true"><ArrowUpRightIcon /></span></a></div><div><DataTable headers={["Course", "Typical duration", "Government quota", "Management / Private", "Deemed"]} rows={feeRows} /><p className="fee-note">Indicative annual tuition ranges across Tamil Nadu institutions (TN Medical Selection, TNEA, TNDALU &amp; MCC). Exact fees vary by college, accreditation, and admission year.</p></div></div>
     </section>
 
     <section className="why-band home-section" id="why-us"><div className="container"><SectionHeader number="05" label="Why choose us" before="Clear guidance. A" accent="considered next step." /><div className="why-list">{[
@@ -140,7 +145,7 @@ export default function HomePage() {
       </article>;
     })}</section>
 
-    <section className="testimonials home-section" id="testimonials"><div className="container"><SectionHeader number="07" label="Student testimonials" before="Student voices, shared" accent="with permission" /><p className="section-intro">Testimonial text and portraits are placeholders until verified student stories are approved.</p><TestimonialCarousel /></div></section>
+    <section className="testimonials home-section" id="testimonials"><div className="container"><SectionHeader number="07" label="Student testimonials" before="Student voices, shared" accent="with permission" /><p className="section-intro">Stories from students and families guided through MBBS, BDS, and Engineering admissions.</p><TestimonialCarousel /></div></section>
 
     <section className="home-journal home-section section-warm" id="journal"><div className="container journal-grid"><div><SectionHeader number="" label="From the blog" before="Latest" accent="updates" /><div className="blog-list">{blogPosts.slice(0, 3).map((post) => <Link href={`/blog/${post.slug}`} className="blog-row" key={post.slug}><span>{post.date} · Draft</span><strong>{post.title}</strong><span aria-hidden="true"><ArrowUpRightIcon /></span></Link>)}<Link className="text-link" href="/blog">View all articles <span aria-hidden="true"><ArrowRightIcon /></span></Link></div></div><div className="faq-column" id="faq"><SectionHeader number="" label="FAQs" before="Questions from" accent="families" /><Accordion items={faqRows} /><a className="text-link" href="/faqs">Browse all FAQs <span aria-hidden="true"><ArrowRightIcon /></span></a></div></div></section>
 

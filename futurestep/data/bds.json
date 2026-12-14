@@ -1,8 +1,594 @@
 {
-  "sourceStatus": "Awaiting the requirement PDF, pages 7-8",
-  "recordFields": ["id", "name", "city", "state", "category", "counselling", "type", "region"],
-  "clientNotes": [
-    "Tamil Nadu BDS groups in the brief: Government - State Counselling (3); Private - State Counselling (19); Deemed Universities - MCC Counselling (8). Exact names and source order require the PDF."
+  "sourceStatus": "Loaded from Future Step Global Edu Services requirement PDF (pages 7-8)",
+  "recordFields": [
+    "id",
+    "name",
+    "city",
+    "state",
+    "category",
+    "counselling",
+    "type",
+    "region",
+    "photo",
+    "logo",
+    "info"
   ],
-  "records": []
+  "totalCount": 30,
+  "records": [
+    {
+      "id": "bds-tamil-nadu-tamil-nadu-government-dental-college-hospital-chennai-1",
+      "name": "Tamil Nadu Government Dental College & Hospital, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Government Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-dental.jpg",
+      "info": [
+        "Tamil Nadu Government Dental College & Hospital, Chennai offers the Bachelor of Dental Surgery (BDS) programme in Chennai, Tamil Nadu.",
+        "Institution classification: Government Dental College (Government category) recognised under dental education norms.",
+        "Seat allotment is handled through TN Medical Selection for state and All India Quota dental seats.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-government-dental-college-hospital-cuddalore-2",
+      "name": "Government Dental College & Hospital, Cuddalore",
+      "city": "Cuddalore",
+      "state": "Tamil Nadu",
+      "category": "Government Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-placeholder.webp",
+      "info": [
+        "Government Dental College & Hospital, Cuddalore offers the Bachelor of Dental Surgery (BDS) programme in Cuddalore, Tamil Nadu.",
+        "Institution classification: Government Dental College (Government category) recognised under dental education norms.",
+        "Seat allotment is handled through TN Medical Selection for state and All India Quota dental seats.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-government-dental-college-pudukkottai-3",
+      "name": "Government Dental College, Pudukkottai",
+      "city": "Pudukkottai",
+      "state": "Tamil Nadu",
+      "category": "Government Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Government",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Government Dental College, Pudukkottai offers the Bachelor of Dental Surgery (BDS) programme in Pudukkottai, Tamil Nadu.",
+        "Institution classification: Government Dental College (Government category) recognised under dental education norms.",
+        "Seat allotment is handled through TN Medical Selection for state and All India Quota dental seats.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-adhiparasakthi-dental-college-hospital-melmaruvathur-4",
+      "name": "Adhiparasakthi Dental College & Hospital, Melmaruvathur",
+      "city": "Melmaruvathur",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-dental.jpg",
+      "info": [
+        "Adhiparasakthi Dental College & Hospital, Melmaruvathur offers the Bachelor of Dental Surgery (BDS) programme in Melmaruvathur, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-asan-memorial-dental-college-hospital-chengalpattu-5",
+      "name": "Asan Memorial Dental College & Hospital, Chengalpattu",
+      "city": "Chengalpattu",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-placeholder.webp",
+      "info": [
+        "Asan Memorial Dental College & Hospital, Chengalpattu offers the Bachelor of Dental Surgery (BDS) programme in Chengalpattu, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-best-dental-science-college-madurai-6",
+      "name": "Best Dental Science College, Madurai",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Best Dental Science College, Madurai offers the Bachelor of Dental Surgery (BDS) programme in Madurai, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-c-s-i-college-of-dental-sciences-research-madurai-7",
+      "name": "C.S.I. College of Dental Sciences & Research, Madurai",
+      "city": "Madurai",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-dental.jpg",
+      "info": [
+        "C.S.I. College of Dental Sciences & Research, Madurai offers the Bachelor of Dental Surgery (BDS) programme in Madurai, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-dhanalakshmi-srinivasan-dental-college-perambalur-8",
+      "name": "Dhanalakshmi Srinivasan Dental College, Perambalur",
+      "city": "Perambalur",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-placeholder.webp",
+      "logo": "/institution_logos/DS_TRICHY.png",
+      "info": [
+        "Dhanalakshmi Srinivasan Dental College, Perambalur offers the Bachelor of Dental Surgery (BDS) programme in Perambalur, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-j-k-k-nataraja-dental-college-hospital-komarapalayam-9",
+      "name": "J.K.K. Nataraja Dental College & Hospital, Komarapalayam",
+      "city": "Komarapalayam",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "J.K.K. Nataraja Dental College & Hospital, Komarapalayam offers the Bachelor of Dental Surgery (BDS) programme in Komarapalayam, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-k-s-r-institute-of-dental-science-research-tiruchengode-10",
+      "name": "K.S.R. Institute of Dental Science & Research, Tiruchengode",
+      "city": "Tiruchengode",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-dental.jpg",
+      "info": [
+        "K.S.R. Institute of Dental Science & Research, Tiruchengode offers the Bachelor of Dental Surgery (BDS) programme in Tiruchengode, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-karpaga-vinayaga-institute-of-dental-sciences-kancheepuram-11",
+      "name": "Karpaga Vinayaga Institute of Dental Sciences, Kancheepuram",
+      "city": "Kancheepuram",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-placeholder.webp",
+      "info": [
+        "Karpaga Vinayaga Institute of Dental Sciences, Kancheepuram offers the Bachelor of Dental Surgery (BDS) programme in Kancheepuram, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-madha-dental-college-hospital-chennai-12",
+      "name": "Madha Dental College & Hospital, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Madha Dental College & Hospital, Chennai offers the Bachelor of Dental Surgery (BDS) programme in Chennai, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-nandha-dental-college-hospital-erode-13",
+      "name": "Nandha Dental College & Hospital, Erode",
+      "city": "Erode",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-dental.jpg",
+      "info": [
+        "Nandha Dental College & Hospital, Erode offers the Bachelor of Dental Surgery (BDS) programme in Erode, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-priyadarshini-dental-college-hospital-thiruvallur-14",
+      "name": "Priyadarshini Dental College & Hospital, Thiruvallur",
+      "city": "Thiruvallur",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-placeholder.webp",
+      "info": [
+        "Priyadarshini Dental College & Hospital, Thiruvallur offers the Bachelor of Dental Surgery (BDS) programme in Thiruvallur, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-r-v-s-dental-college-hospital-coimbatore-15",
+      "name": "R.V.S. Dental College & Hospital, Coimbatore",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "R.V.S. Dental College & Hospital, Coimbatore offers the Bachelor of Dental Surgery (BDS) programme in Coimbatore, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-ragas-dental-college-hospital-chennai-16",
+      "name": "Ragas Dental College & Hospital, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-dental.jpg",
+      "info": [
+        "Ragas Dental College & Hospital, Chennai offers the Bachelor of Dental Surgery (BDS) programme in Chennai, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-rajas-dental-college-hospital-tirunelveli-17",
+      "name": "Rajas Dental College & Hospital, Tirunelveli",
+      "city": "Tirunelveli",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-placeholder.webp",
+      "info": [
+        "Rajas Dental College & Hospital, Tirunelveli offers the Bachelor of Dental Surgery (BDS) programme in Tirunelveli, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-sri-ramakrishna-dental-college-hospital-coimbatore-18",
+      "name": "Sri Ramakrishna Dental College & Hospital, Coimbatore",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Sri Ramakrishna Dental College & Hospital, Coimbatore offers the Bachelor of Dental Surgery (BDS) programme in Coimbatore, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-sri-venkateswara-dental-college-hospital-chennai-19",
+      "name": "Sri Venkateswara Dental College & Hospital, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-dental.jpg",
+      "info": [
+        "Sri Venkateswara Dental College & Hospital, Chennai offers the Bachelor of Dental Surgery (BDS) programme in Chennai, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-tagore-dental-college-hospital-chennai-20",
+      "name": "Tagore Dental College & Hospital, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-placeholder.webp",
+      "info": [
+        "Tagore Dental College & Hospital, Chennai offers the Bachelor of Dental Surgery (BDS) programme in Chennai, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-vivekanandha-dental-college-for-women-namakkal-21",
+      "name": "Vivekanandha Dental College for Women, Namakkal",
+      "city": "Namakkal",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "info": [
+        "Vivekanandha Dental College for Women, Namakkal offers the Bachelor of Dental Surgery (BDS) programme in Namakkal, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-sree-mookambika-institute-of-dental-sciences-kanyakumari-22",
+      "name": "Sree Mookambika Institute of Dental Sciences, Kanyakumari",
+      "city": "Kanyakumari",
+      "state": "Tamil Nadu",
+      "category": "Private Dental College",
+      "counselling": "TN Medical Selection",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-dental.jpg",
+      "info": [
+        "Sree Mookambika Institute of Dental Sciences, Kanyakumari offers the Bachelor of Dental Surgery (BDS) programme in Kanyakumari, Tamil Nadu.",
+        "Institution classification: Private Dental College (Private category) recognised under dental education norms.",
+        "Both government-quota and management-quota BDS seats are allotted via TN Medical Selection.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-meenakshi-ammal-dental-college-hospital-chennai-23",
+      "name": "Meenakshi Ammal Dental College & Hospital, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-placeholder.webp",
+      "info": [
+        "Meenakshi Ammal Dental College & Hospital, Chennai offers the Bachelor of Dental Surgery (BDS) programme in Chennai, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed category) recognised under dental education norms.",
+        "Deemed dental seats are allotted via MCC Counselling based on NEET UG All India merit.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-saveetha-dental-college-hospital-chennai-24",
+      "name": "Saveetha Dental College & Hospital, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "logo": "/institution_logos/SAVEETHA.png",
+      "info": [
+        "Saveetha Dental College & Hospital, Chennai offers the Bachelor of Dental Surgery (BDS) programme in Chennai, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed category) recognised under dental education norms.",
+        "Deemed dental seats are allotted via MCC Counselling based on NEET UG All India merit.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-sree-balaji-dental-college-hospital-chennai-25",
+      "name": "Sree Balaji Dental College & Hospital, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-dental.jpg",
+      "info": [
+        "Sree Balaji Dental College & Hospital, Chennai offers the Bachelor of Dental Surgery (BDS) programme in Chennai, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed category) recognised under dental education norms.",
+        "Deemed dental seats are allotted via MCC Counselling based on NEET UG All India merit.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-sri-ramachandra-dental-college-hospital-chennai-26",
+      "name": "Sri Ramachandra Dental College & Hospital, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-placeholder.webp",
+      "info": [
+        "Sri Ramachandra Dental College & Hospital, Chennai offers the Bachelor of Dental Surgery (BDS) programme in Chennai, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed category) recognised under dental education norms.",
+        "Deemed dental seats are allotted via MCC Counselling based on NEET UG All India merit.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-srm-dental-college-ramapuram-chennai-27",
+      "name": "SRM Dental College, Ramapuram, Chennai",
+      "city": "Ramapuram",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "logo": "/institution_logos/SRM.png",
+      "info": [
+        "SRM Dental College, Ramapuram, Chennai offers the Bachelor of Dental Surgery (BDS) programme in Ramapuram, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed category) recognised under dental education norms.",
+        "Deemed dental seats are allotted via MCC Counselling based on NEET UG All India merit.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-srm-kattankulathur-dental-college-hospital-28",
+      "name": "SRM Kattankulathur Dental College & Hospital",
+      "city": "Kattankulathur",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-dental.jpg",
+      "logo": "/institution_logos/SRM.png",
+      "info": [
+        "SRM Kattankulathur Dental College & Hospital offers the Bachelor of Dental Surgery (BDS) programme in Kattankulathur, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed category) recognised under dental education norms.",
+        "Deemed dental seats are allotted via MCC Counselling based on NEET UG All India merit.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-thai-moogambigai-dental-college-hospital-chennai-29",
+      "name": "Thai Moogambigai Dental College & Hospital, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/images/campus-placeholder.webp",
+      "info": [
+        "Thai Moogambigai Dental College & Hospital, Chennai offers the Bachelor of Dental Surgery (BDS) programme in Chennai, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed category) recognised under dental education norms.",
+        "Deemed dental seats are allotted via MCC Counselling based on NEET UG All India merit.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    },
+    {
+      "id": "bds-tamil-nadu-vinayaka-mission-s-sankarachariyar-dental-college-salem-30",
+      "name": "Vinayaka Mission's Sankarachariyar Dental College, Salem",
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "category": "Deemed University",
+      "counselling": "MCC Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "photo": "/images/library-placeholder.webp",
+      "logo": "/institution_logos/ACHARIYA.png",
+      "info": [
+        "Vinayaka Mission's Sankarachariyar Dental College, Salem offers the Bachelor of Dental Surgery (BDS) programme in Salem, Tamil Nadu.",
+        "Institution classification: Deemed University (Deemed category) recognised under dental education norms.",
+        "Deemed dental seats are allotted via MCC Counselling based on NEET UG All India merit.",
+        "Applicants must complete Class 12 with PCB subjects and hold a valid NEET UG qualifying score.",
+        "Future Step assists families with BDS fee comparisons, college shortlisting, and counselling registration.",
+        "Dedicated guidance covers document verification, choice locking, and post-allotment joining steps."
+      ]
+    }
+  ]
 }

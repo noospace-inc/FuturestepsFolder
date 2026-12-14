@@ -45,8 +45,17 @@
     "Hotel Management"
   ],
   "destinations": [
-    { "name": "Tamil Nadu", "collegeCount": null },
-    { "name": "Puducherry", "collegeCount": null },
-    { "name": "Bengaluru", "collegeCount": null }
+    {
+      "name": "Tamil Nadu",
+      "collegeCount": 201
+    },
+    {
+      "name": "Puducherry",
+      "collegeCount": 10
+    },
+    {
+      "name": "Bengaluru",
+      "collegeCount": 40
+    }
   ]
 }

@@ -537,18 +537,34 @@
 }
 
 .fs-counsellors-card {
-  width: 230px;
-  border: 1px solid rgba(11, 31, 75, 0.06);
+  position: relative;
+  overflow: hidden;
+  width: 248px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 16px;
-  background: #FFFFFF;
-  padding: 14px 16px;
-  box-shadow: var(--fs-card-shadow);
+  background: #1b1715;
+  padding: 16px 18px;
+  box-shadow: 0 18px 40px rgba(11, 31, 75, 0.24);
   transition: transform 220ms ease, box-shadow 220ms ease;
 }
 
+.fs-trust-bg {
+  object-fit: cover;
+  opacity: 0.42;
+}
+
+.fs-trust-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(155deg, rgba(44, 30, 18, 0.7) 0%, rgba(11, 24, 48, 0.9) 100%);
+  pointer-events: none;
+}
+
 .fs-counsellor-list {
+  position: relative;
+  z-index: 2;
   display: grid;
-  gap: 9px;
+  gap: 12px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -557,20 +573,19 @@
 .fs-counsellor-row {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
 }
 
 .fs-avatar {
   display: grid;
-  width: 30px;
-  height: 30px;
-  flex: 0 0 30px;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
   place-items: center;
+  border: 1.5px solid rgba(255, 255, 255, 0.36);
   border-radius: 999px;
-  background: linear-gradient(135deg, var(--fs-blue), var(--fs-cyan));
+  background: rgba(255, 255, 255, 0.08);
   color: #FFFFFF;
-  font-size: 10.5px;
-  font-weight: 700;
 }
 
 .fs-person-meta {
@@ -580,8 +595,8 @@
 }
 
 .fs-person-meta strong {
-  color: var(--fs-navy);
-  font-size: 12px;
+  color: #FFFFFF;
+  font-size: 13px;
   font-weight: 700;
 }
 

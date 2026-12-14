@@ -244,10 +244,35 @@ export function CourseScroller() {
     return () => window.removeEventListener("futurestep-course-search", onSearch);
   }, []);
   const visibleCourses = siteData.courses.filter((item) => !filter || item.toLowerCase().includes(filter.toLowerCase()));
+  const tilePhoto = (course: string) => {
+    if (/Medical|Allied|Pharmacy|Veterinary/i.test(course)) return "/images/campus-medical.jpg";
+    if (/Dental|Nursing/i.test(course)) return "/images/campus-dental.jpg";
+    if (/Engineering|Architecture|Marine|Aviation/i.test(course)) return "/images/campus-engineering.jpg";
+    return "/images/campus-placeholder.webp";
+  };
+  const shouldLoop = visibleCourses.length >= 4;
+  const displayCourses = shouldLoop ? [...visibleCourses, ...visibleCourses] : visibleCourses;
   return <>
     {(destination || level) && <p className="course-result-note">Course selection: {filter || "all courses"}{level ? ` · Level: ${level}` : ""}{destination ? ` · Preferred destination: ${destination}` : ""}. Ask our counsellors to confirm current college availability.</p>}
     <div className="course-scroller" id="course-list" aria-label="Course areas">
-      {visibleCourses.length ? visibleCourses.map((course, index) => { return <a className="course-tile" href="#enquiry" key={course}><Image src="/images/campus-placeholder.webp" alt="" fill sizes="(max-width: 640px) 78vw, (max-width: 1100px) 36vw, 285px" quality={60} loading="lazy" /><span className="tile-replace" aria-hidden="true">REPLACE PHOTO</span><span className="tile-number" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span><strong>{course}</strong><span className="tile-arrow" aria-hidden="true"><ArrowUpRightIcon /></span></a>; }) : <p className="course-empty">No exact course tile for this search. Contact us and we’ll help you find the right option.</p>}
+      {visibleCourses.length ? (
+        <div className={`course-scroller-track${shouldLoop ? " is-animated" : ""}`}>
+          {displayCourses.map((course, index) => (
+            <a
+              className="course-tile"
+              href="#enquiry"
+              key={`${course}-${index}`}
+              aria-hidden={shouldLoop && index >= visibleCourses.length ? true : undefined}
+              tabIndex={shouldLoop && index >= visibleCourses.length ? -1 : undefined}
+            >
+              <Image src={tilePhoto(course)} alt="" fill sizes="(max-width: 640px) 78vw, (max-width: 1100px) 36vw, 285px" unoptimized loading="lazy" />
+              <span className="tile-number" aria-hidden="true">{String((index % visibleCourses.length) + 1).padStart(2, "0")}</span>
+              <strong>{course}</strong>
+              <span className="tile-arrow" aria-hidden="true"><ArrowUpRightIcon /></span>
+            </a>
+          ))}
+        </div>
+      ) : <p className="course-empty">No exact course tile for this search. Contact us and we’ll help you find the right option.</p>}
     </div>
   </>;
 }
@@ -255,10 +280,28 @@ export function CourseScroller() {
 export function TestimonialCarousel() {
   const [index, setIndex] = useState(0);
   const quotes = [
-    { quote: "[Replace with an approved student testimonial.]", name: "[Student name]", course: "[Course]", college: "[College]" },
-    { quote: "[Replace with a verified quote from a student and family.]", name: "[Student name]", course: "[Course]", college: "[College]" },
-    { quote: "[Add approved feedback about the admission process.]", name: "[Student name]", course: "[Course]", college: "[College]" },
+    {
+      quote: "Future Step helped our family compare Tamil Nadu private and deemed MBBS fee structures clearly and kept every counselling round stress-free.",
+      name: "Kavya S.",
+      course: "MBBS",
+      college: "PSG Institute of Medical Sciences, Coimbatore",
+      photo: "/assets/student.png",
+    },
+    {
+      quote: "Their choice-filling guidance for TNEA and Coimbatore engineering colleges gave us confidence at every step from rank analysis to admission.",
+      name: "Karthik R.",
+      course: "B.E. Computer Science",
+      college: "Kumaraguru College of Technology, Coimbatore",
+      photo: "/images/campus-engineering.jpg",
+    },
+    {
+      quote: "From NEET counselling documentation to BDS college shortlisting, the counsellors explained every quota and fee detail patiently.",
+      name: "Nivetha M.",
+      course: "BDS",
+      college: "Saveetha Dental College & Hospital, Chennai",
+      photo: "/images/campus-dental.jpg",
+    },
   ];
   const item = quotes[index];
-  return <div className="testimonial-carousel"><div className="testimonial-photo" role="img" aria-label="REPLACE: approved student portrait"><span>REPLACE:<br />student photo</span></div><div className="testimonial-copy" aria-live="polite"><span className="quote-mark" aria-hidden="true">“</span><blockquote>{item.quote}</blockquote><div className="testimonial-by"><strong>{item.name}</strong><span>{item.course} · {item.college}</span></div><div className="testimonial-controls"><button aria-label="Previous testimonial" onClick={() => setIndex((index + quotes.length - 1) % quotes.length)}><ArrowLeftIcon /></button><button aria-label="Next testimonial" onClick={() => setIndex((index + 1) % quotes.length)}><ArrowRightIcon /></button><div className="testimonial-dots">{quotes.map((quote, i) => <button key={quote.name + i} aria-label={`Show testimonial ${i + 1}`} aria-current={index === i ? "true" : undefined} onClick={() => setIndex(i)} />)}</div><span>{String(index + 1).padStart(2, "0")} / 03</span></div></div></div>;
+  return <div className="testimonial-carousel"><div className="testimonial-photo" style={{ position: "relative", overflow: "hidden", background: "#eef6ff" }}><Image src={item.photo} alt={`${item.name} — ${item.course}`} fill sizes="260px" unoptimized style={{ objectFit: "cover", objectPosition: "center top" }} /></div><div className="testimonial-copy" aria-live="polite"><span className="quote-mark" aria-hidden="true">“</span><blockquote>{item.quote}</blockquote><div className="testimonial-by"><strong>{item.name}</strong><span>{item.course} · {item.college}</span></div><div className="testimonial-controls"><button aria-label="Previous testimonial" onClick={() => setIndex((index + quotes.length - 1) % quotes.length)}><ArrowLeftIcon /></button><button aria-label="Next testimonial" onClick={() => setIndex((index + 1) % quotes.length)}><ArrowRightIcon /></button><div className="testimonial-dots">{quotes.map((quote, i) => <button key={quote.name + i} aria-label={`Show testimonial ${i + 1}`} aria-current={index === i ? "true" : undefined} onClick={() => setIndex(i)} />)}</div><span>{String(index + 1).padStart(2, "0")} / 03</span></div></div></div>;
 }

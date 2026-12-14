@@ -2,153 +2,151 @@
   {
     "slug": "engineering",
     "name": "Engineering",
-    "category": "Engineering & technology",
-    "summary": "Compare engineering study options and specialisations across colleges. [VERIFY]",
-    "duration": "[VERIFY]",
-    "eligibility": "[VERIFY: confirm by programme and institution]",
-    "entrance": "[VERIFY: confirm current entrance exams and counselling routes]",
-    "sub-programmes": ["Computer Science and Engineering [VERIFY]", "Mechanical Engineering [VERIFY]", "Electronics and Communication Engineering [VERIFY]", "Civil Engineering [VERIFY]"]
+    "category": "Engineering & Technology",
+    "summary": "Compare B.E. and B.Tech specialisations across Tamil Nadu and Bengaluru through TNEA, KCET, COMEDK, and university counselling.",
+    "duration": "4 Years (8 Semesters)",
+    "eligibility": "10+2 with Physics, Chemistry & Mathematics (min 45%–50% aggregate)",
+    "entrance": "TNEA Merit / KCET / COMEDK / VITEEE / SRMJEEE / JEE Main",
+    "sub-programmes": ["Computer Science and Engineering", "Artificial Intelligence & Data Science", "Electronics and Communication Engineering", "Mechanical Engineering", "Civil Engineering"]
   },
   {
     "slug": "medical",
     "name": "Medical",
-    "category": "Health & medical",
-    "collegeProgramme": "MBBS",
-    "summary": "Explore MBBS admission options and the medical college directory. [VERIFY]",
-    "duration": "[VERIFY]",
-    "eligibility": "[VERIFY: confirm current national and institutional requirements]",
-    "entrance": "[VERIFY: confirm current entrance exam and counselling process]",
-    "sub-programmes": ["MBBS [VERIFY]"]
+    "category": "Medical",
+    "summary": "Explore MBBS admission routes across Government, Private, and Deemed Medical Colleges via TN Medical Selection, CENTAC, KEA, and MCC.",
+    "duration": "5.5 Years (4.5 Years Academic + 1 Year Internship)",
+    "eligibility": "10+2 with Physics, Chemistry, Biology/Biotechnology & NEET UG Qualified",
+    "entrance": "NEET UG",
+    "sub-programmes": ["MBBS"]
   },
   {
     "slug": "dental",
     "name": "Dental",
-    "category": "Health & medical",
-    "collegeProgramme": "BDS",
-    "summary": "Explore BDS admission options and the dental college directory. [VERIFY]",
-    "duration": "[VERIFY]",
-    "eligibility": "[VERIFY: confirm current national and institutional requirements]",
-    "entrance": "[VERIFY: confirm current entrance exam and counselling process]",
-    "sub-programmes": ["BDS [VERIFY]"]
+    "category": "Dental",
+    "summary": "Explore BDS admissions across Government, Private, and Deemed Dental Colleges in Tamil Nadu through TN Medical Selection and MCC.",
+    "duration": "5 Years (4 Years Academic + 1 Year Internship)",
+    "eligibility": "10+2 with Physics, Chemistry, Biology/Biotechnology & NEET UG Qualified",
+    "entrance": "NEET UG",
+    "sub-programmes": ["BDS"]
   },
   {
     "slug": "nursing",
     "name": "Nursing",
-    "category": "Health & medical",
-    "summary": "Compare nursing programmes and check current admission requirements. [VERIFY]",
-    "duration": "[VERIFY]",
-    "eligibility": "[VERIFY: confirm by programme and institution]",
-    "entrance": "[VERIFY: confirm current entrance and counselling routes]",
-    "sub-programmes": ["B.Sc. Nursing [VERIFY]", "General Nursing and Midwifery [VERIFY]", "Post Basic B.Sc. Nursing [VERIFY]"]
+    "category": "Nursing",
+    "summary": "Compare B.Sc. Nursing, GNM, and Post Basic Nursing programmes across INC-recognised colleges in Tamil Nadu.",
+    "duration": "4 Years (B.Sc. Nursing) / 3 Years (GNM)",
+    "eligibility": "10+2 with Physics, Chemistry & Biology (min 45% aggregate)",
+    "entrance": "TN Medical Selection / Merit-Based Counselling",
+    "sub-programmes": ["B.Sc. Nursing", "General Nursing and Midwifery (GNM)", "Post Basic B.Sc. Nursing"]
   },
   {
     "slug": "allied-health-science",
     "name": "Allied Health Science",
-    "category": "Health & medical",
-    "summary": "Review allied health study areas and the requirements for each programme. [VERIFY]",
-    "duration": "[VERIFY]",
-    "eligibility": "[VERIFY: confirm by programme and institution]",
-    "entrance": "[VERIFY: confirm current entrance and counselling routes]",
-    "sub-programmes": ["Medical Laboratory Technology [VERIFY]", "Radiology and Imaging Technology [VERIFY]", "Operation Theatre Technology [VERIFY]"]
+    "category": "Allied Health",
+    "summary": "Review diagnostic, clinical, and therapeutic B.Sc. Allied Health Science programmes offered by medical universities and hospitals.",
+    "duration": "3 to 4 Years (incl. Clinical Internship)",
+    "eligibility": "10+2 with Physics, Chemistry & Biology",
+    "entrance": "Institutional Merit / State Allied Health Counselling",
+    "sub-programmes": ["Medical Laboratory Technology", "Radiology and Imaging Technology", "Operation Theatre & Anaesthesia Technology", "Cardiac Care Technology"]
   },
   {
     "slug": "pharmacy",
     "name": "Pharmacy",
-    "category": "Health & medical",
-    "summary": "Compare pharmacy programmes and confirm eligibility with each institution. [VERIFY]",
-    "duration": "[VERIFY]",
-    "eligibility": "[VERIFY: confirm by programme and institution]",
-    "entrance": "[VERIFY: confirm current entrance and counselling routes]",
-    "sub-programmes": ["Bachelor of Pharmacy [VERIFY]", "Diploma in Pharmacy [VERIFY]", "Doctor of Pharmacy [VERIFY]"]
+    "category": "Pharmacy",
+    "summary": "Compare PCI-approved B.Pharm, D.Pharm, and Pharm.D programmes across Tamil Nadu and Bengaluru institutions.",
+    "duration": "4 Years (B.Pharm) / 2 Years (D.Pharm) / 6 Years (Pharm.D)",
+    "eligibility": "10+2 with Physics, Chemistry & Biology or Mathematics",
+    "entrance": "State Pharmacy Counselling / University Merit",
+    "sub-programmes": ["Bachelor of Pharmacy (B.Pharm)", "Diploma in Pharmacy (D.Pharm)", "Doctor of Pharmacy (Pharm.D)"]
   },
   {
     "slug": "arts-science",
     "name": "Arts & Science",
-    "category": "Business & society",
-    "summary": "Explore undergraduate arts, commerce and science study options. [VERIFY]",
-    "duration": "[VERIFY]",
-    "eligibility": "[VERIFY: confirm by programme and institution]",
-    "entrance": "[VERIFY: confirm current entrance and admission process]",
-    "sub-programmes": ["B.A. programmes [VERIFY]", "B.Sc. programmes [VERIFY]", "B.Com. programmes [VERIFY]"]
+    "category": "Arts & Science",
+    "summary": "Explore undergraduate B.A., B.Sc., B.Com., and BCA degree programmes across autonomous and university-affiliated colleges.",
+    "duration": "3 Years (6 Semesters)",
+    "eligibility": "10+2 pass from a recognised board in relevant stream",
+    "entrance": "10+2 Merit / University Admission",
+    "sub-programmes": ["B.Sc. Computer Science & IT", "B.Com. (General / Accounting & Finance)", "B.A. English & Humanities", "BCA"]
   },
   {
     "slug": "management",
     "name": "Management",
-    "category": "Business & society",
-    "summary": "Compare management study options at undergraduate and postgraduate levels. [VERIFY]",
-    "duration": "[VERIFY]",
-    "eligibility": "[VERIFY: confirm by programme and institution]",
-    "entrance": "[VERIFY: confirm current entrance and admission process]",
-    "sub-programmes": ["Bachelor of Business Administration [VERIFY]", "Master of Business Administration [VERIFY]", "Business Management [VERIFY]"]
+    "category": "Management",
+    "summary": "Compare BBA and MBA programmes across AICTE/UGC-approved business schools and universities.",
+    "duration": "3 Years (BBA) / 2 Years (MBA)",
+    "eligibility": "10+2 pass (BBA) / Bachelor's degree with min 50% (MBA)",
+    "entrance": "TANCET / CAT / MAT / CMAT / University Entrance",
+    "sub-programmes": ["Bachelor of Business Administration (BBA)", "Master of Business Administration (MBA)", "Logistics & Supply Chain Management"]
   },
   {
     "slug": "law",
     "name": "Law",
-    "category": "Business & society",
-    "summary": "Review law programme formats and confirm admission routes with institutions. [VERIFY]",
-    "duration": "[VERIFY]",
-    "eligibility": "[VERIFY: confirm by programme and institution]",
-    "entrance": "[VERIFY: confirm current entrance and admission process]",
-    "sub-programmes": ["Integrated B.A. LL.B. [VERIFY]", "Integrated B.B.A. LL.B. [VERIFY]", "LL.B. [VERIFY]"]
+    "category": "Law",
+    "summary": "Review BCI-approved 5-year integrated and 3-year LL.B. programmes through TNDALU and private law universities.",
+    "duration": "5 Years (Integrated) / 3 Years (LL.B.)",
+    "eligibility": "10+2 pass (5-Year) / Bachelor's degree (3-Year)",
+    "entrance": "TNDALU Merit / CLAT / LSAT-India / University Test",
+    "sub-programmes": ["B.A. LL.B. (Hons.)", "B.B.A. LL.B. (Hons.)", "B.Com. LL.B.", "LL.B. (3-Year)"]
   },
   {
     "slug": "agriculture",
     "name": "Agriculture",
-    "category": "Land & hospitality",
-    "summary": "Explore agriculture study programmes and confirm college-specific requirements. [VERIFY]",
-    "duration": "[VERIFY]",
-    "eligibility": "[VERIFY: confirm by programme and institution]",
-    "entrance": "[VERIFY: confirm current entrance and counselling routes]",
-    "sub-programmes": ["B.Sc. Agriculture [VERIFY]", "Horticulture [VERIFY]", "Agricultural Engineering [VERIFY]"]
+    "category": "Agriculture",
+    "summary": "Explore ICAR/TNAU-affiliated B.Sc. (Hons.) Agriculture, Horticulture, and Agricultural Engineering programmes.",
+    "duration": "4 Years (8 Semesters)",
+    "eligibility": "10+2 with Science / Agriculture subjects",
+    "entrance": "TNAU Merit Counselling / ICAR AIEEA",
+    "sub-programmes": ["B.Sc. (Hons.) Agriculture", "B.Sc. (Hons.) Horticulture", "B.Tech. Agricultural Engineering"]
   },
   {
     "slug": "veterinary",
     "name": "Veterinary",
-    "category": "Health & medical",
-    "summary": "Review veterinary study routes and verify current admissions information. [VERIFY]",
-    "duration": "[VERIFY]",
-    "eligibility": "[VERIFY: confirm current national and institutional requirements]",
-    "entrance": "[VERIFY: confirm current entrance exam and counselling process]",
-    "sub-programmes": ["Veterinary Science and Animal Husbandry [VERIFY]"]
+    "category": "Veterinary",
+    "summary": "Review B.V.Sc. & A.H. admission pathways regulated by the Veterinary Council of India (VCI) and state veterinary universities.",
+    "duration": "5.5 Years (incl. 1-Year Compulsory Internship)",
+    "eligibility": "10+2 with Physics, Chemistry, Biology & English",
+    "entrance": "NEET UG / TANUVAS & VCI Counselling",
+    "sub-programmes": ["B.V.Sc. & A.H. (Veterinary Science and Animal Husbandry)"]
   },
   {
     "slug": "architecture",
     "name": "Architecture",
-    "category": "Engineering & technology",
-    "summary": "Compare architecture programmes and verify portfolio or entrance requirements. [VERIFY]",
-    "duration": "[VERIFY]",
-    "eligibility": "[VERIFY: confirm current regulatory and institutional requirements]",
-    "entrance": "[VERIFY: confirm current entrance exam and counselling process]",
-    "sub-programmes": ["Bachelor of Architecture [VERIFY]", "Landscape Architecture [VERIFY]"]
+    "category": "Architecture",
+    "summary": "Compare COA-approved B.Arch. programmes with studio design training, portfolio guidance, and entrance preparation.",
+    "duration": "5 Years (10 Semesters)",
+    "eligibility": "10+2 with Physics, Chemistry & Mathematics (min 50% aggregate)",
+    "entrance": "NATA / JEE Main Paper 2",
+    "sub-programmes": ["Bachelor of Architecture (B.Arch.)", "B.Des. Interior & Spatial Design"]
   },
   {
     "slug": "aviation",
     "name": "Aviation",
-    "category": "Engineering & technology",
-    "summary": "Explore aviation-related study options and check institution-specific details. [VERIFY]",
-    "duration": "[VERIFY]",
-    "eligibility": "[VERIFY: confirm by programme and institution]",
-    "entrance": "[VERIFY: confirm current entrance and admission process]",
-    "sub-programmes": ["Aviation Management [VERIFY]", "Aircraft Maintenance Engineering [VERIFY]", "Aviation Operations [VERIFY]"]
+    "category": "Aviation",
+    "summary": "Explore DGCA-aligned Aircraft Maintenance Engineering, B.Sc. Aviation, and Airport Management programmes.",
+    "duration": "3 Years (Degree) / 2–3 Years (AME)",
+    "eligibility": "10+2 with Physics, Chemistry & Mathematics (for AME/Technical)",
+    "entrance": "AME CET / Institutional Merit",
+    "sub-programmes": ["B.B.A. Aviation & Airport Management", "Aircraft Maintenance Engineering (AME)", "B.Sc. Aviation"]
   },
   {
     "slug": "marine",
     "name": "Marine",
-    "category": "Engineering & technology",
-    "summary": "Compare marine study routes and verify current training and admission requirements. [VERIFY]",
-    "duration": "[VERIFY]",
-    "eligibility": "[VERIFY: confirm by programme and institution]",
-    "entrance": "[VERIFY: confirm current entrance, medical and admission requirements]",
-    "sub-programmes": ["Marine Engineering [VERIFY]", "Nautical Science [VERIFY]", "Naval Architecture [VERIFY]"]
+    "category": "Marine",
+    "summary": "Compare DGS-approved Marine Engineering and Nautical Science programmes at maritime universities and academies.",
+    "duration": "4 Years (B.Tech Marine) / 3 Years (B.Sc. Nautical Science)",
+    "eligibility": "10+2 with PCM (min 60%) & Medical Fitness (DGS norms)",
+    "entrance": "IMU CET + Sponsorship / Medical Screening",
+    "sub-programmes": ["B.E. / B.Tech. Marine Engineering", "B.Sc. Nautical Science", "Diploma in Nautical Science (DNS)"]
   },
   {
     "slug": "hotel-management",
     "name": "Hotel Management",
-    "category": "Land & hospitality",
-    "summary": "Review hospitality and hotel management study options. [VERIFY]",
-    "duration": "[VERIFY]",
-    "eligibility": "[VERIFY: confirm by programme and institution]",
-    "entrance": "[VERIFY: confirm current entrance and admission process]",
-    "sub-programmes": ["Hotel Management [VERIFY]", "Hospitality Management [VERIFY]", "Culinary Arts [VERIFY]"]
+    "category": "Hospitality",
+    "summary": "Review B.Sc. Hospitality & Hotel Administration and Culinary Arts programmes with industrial training.",
+    "duration": "3 to 4 Years",
+    "eligibility": "10+2 pass in any stream from a recognised board",
+    "entrance": "NCHM JEE / Institutional Interview",
+    "sub-programmes": ["B.Sc. Hospitality & Hotel Administration", "B.H.M. (Hotel Management)", "Culinary Arts & Bakery"]
   }
 ]
