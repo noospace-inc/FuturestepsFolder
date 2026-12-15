@@ -12,8 +12,8 @@ export function BlogListing({ posts }: { posts: Post[] }) {
   const [featured, ...rest] = shown;
   return <>
     <div className="tab-list blog-tabs" role="tablist" aria-label="Filter blog posts">{categories.map((item) => <button key={item} role="tab" aria-selected={category === item} onClick={() => setCategory(item)}>{item}</button>)}</div>
-    {featured && <article className="blog-feature"><p className="eyebrow">{featured.category} · {featured.date} · Draft placeholder</p><h2 className="display"><Link href={`/blog/${featured.slug}`}>{featured.title}</Link></h2><p>{featured.excerpt}</p><Link className="text-link" href={`/blog/${featured.slug}`}>Read draft <span aria-hidden="true"><ArrowRightIcon /></span></Link></article>}
-    <div className="blog-list">{rest.map((post) => <article key={post.slug}><p className="eyebrow">{post.category} · {post.date} · Draft</p><h2><Link href={`/blog/${post.slug}`}>{post.title}</Link></h2><p>{post.excerpt}</p><Link href={`/blog/${post.slug}`} className="text-link">Read draft <span aria-hidden="true"><ArrowRightIcon /></span></Link></article>)}</div>
+    {featured && <article className="blog-feature"><p className="eyebrow">{featured.category} · {featured.date}</p><h2 className="display"><Link href={`/blog/${featured.slug}`}>{featured.title}</Link></h2><p>{featured.excerpt}</p><Link className="text-link" href={`/blog/${featured.slug}`}>Read article <span aria-hidden="true"><ArrowRightIcon /></span></Link></article>}
+    <div className="blog-list">{rest.map((post) => <article key={post.slug}><p className="eyebrow">{post.category} · {post.date}</p><h2><Link href={`/blog/${post.slug}`}>{post.title}</Link></h2><p>{post.excerpt}</p><Link href={`/blog/${post.slug}`} className="text-link">Read article <span aria-hidden="true"><ArrowRightIcon /></span></Link></article>)}</div>
   </>;
 }
 
