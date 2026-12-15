@@ -35,6 +35,7 @@ export default async function CollegeDetailPage({ params }: Props) {
     ["College Name", college.name],
     ["Programme", college.programme],
     ["Degree Equivalent", college.degree],
+    ...(college.programmes?.length ? [["Courses Offered", college.programmes.join(" · ")] as [string, string]] : []),
     ["Course Duration", college.duration],
     ["Location", `${college.city}, ${college.state}`],
     ["Region / Zone", college.zone ? `${college.zone} (${college.state})` : college.state],
@@ -61,6 +62,17 @@ export default async function CollegeDetailPage({ params }: Props) {
         {/* Top Overview Banner Card (matches reference layout) */}
         <section className="college-hero-card" aria-label={`${college.name} overview`}>
           <div className="college-hero-bar">
+            {college.logo && (
+              <div className="college-hero-logo">
+                <Image
+                  src={college.logo}
+                  alt={`${college.name} logo`}
+                  width={44}
+                  height={44}
+                  unoptimized
+                />
+              </div>
+            )}
             <h1>
               {college.name} ({college.programme})
             </h1>
@@ -76,17 +88,6 @@ export default async function CollegeDetailPage({ params }: Props) {
                 priority
                 className="college-hero-photo"
               />
-              {college.logo && (
-                <div className="college-hero-logo">
-                  <Image
-                    src={college.logo}
-                    alt={`${college.name} logo`}
-                    width={120}
-                    height={48}
-                    unoptimized
-                  />
-                </div>
-              )}
             </div>
 
             <div className="college-hero-copy">

@@ -4,6 +4,7 @@ import { ArrowUpRightIcon, ArrowRightIcon } from "@/components/icons";
 import Image from "next/image";
 import Link from "next/link";
 import { Fragment, useState } from "react";
+import { CollegeDp } from "@/components/course-college-filter";
 import mbbsData from "@data/mbbs.json";
 import bdsData from "@data/bds.json";
 import engineeringData from "@data/engineering.json";
@@ -181,7 +182,7 @@ export function RegionDirectory({ regionSlug, regionName }: { regionSlug: string
                 <td data-label="No.">{String(index + 1).padStart(2, "0")}</td>
                 <td data-label="College name" className="college-name-cell">
                   <div className="college-row-summary">
-                    <Image src={photoSrc} alt={`${college.name} campus`} width={64} height={44} unoptimized loading="lazy" className="college-row-thumb" />
+                    <CollegeDp name={college.name} logo={college.logo} />
                     <div>
                       <Link href={`/colleges/${college.id}`} className="college-name-trigger">
                         {college.name}

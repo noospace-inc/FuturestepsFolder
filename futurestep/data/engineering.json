@@ -14,11 +14,11 @@
     "logo",
     "info"
   ],
-  "totalCount": 119,
+  "totalCount": 129,
   "records": [
     {
-      "id": "eng-tamil-nadu-vellore-institute-of-technology-vit-1",
-      "name": "Vellore Institute of Technology (VIT)",
+      "id": "eng-tn-vellore-institute-of-technology-vit-vellore-1",
+      "name": "Vellore Institute of Technology (VIT), Vellore",
       "city": "Vellore",
       "state": "Tamil Nadu",
       "category": "Deemed / Private University",
@@ -29,7 +29,28 @@
       "photo": "/images/campus-engineering.jpg",
       "logo": "/institution_logos/VIT.png",
       "info": [
-        "Vellore Institute of Technology (VIT) offers B.E. / B.Tech engineering programmes in Vellore, Tamil Nadu (Chennai Zone).",
+        "Vellore Institute of Technology (VIT), Vellore offers B.E. / B.Tech engineering programmes in Vellore, Tamil Nadu (Chennai Zone).",
+        "Institution classification: Deemed / Private University (Deemed category) located in the Chennai Zone.",
+        "Admissions are conducted through the university's entrance/merit process and direct counselling.",
+        "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
+        "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
+        "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
+      ]
+    },
+    {
+      "id": "eng-tn-vellore-institute-of-technology-vit-chennai-3",
+      "name": "Vellore Institute of Technology (VIT), Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed / Private University",
+      "counselling": "University / Direct Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "zone": "Chennai Zone",
+      "photo": "/images/campus-engineering.jpg",
+      "logo": "/institution_logos/VIT.png",
+      "info": [
+        "Chennai Institute of Technology (VIT), Chennai offers B.E. / B.Tech engineering programmes in Vellore, Tamil Nadu (Chennai Zone).",
         "Institution classification: Deemed / Private University (Deemed category) located in the Chennai Zone.",
         "Admissions are conducted through the university's entrance/merit process and direct counselling.",
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
@@ -164,8 +185,8 @@
       ]
     },
     {
-      "id": "eng-tamil-nadu-saveetha-university-chennai-8",
-      "name": "Saveetha University, Chennai",
+      "id": "eng-tn-saveetha-school-of-engineering-simats-chennai-9",
+      "name": "Saveetha School of Engineering (SIMATS), Chennai",
       "city": "Chennai",
       "state": "Tamil Nadu",
       "category": "Deemed / Private University",
@@ -176,7 +197,28 @@
       "photo": "/assets/campus.jpg",
       "logo": "/institution_logos/SAVEETHA.png",
       "info": [
-        "Saveetha University, Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
+        "Saveetha School of Engineering (SIMATS), Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
+        "Institution classification: Deemed / Private University (Deemed category) located in the Chennai Zone.",
+        "Admissions are conducted through the university's entrance/merit process and direct counselling.",
+        "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
+        "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
+        "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
+      ]
+    },
+    {
+      "id": "eng-tn-saveetha-engineering-college-autonomous-chennai-11",
+      "name": "Saveetha Engineering College (Autonomous), Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed / Private University",
+      "counselling": "University / Direct Counselling",
+      "type": "Private Autonomous",
+      "region": "tamil-nadu",
+      "zone": "Chennai Zone",
+      "photo": "/assets/campus.jpg",
+      "logo": "/institution_logos/SAVEETHA.png",
+      "info": [
+        "Saveetha Engineering College (Autonomous), Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
         "Institution classification: Deemed / Private University (Deemed category) located in the Chennai Zone.",
         "Admissions are conducted through the university's entrance/merit process and direct counselling.",
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
@@ -202,7 +244,8 @@
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
         "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
-      ]
+      ],
+      "logo": "/institution_logos/web-care-edu-in.png"
     },
     {
       "id": "eng-tamil-nadu-kalasalingam-academy-of-research-and-education-chennai-10",
@@ -222,11 +265,12 @@
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
         "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
-      ]
+      ],
+      "logo": "/institution_logos/web-kalasalingam-ac-in.png"
     },
     {
-      "id": "eng-tamil-nadu-vinayaka-mission-s-research-foundation-chennai-11",
-      "name": "Vinayaka Mission's Research Foundation, Chennai",
+      "id": "eng-tn-aarupadai-veedu-institute-of-technology-avit-chennai-13",
+      "name": "Aarupadai Veedu Institute of Technology (AVIT), Chennai",
       "city": "Chennai",
       "state": "Tamil Nadu",
       "category": "Deemed / Private University",
@@ -236,13 +280,14 @@
       "zone": "Chennai Zone",
       "photo": "/assets/campus.jpg",
       "info": [
-        "Vinayaka Mission's Research Foundation, Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
+        "Aarupadai Veedu Institute of Technology (AVIT), Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
         "Institution classification: Deemed / Private University (Deemed category) located in the Chennai Zone.",
         "Admissions are conducted through the university's entrance/merit process and direct counselling.",
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
         "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
-      ]
+      ],
+      "logo": "/institution_logos/web-vinayakamission-com.png"
     },
     {
       "id": "eng-tamil-nadu-vel-tech-rangarajan-dr-sagunthala-r-d-institute-chennai-12",
@@ -262,7 +307,8 @@
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
         "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
-      ]
+      ],
+      "logo": "/institution_logos/web-veltech-edu-in.png"
     },
     {
       "id": "eng-tamil-nadu-vels-institute-of-science-technology-and-advanced-studies-chennai-13",
@@ -282,7 +328,8 @@
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
         "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
-      ]
+      ],
+      "logo": "/institution_logos/web-velsuniv-ac-in.png"
     },
     {
       "id": "eng-tamil-nadu-dr-m-g-r-educational-and-research-institute-chennai-14",
@@ -302,7 +349,8 @@
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
         "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
-      ]
+      ],
+      "logo": "/institution_logos/web-drmgrdu-ac-in.png"
     },
     {
       "id": "eng-tamil-nadu-takshashila-university-villupuram-15",
@@ -362,7 +410,8 @@
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
         "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
-      ]
+      ],
+      "logo": "/institution_logos/web-bharathuniv-ac-in.png"
     },
     {
       "id": "eng-tamil-nadu-jeppiaar-university-chennai-18",
@@ -402,7 +451,8 @@
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
         "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
-      ]
+      ],
+      "logo": "/institution_logos/web-ametuniv-ac-in.png"
     },
     {
       "id": "eng-tamil-nadu-agni-college-of-technology-chennai-20",
@@ -502,7 +552,8 @@
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
         "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
-      ]
+      ],
+      "logo": "/institution_logos/web-svce-ac-in.png"
     },
     {
       "id": "eng-tamil-nadu-dhaanish-college-of-engineering-chennai-25",
@@ -565,7 +616,7 @@
       ]
     },
     {
-      "id": "eng-tamil-nadu-amrita-school-of-engineering-coimbatore-28",
+      "id": "eng-tn-amrita-school-of-engineering-coimbatore-30",
       "name": "Amrita School of Engineering, Coimbatore",
       "city": "Coimbatore",
       "state": "Tamil Nadu",
@@ -579,6 +630,27 @@
       "info": [
         "Amrita School of Engineering, Coimbatore offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
         "Institution classification: Deemed / Private University (Deemed category) located in the Coimbatore Zone.",
+        "Admissions are conducted through the university's entrance/merit process and direct counselling.",
+        "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
+        "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
+        "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
+      ]
+    },
+    {
+      "id": "eng-tn-amrita-school-of-engineering-chennai-32",
+      "name": "Amrita School of Engineering, Chennai",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "category": "Deemed / Private University",
+      "counselling": "University / Direct Counselling",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "zone": "Chennai Zone",
+      "photo": "/images/campus-engineering.jpg",
+      "logo": "/institution_logos/AMRITA.png",
+      "info": [
+        "Amrita School of Engineering, Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Coimbatore Zone).",
+        "Institution classification: Deemed / Private University (Deemed category) located in the Chennai Zone.",
         "Admissions are conducted through the university's entrance/merit process and direct counselling.",
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
@@ -624,7 +696,8 @@
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
         "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
-      ]
+      ],
+      "logo": "/institution_logos/web-kct-ac-in.png"
     },
     {
       "id": "eng-tamil-nadu-sri-krishna-college-of-technology-coimbatore-31",
@@ -644,7 +717,8 @@
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
         "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
-      ]
+      ],
+      "logo": "/institution_logos/web-skcet-ac-in.png"
     },
     {
       "id": "eng-tamil-nadu-kpr-institute-of-engineering-and-technology-coimbatore-32",
@@ -687,8 +761,50 @@
       ]
     },
     {
-      "id": "eng-tamil-nadu-karpagam-group-of-institutions-34",
-      "name": "Karpagam Group of Institutions",
+      "id": "eng-tn-karpagam-academy-of-higher-education-kahe-coimbatore-37",
+      "name": "Karpagam Academy of Higher Education (KAHE), Coimbatore",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "category": "Engineering College",
+      "counselling": "TNEA / Anna University",
+      "type": "Deemed",
+      "region": "tamil-nadu",
+      "zone": "Coimbatore Zone",
+      "photo": "/images/campus-engineering.jpg",
+      "logo": "/institution_logos/KARPAGAM.png",
+      "info": [
+        "Karpagam Academy of Higher Education (KAHE), Coimbatore offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
+        "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
+        "Admissions follow TNEA (Tamil Nadu Engineering Admissions) single-window counselling and management quota.",
+        "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
+        "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
+        "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
+      ]
+    },
+    {
+      "id": "eng-tn-karpagam-college-of-engineering-kce-coimbatore-39",
+      "name": "Karpagam College of Engineering (KCE), Coimbatore",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "category": "Engineering College",
+      "counselling": "TNEA / Anna University",
+      "type": "Private Autonomous",
+      "region": "tamil-nadu",
+      "zone": "Coimbatore Zone",
+      "photo": "/images/campus-engineering.jpg",
+      "logo": "/institution_logos/KARPAGAM.png",
+      "info": [
+        "Karpagam College of Engineering (KCE), Coimbatore offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
+        "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
+        "Admissions follow TNEA (Tamil Nadu Engineering Admissions) single-window counselling and management quota.",
+        "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
+        "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
+        "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
+      ]
+    },
+    {
+      "id": "eng-tn-karpagam-institute-of-technology-kit-coimbatore-41",
+      "name": "Karpagam Institute of Technology (KIT), Coimbatore",
       "city": "Coimbatore",
       "state": "Tamil Nadu",
       "category": "Engineering College",
@@ -699,7 +815,7 @@
       "photo": "/images/campus-engineering.jpg",
       "logo": "/institution_logos/KARPAGAM.png",
       "info": [
-        "Karpagam Group of Institutions offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
+        "Karpagam Institute of Technology (KIT), Coimbatore offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
         "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
         "Admissions follow TNEA (Tamil Nadu Engineering Admissions) single-window counselling and management quota.",
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
@@ -729,19 +845,19 @@
       ]
     },
     {
-      "id": "eng-tamil-nadu-rathinam-group-of-institutions-36",
-      "name": "Rathinam Group of Institutions",
+      "id": "eng-tn-rathinam-technical-campus-coimbatore-41",
+      "name": "Rathinam Technical Campus, Coimbatore",
       "city": "Coimbatore",
       "state": "Tamil Nadu",
       "category": "Engineering College",
       "counselling": "TNEA / Anna University",
-      "type": "Private",
+      "type": "Private Autonomous",
       "region": "tamil-nadu",
       "zone": "Coimbatore Zone",
       "photo": "/images/campus-placeholder.webp",
       "logo": "/institution_logos/RATHINAM_GROUP.png",
       "info": [
-        "Rathinam Group of Institutions offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
+        "Rathinam Technical Campus, Coimbatore offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
         "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
         "Admissions follow TNEA (Tamil Nadu Engineering Admissions) single-window counselling and management quota.",
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
@@ -892,8 +1008,8 @@
       ]
     },
     {
-      "id": "eng-tamil-nadu-nehru-institute-of-engineering-and-technology-44",
-      "name": "Nehru Institute of Engineering and Technology",
+      "id": "eng-tn-nehru-institute-of-engineering-and-technology-coimbatore-49",
+      "name": "Nehru Institute of Engineering and Technology, Coimbatore",
       "city": "Coimbatore",
       "state": "Tamil Nadu",
       "category": "Engineering College",
@@ -904,7 +1020,28 @@
       "photo": "/assets/campus.jpg",
       "logo": "/institution_logos/NEHRU.png",
       "info": [
-        "Nehru Institute of Engineering and Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
+        "Nehru Institute of Engineering and Technology, Coimbatore offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
+        "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
+        "Admissions follow TNEA (Tamil Nadu Engineering Admissions) single-window counselling and management quota.",
+        "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
+        "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
+        "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
+      ]
+    },
+    {
+      "id": "eng-tn-nehru-institute-of-technology-coimbatore-51",
+      "name": "Nehru Institute of Technology, Coimbatore",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "category": "Engineering College",
+      "counselling": "TNEA / Anna University",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "zone": "Coimbatore Zone",
+      "photo": "/assets/campus.jpg",
+      "logo": "/institution_logos/NEHRU.png",
+      "info": [
+        "Nehru Institute of Technology, Coimbatore offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
         "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
         "Admissions follow TNEA (Tamil Nadu Engineering Admissions) single-window counselling and management quota.",
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
@@ -1213,8 +1350,28 @@
       ]
     },
     {
-      "id": "eng-tamil-nadu-sasurie-group-of-institutions-60",
-      "name": "Sasurie Group of Institutions",
+      "id": "eng-tn-sasurie-college-of-engineering-tiruppur-66",
+      "name": "Sasurie College of Engineering, Tiruppur",
+      "city": "Tiruppur",
+      "state": "Tamil Nadu",
+      "category": "Engineering College",
+      "counselling": "TNEA / Anna University",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "zone": "Coimbatore Zone",
+      "photo": "/images/campus-placeholder.webp",
+      "info": [
+        "Sasurie College of Engineering, Tiruppur offers B.E. / B.Tech engineering programmes in Tiruppur, Tamil Nadu (Coimbatore Zone).",
+        "Institution classification: Engineering College (Private category) located in the Tiruppur Zone.",
+        "Admissions follow TNEA (Tamil Nadu Engineering Admissions) single-window counselling and management quota.",
+        "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
+        "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
+        "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
+      ]
+    },
+    {
+      "id": "eng-tn-sasurie-academy-of-engineering-coimbatore-68",
+      "name": "Sasurie Academy of Engineering, Coimbatore",
       "city": "Coimbatore",
       "state": "Tamil Nadu",
       "category": "Engineering College",
@@ -1224,7 +1381,7 @@
       "zone": "Coimbatore Zone",
       "photo": "/images/campus-placeholder.webp",
       "info": [
-        "Sasurie Group of Institutions offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
+        "Sasurie Academy of Engineering, Coimbatore offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
         "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
         "Admissions follow TNEA (Tamil Nadu Engineering Admissions) single-window counselling and management quota.",
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
@@ -1293,9 +1450,9 @@
       ]
     },
     {
-      "id": "eng-tamil-nadu-mahendra-groups-of-institutions-64",
-      "name": "Mahendra Groups of Institutions",
-      "city": "Salem / Namakkal",
+      "id": "eng-tn-mahendra-engineering-college-autonomous-namakkal-71",
+      "name": "Mahendra Engineering College (Autonomous), Namakkal",
+      "city": "Namakkal",
       "state": "Tamil Nadu",
       "category": "Engineering College",
       "counselling": "TNEA / Anna University",
@@ -1305,7 +1462,7 @@
       "photo": "/images/campus-engineering.jpg",
       "logo": "/institution_logos/MAHENDRA.png",
       "info": [
-        "Mahendra Groups of Institutions offers B.E. / B.Tech engineering programmes in Salem / Namakkal, Tamil Nadu (Salem–Namakkal–Erode Zone).",
+        "Mahendra Engineering College (Autonomous), Namakkal offers B.E. / B.Tech engineering programmes in Namakkal, Tamil Nadu (Salem–Namakkal–Erode Zone).",
         "Institution classification: Engineering College (Private category) located in the Salem–Namakkal–Erode Zone.",
         "Admissions follow TNEA (Tamil Nadu Engineering Admissions) single-window counselling and management quota.",
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
@@ -1314,9 +1471,51 @@
       ]
     },
     {
-      "id": "eng-tamil-nadu-paavai-groups-of-institutions-65",
-      "name": "Paavai Groups of Institutions",
-      "city": "Salem / Namakkal",
+      "id": "eng-tn-mahendra-institute-of-technology-namakkal-73",
+      "name": "Mahendra Institute of Technology, Namakkal",
+      "city": "Namakkal",
+      "state": "Tamil Nadu",
+      "category": "Engineering College",
+      "counselling": "TNEA / Anna University",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "zone": "Salem–Namakkal–Erode Zone",
+      "photo": "/images/campus-engineering.jpg",
+      "logo": "/institution_logos/MAHENDRA.png",
+      "info": [
+        "Mahendra Institute of Technology, Namakkal offers B.E. / B.Tech engineering programmes in Namakkal, Tamil Nadu (Salem–Namakkal–Erode Zone).",
+        "Institution classification: Engineering College (Private category) located in the Salem–Namakkal–Erode Zone.",
+        "Admissions follow TNEA (Tamil Nadu Engineering Admissions) single-window counselling and management quota.",
+        "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
+        "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
+        "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
+      ]
+    },
+    {
+      "id": "eng-tn-mahendra-college-of-engineering-salem-75",
+      "name": "Mahendra College of Engineering, Salem",
+      "city": "Salem",
+      "state": "Tamil Nadu",
+      "category": "Engineering College",
+      "counselling": "TNEA / Anna University",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "zone": "Salem–Namakkal–Erode Zone",
+      "photo": "/images/campus-engineering.jpg",
+      "logo": "/institution_logos/MAHENDRA.png",
+      "info": [
+        "Mahendra College of Engineering, Salem offers B.E. / B.Tech engineering programmes in Salem, Tamil Nadu (Salem–Namakkal–Erode Zone).",
+        "Institution classification: Engineering College (Private category) located in the Salem–Namakkal–Erode Zone.",
+        "Admissions follow TNEA (Tamil Nadu Engineering Admissions) single-window counselling and management quota.",
+        "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
+        "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
+        "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
+      ]
+    },
+    {
+      "id": "eng-tn-paavai-engineering-college-autonomous-namakkal-74",
+      "name": "Paavai Engineering College (Autonomous), Namakkal",
+      "city": "Namakkal",
       "state": "Tamil Nadu",
       "category": "Engineering College",
       "counselling": "TNEA / Anna University",
@@ -1326,7 +1525,28 @@
       "photo": "/assets/campus.jpg",
       "logo": "/institution_logos/PAAVAI.png",
       "info": [
-        "Paavai Groups of Institutions offers B.E. / B.Tech engineering programmes in Salem / Namakkal, Tamil Nadu (Salem–Namakkal–Erode Zone).",
+        "Paavai Engineering College (Autonomous), Namakkal offers B.E. / B.Tech engineering programmes in Namakkal, Tamil Nadu (Salem–Namakkal–Erode Zone).",
+        "Institution classification: Engineering College (Private category) located in the Salem–Namakkal–Erode Zone.",
+        "Admissions follow TNEA (Tamil Nadu Engineering Admissions) single-window counselling and management quota.",
+        "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
+        "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
+        "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
+      ]
+    },
+    {
+      "id": "eng-tn-paavai-college-of-engineering-namakkal-76",
+      "name": "Paavai College of Engineering, Namakkal",
+      "city": "Namakkal",
+      "state": "Tamil Nadu",
+      "category": "Engineering College",
+      "counselling": "TNEA / Anna University",
+      "type": "Private",
+      "region": "tamil-nadu",
+      "zone": "Salem–Namakkal–Erode Zone",
+      "photo": "/assets/campus.jpg",
+      "logo": "/institution_logos/PAAVAI.png",
+      "info": [
+        "Paavai College of Engineering, Namakkal offers B.E. / B.Tech engineering programmes in Namakkal, Tamil Nadu (Salem–Namakkal–Erode Zone).",
         "Institution classification: Engineering College (Private category) located in the Salem–Namakkal–Erode Zone.",
         "Admissions follow TNEA (Tamil Nadu Engineering Admissions) single-window counselling and management quota.",
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
@@ -1373,7 +1593,8 @@
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
         "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
-      ]
+      ],
+      "logo": "/institution_logos/web-erode-sengunthar-ac-in.png"
     },
     {
       "id": "eng-tamil-nadu-sengunthar-engineering-college-tiruchengode-68",
@@ -1514,7 +1735,8 @@
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
         "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
-      ]
+      ],
+      "logo": "/institution_logos/web-vinayakamission-com.png"
     },
     {
       "id": "eng-tamil-nadu-sri-shanmugha-college-of-engineering-and-technology-75",
@@ -1594,7 +1816,8 @@
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
         "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
-      ]
+      ],
+      "logo": "/institution_logos/web-svce-ac-in.png"
     },
     {
       "id": "eng-tamil-nadu-dhanalakshmi-srinivasan-engineering-college-trichy-79",
@@ -1639,9 +1862,9 @@
       ]
     },
     {
-      "id": "eng-tamil-nadu-care-group-of-institutions-trichy-81",
-      "name": "CARE Group of Institutions, Trichy",
-      "city": "Trichy",
+      "id": "eng-tn-care-college-of-engineering-tiruchirappalli-91",
+      "name": "CARE College of Engineering, Tiruchirappalli",
+      "city": "Tiruchirappalli",
       "state": "Tamil Nadu",
       "category": "Engineering College",
       "counselling": "TNEA / Anna University",
@@ -1650,8 +1873,8 @@
       "zone": "Trichy Zone",
       "photo": "/images/campus-placeholder.webp",
       "info": [
-        "CARE Group of Institutions, Trichy offers B.E. / B.Tech engineering programmes in Trichy, Tamil Nadu (Trichy Zone).",
-        "Institution classification: Engineering College (Private category) located in the Trichy Zone.",
+        "CARE College of Engineering, Tiruchirappalli offers B.E. / B.Tech engineering programmes in Tiruchirappalli, Tamil Nadu (Trichy Zone).",
+        "Institution classification: Engineering College (Private category) located in the Tiruchirappalli Zone.",
         "Admissions follow TNEA (Tamil Nadu Engineering Admissions) single-window counselling and management quota.",
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
@@ -2036,7 +2259,8 @@
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
         "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
-      ]
+      ],
+      "logo": "/institution_logos/web-maher-ac-in.png"
     },
     {
       "id": "eng-karnataka-bengaluru-dayananda-sagar-college-of-engineering-101",
@@ -2196,7 +2420,8 @@
         "Candidates require Class 12 Mathematics, Physics, and Chemistry/related subjects meeting applicable eligibility norms.",
         "Future Step helps compare branches such as CSE, AI & Data Science, ECE, Mechanical, and Civil across colleges.",
         "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
-      ]
+      ],
+      "logo": "/institution_logos/web-sairam-edu-in.png"
     },
     {
       "id": "eng-karnataka-bengaluru-presidency-university-109",

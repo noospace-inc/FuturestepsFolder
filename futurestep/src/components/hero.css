@@ -432,8 +432,8 @@
 /* 4. White Card: Popular Courses (overlapping top-left of campus) */
 .fs-courses-slot {
   position: absolute;
-  top: 0;
-  left: 98px;
+  top: -46px;
+  left: 28px;
   z-index: 4;
 }
 
@@ -728,8 +728,8 @@
   }
 
   .fs-courses-slot {
-    top: 0;
-    left: 72px;
+    top: -36px;
+    left: 20px;
   }
 
   .fs-courses-card {

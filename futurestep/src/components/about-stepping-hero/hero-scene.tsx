@@ -252,19 +252,19 @@ export function HeroScene({ onStepHover, onStepClick }: HeroSceneProps) {
         </g>
 
         {/* Left Leg (back leg) */}
-        <g className="fs-student-leg-left" style={{ transformOrigin: "-2px -22px" }}>
+        <g className="fs-student-leg-left">
           <rect x="-6" y="-23" width="6.5" height="21" rx="3" fill="#0B1F4B" />
           <ellipse cx="-1.5" cy="-1.5" rx="5.5" ry="2.8" fill="#0A0A0A" />
         </g>
 
         {/* Right Leg (front leg) */}
-        <g className="fs-student-leg-right" style={{ transformOrigin: "3px -22px" }}>
+        <g className="fs-student-leg-right">
           <rect x="0.5" y="-23" width="6.5" height="21" rx="3" fill="#1E6FD9" />
           <ellipse cx="5" cy="-1.5" rx="5.5" ry="2.8" fill="#0A0A0A" />
         </g>
 
         {/* Left Arm (back arm) */}
-        <g className="fs-student-arm-left" style={{ transformOrigin: "-6px -44px" }}>
+        <g className="fs-student-arm-left">
           <rect x="-10" y="-45" width="5.5" height="20" rx="2.75" fill="#0B1F4B" />
           <circle cx="-7.2" cy="-24" r="3" fill="#F2B885" />
         </g>
@@ -286,7 +286,7 @@ export function HeroScene({ onStepHover, onStepClick }: HeroSceneProps) {
         </g>
 
         {/* Right Arm (front arm) */}
-        <g className="fs-student-arm-right" style={{ transformOrigin: "6px -44px" }}>
+        <g className="fs-student-arm-right">
           <rect x="4.5" y="-45" width="5.5" height="20" rx="2.75" fill="#1E6FD9" />
           <circle cx="7.2" cy="-24" r="3" fill="#F2B885" />
         </g>

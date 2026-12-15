@@ -110,3 +110,30 @@ export function AboutSteppingHero() {
     </section>
   );
 }
+
+export function AboutSteppingStage() {
+  const stageRef = useRef<HTMLDivElement>(null);
+  const controllerRef = useRef<{
+    hoverStep: (index: number | null) => void;
+    jumpToStep: (index: number) => void;
+    destroy: () => void;
+  } | null>(null);
+
+  useEffect(() => {
+    const controller = initHeroScene(stageRef.current);
+    controllerRef.current = controller;
+    return () => {
+      controller.destroy();
+      controllerRef.current = null;
+    };
+  }, []);
+
+  return (
+    <div ref={stageRef} className="fs-hero-stage about-profile-stepping">
+      <HeroScene
+        onStepHover={(index) => controllerRef.current?.hoverStep(index)}
+        onStepClick={(index) => controllerRef.current?.jumpToStep(index)}
+      />
+    </div>
+  );
+}

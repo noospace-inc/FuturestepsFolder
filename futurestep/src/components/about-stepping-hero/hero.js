@@ -133,8 +133,8 @@ export function initHeroScene(rootEl) {
     gsap.set(stepLabels, { opacity: 1, y: 0 });
     gsap.set(stepGolds, { strokeDashoffset: 0 });
     gsap.set(student, { x: finalStudentX, y: finalStudentY, opacity: 1, scaleX: 1, scaleY: 1 });
-    gsap.set(armL, { rotation: -145 });
-    gsap.set(armR, { rotation: 145 });
+    gsap.set(armL, { rotation: 140, transformOrigin: "50% 4px" });
+    gsap.set(armR, { rotation: -140, transformOrigin: "50% 4px" });
     gsap.set(goalCap, { x: finalStudentX, y: finalStudentY - 74, rotation: -4, opacity: 1 });
     return {
       hoverStep: () => {},
@@ -174,7 +174,8 @@ export function initHeroScene(rootEl) {
     .set(stepLabels, { opacity: 0, y: 10 })
     .set(stepGolds, { strokeDashoffset: 124 })
     .set(student, { x: 24, y: 384, opacity: 0, scaleX: 1, scaleY: 1 })
-    .set([legL, legR, armL, armR, head], { rotation: 0 })
+    .set([legL, legR, armL, armR], { rotation: 0, transformOrigin: "50% 4px" })
+    .set(head, { rotation: 0 })
     .set(goalCap, { x: 534, y: 62, rotation: 0, opacity: 1 })
     .set(confetti, { x: 0, y: 0, rotation: 0, opacity: 0, scale: 0.5 });
 
@@ -236,8 +237,8 @@ export function initHeroScene(rootEl) {
   tl.to(goalCap, { x: finalStudentX, y: finalStudentY - 74, rotation: -4, duration: d.capDrop, ease: "bounce.out" });
 
   // Step 5: Celebration — raise both arms & confetti burst
-  tl.to(armL, { rotation: -145, duration: 0.3, ease: "back.out(2)" })
-    .to(armR, { rotation: 145, duration: 0.3, ease: "back.out(2)" }, "<")
+  tl.to(armL, { rotation: 140, transformOrigin: "50% 4px", duration: 0.3, ease: "back.out(2)" })
+    .to(armR, { rotation: -140, transformOrigin: "50% 4px", duration: 0.3, ease: "back.out(2)" }, "<")
     .to(
       confetti,
       {

@@ -45,7 +45,10 @@ export function SiteHeader({ onEnquire }: { onEnquire: () => void }) {
   const [compact, setCompact] = useState(false);
 
   useEffect(() => {
-    const update = () => setCompact(window.scrollY > 24);
+    const update = () => {
+      const y = window.scrollY;
+      setCompact((prev) => (prev ? y > 20 : y > 80));
+    };
     window.addEventListener("scroll", update, { passive: true });
     return () => window.removeEventListener("scroll", update);
   }, []);
@@ -62,7 +65,7 @@ export function SiteHeader({ onEnquire }: { onEnquire: () => void }) {
         <div className="utility-contact">
           <a href={phoneHref} className="utility-link"><span>Call</span><strong>{siteData.contact.phone || "Phone details pending"}</strong></a>
           <a href={whatsappHref} className="utility-link"><span>WhatsApp</span><strong>{siteData.contact.whatsapp ? "Message us" : "Details pending"}</strong></a>
-          <a href={emailHref} className="utility-link"><span>Email</span><strong>{siteData.contact.email || "Email details pending"}</strong></a>
+          <a href={siteData.contact.website} target="_blank" rel="noreferrer" className="utility-link"><span>Website</span><strong>futurestepsedu.in</strong></a>
         </div>
         <div className="utility-actions"><a href="/contact-us">Request Brochure</a><button onClick={openEnquiry}>Enquire Now <span aria-hidden="true"><ArrowUpRightIcon /></span></button></div>
       </div>
@@ -101,7 +104,7 @@ export function SiteFooter() {
   return <footer className="site-footer" id="contact">
     <div className="footer-copper-line" />
     <div className="container footer-main">
-      <div className="footer-brand"><div className="footer-logo-plate"><BrandLogo /></div><p>{siteData.brand}</p><address>Address details pending<br />Tamil Nadu · Puducherry · Bengaluru</address><div className="footer-contact"><a href={phoneHref}>{siteData.contact.phone || "Phone details pending"}</a><a href={emailHref}>{siteData.contact.email || "Email details pending"}</a><a href={whatsappHref}>WhatsApp {siteData.contact.whatsapp ? <ArrowUpRightIcon /> : "· details pending"}</a></div><div className="social-links"><span>Instagram — REPLACE profile link</span><span>LinkedIn — REPLACE profile link</span></div></div>
+      <div className="footer-brand"><div className="footer-logo-plate"><BrandLogo /></div><p>{siteData.brand}</p><address>{siteData.contact.address}<br />Tamil Nadu · Puducherry · Bengaluru</address><div className="footer-contact"><a href={phoneHref}>{siteData.contact.phone}</a><a href={siteData.contact.website} target="_blank" rel="noreferrer">futurestepsedu.in</a><a href={whatsappHref} target="_blank" rel="noreferrer">WhatsApp · {siteData.contact.whatsapp} <ArrowUpRightIcon /></a></div><div className="social-links"><a href={instagramHref} target="_blank" rel="noreferrer">Instagram</a><a href={siteData.contact.facebook} target="_blank" rel="noreferrer">Facebook</a></div></div>
       <div className="footer-links">{footerGroups.map((group) => <div key={group.title}><p className="footer-heading">{group.title}</p><ul>{group.links.map((link) => <li key={link}><Link href={group.title === "Courses" ? courseHref(link) : group.title === "Study in India" ? stateHref(link) : link === "FAQs" ? "/faqs" : link === "Blog" ? "/blog" : link === "Privacy Policy" ? "/privacy-policy" : link === "Terms & Conditions" ? "/terms-and-conditions" : link === "Partner with us" ? "/partner-with-us" : link === "Student services" ? "/student-services" : group.title === "About" ? "/about-us" : "/contact-us"}>{link}</Link></li>)}</ul></div>)}</div>
     </div>
     <div className="container footer-bottom"><span>© Future Step Global Edu Services</span><span>Guidance for your next step.</span></div>

@@ -6,7 +6,7 @@ import { CourseDirectory, type Course } from "@/components/course-directory";
 import courses from "@data/courses.json";
 import { seoMetadata } from "@/data/seo";
 
-export const metadata: Metadata = seoMetadata("Courses", "Browse MBBS, BDS, engineering, nursing, law and other course areas with education consultants in Salem and South India. Confirm current eligibility and admission details.");
+export const metadata: Metadata = seoMetadata("Courses", "Browse MBBS, BDS, engineering, nursing, law and other course areas with Future Step Global Edu Services in R.S. Puram, Coimbatore, Tamil Nadu.");
 
 export default function CoursesPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
   return <Suspense fallback={<div className="container foundation-home"><p className="eyebrow">Loading courses</p></div>}><CoursesContent searchParams={searchParams} /></Suspense>;

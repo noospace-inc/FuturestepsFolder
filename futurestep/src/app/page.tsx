@@ -2,12 +2,12 @@ import { ArrowUpRightIcon, ArrowRightIcon } from "@/components/icons";
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { Accordion, AdmissionTimeline, DataTable, EnquiryForm, SectionHeader, StatRow } from "@/components/foundation";
+import { Accordion, AdmissionTimeline, EnquiryForm, SectionHeader, StatRow } from "@/components/foundation";
+import { FeeComparisonChart } from "@/components/fee-comparison-chart";
 import { AnimatedHero } from "@/components/animated-hero";
 import { HomeAnimatedWatermark } from "@/components/home-watermark";
-import { CourseScroller, StudySearch, TestimonialCarousel } from "@/components/home-interactions";
+import { CourseScroller, StudySearch } from "@/components/home-interactions";
 import siteData from "@/data/site.json";
-import blogPosts from "@data/blog-posts.json";
 import { seoMetadata } from "@/data/seo";
 export const metadata: Metadata = seoMetadata("Education Guidance for Your Next Step", "Explore MBBS admission in Tamil Nadu, BDS colleges in Tamil Nadu, engineering colleges in Coimbatore and other course guidance across South India.");
 
@@ -18,14 +18,6 @@ const serviceRows = [
   ["Admission Assistance", "Get guidance through application and admission steps."],
   ["Documentation Support", "Understand the documents needed for your application."],
   ["Education Loan Guidance", "Learn about education loan options and next steps."],
-];
-
-const feeRows: string[][] = [
-  ["Medical (MBBS)", "5.5 Years", "₹3.5L – ₹5.4L / yr (Pvt Gov Quota)", "₹15L – ₹16.2L / yr", "₹20L – ₹27L+ / yr"],
-  ["Dental (BDS)", "5 Years", "₹2.5L – ₹4.0L / yr (Pvt Gov Quota)", "₹6.0L – ₹8.0L / yr", "₹5.0L – ₹10L+ / yr"],
-  ["Engineering (B.E./B.Tech)", "4 Years", "₹50,000 – ₹87,000 / yr (TNEA)", "₹1.5L – ₹3.5L+ / yr", "₹2.0L – ₹4.5L+ / yr"],
-  ["Nursing (B.Sc.)", "4 Years", "₹60,000 – ₹1.0L / yr (Pvt Gov Quota)", "₹1.2L – ₹2.2L / yr", "₹1.5L – ₹2.5L / yr"],
-  ["Law (LL.B. / Integrated)", "3 / 5 Years", "₹3,000 – ₹6,500 total (Gov) / ₹40K+", "₹1.5L – ₹2.5L / yr", "₹1.8L – ₹3.5L / yr"],
 ];
 
 const faqRows = [
@@ -108,7 +100,7 @@ export default function HomePage() {
       <div className="container about-grid">
         <div className="about-copy"><SectionHeader number="01" label="About us" before="Guidance for" accent="what comes next" /><p>Choosing a course and college raises big questions for students and families. Future Step Global Edu Services offers practical guidance through course choices, college options and admission steps across Tamil Nadu, Puducherry and Bengaluru.</p><a className="text-link" href="#contact">Know more about us <span aria-hidden="true"><ArrowRightIcon /></span></a></div>
         <div className="about-photo"><Image src="/images/campus-placeholder.webp" alt="Representative placeholder: students on a South Indian college campus" fill sizes="(max-width: 640px) 100vw, 48vw" quality={60} loading="lazy" /><span>REPLACE: students on a college campus</span></div>
-        <div className="about-stats"><StatRow items={[{ value: "10K+", label: "Students guided" }, { value: "200+", label: "Partner colleges" }]} /><p>Supporting students and families across Tamil Nadu, Puducherry, and Bengaluru from first enquiry through course completion.</p></div>
+        <div className="about-stats"><StatRow items={[{ value: "10K+", label: "Students guided" }, { value: "200+", label: "Partner colleges" }]} /></div>
       </div>
     </section>
 
@@ -123,7 +115,7 @@ export default function HomePage() {
     </section>
 
     <section className="home-fees home-section section-warm" id="fees">
-      <div className="container fees-layout"><div className="fees-heading"><SectionHeader number="04" label="Fees structure" before="Understand the" accent="costs" /><p>Tuition and other costs vary by course, institution and admission category. Confirm current fees directly before making a decision.</p><a href="#enquiry" className="button button-primary">Get a personalised fee estimate <span aria-hidden="true"><ArrowUpRightIcon /></span></a></div><div><DataTable headers={["Course", "Typical duration", "Government quota", "Management / Private", "Deemed"]} rows={feeRows} /><p className="fee-note">Indicative annual tuition ranges across Tamil Nadu institutions (TN Medical Selection, TNEA, TNDALU &amp; MCC). Exact fees vary by college, accreditation, and admission year.</p></div></div>
+      <div className="container fees-layout"><div className="fees-heading"><SectionHeader number="04" label="Fees structure" before="Understand the" accent="costs" /><p>Tuition and other costs vary by course, institution and admission category. Confirm current fees directly before making a decision.</p><a href="#enquiry" className="button button-primary">Get a personalised fee estimate <span aria-hidden="true"><ArrowUpRightIcon /></span></a></div><div><FeeComparisonChart /><p className="fee-note">Indicative annual tuition ranges across Tamil Nadu institutions (TN Medical Selection, TNEA, TNDALU &amp; MCC). Exact fees vary by college, accreditation, and admission year.</p></div></div>
     </section>
 
     <section className="why-band home-section" id="why-us"><div className="container"><SectionHeader number="05" label="Why choose us" before="Clear guidance. A" accent="considered next step." /><div className="why-list">{[
@@ -145,10 +137,8 @@ export default function HomePage() {
       </article>;
     })}</section>
 
-    <section className="testimonials home-section" id="testimonials"><div className="container"><SectionHeader number="07" label="Student testimonials" before="Student voices, shared" accent="with permission" /><p className="section-intro">Stories from students and families guided through MBBS, BDS, and Engineering admissions.</p><TestimonialCarousel /></div></section>
+    <section className="home-journal home-section section-warm" id="journal"><div className="container journal-grid"><div className="faq-column" id="faq"><SectionHeader number="" label="FAQs" before="Questions from" accent="families" /><Accordion items={faqRows} /><a className="text-link" href="/faqs">Browse all FAQs <span aria-hidden="true"><ArrowRightIcon /></span></a></div></div></section>
 
-    <section className="home-journal home-section section-warm" id="journal"><div className="container journal-grid"><div><SectionHeader number="" label="From the blog" before="Latest" accent="updates" /><div className="blog-list">{blogPosts.slice(0, 3).map((post) => <Link href={`/blog/${post.slug}`} className="blog-row" key={post.slug}><span>{post.date} · Draft</span><strong>{post.title}</strong><span aria-hidden="true"><ArrowUpRightIcon /></span></Link>)}<Link className="text-link" href="/blog">View all articles <span aria-hidden="true"><ArrowRightIcon /></span></Link></div></div><div className="faq-column" id="faq"><SectionHeader number="" label="FAQs" before="Questions from" accent="families" /><Accordion items={faqRows} /><a className="text-link" href="/faqs">Browse all FAQs <span aria-hidden="true"><ArrowRightIcon /></span></a></div></div></section>
-
-    <section className="home-contact home-section" id="enquiry"><div className="container contact-grid"><div className="contact-copy"><SectionHeader number="08" label="Contact / Enquiry" before="Begin your" accent="Future Step" /><p>Tell us what you are considering. A counsellor can help you understand what to explore next.</p><div className="contact-details"><a href={siteData.contact.phone ? `tel:${siteData.contact.phone}` : "#contact"}><span>Phone</span>{siteData.contact.phone || "REPLACE: phone number"}</a><a href={siteData.contact.whatsapp ? `https://wa.me/${siteData.contact.whatsapp.replace(/\D/g, "")}` : "#contact"}><span>WhatsApp</span>{siteData.contact.whatsapp || "REPLACE: WhatsApp number"}</a><a href={siteData.contact.email ? `mailto:${siteData.contact.email}` : "#contact"}><span>Email</span>{siteData.contact.email || "REPLACE: email address"}</a></div></div><div className="contact-form-panel"><p className="eyebrow">Send an enquiry</p><EnquiryForm /></div></div></section>
+    <section className="home-contact home-section" id="enquiry"><div className="container contact-grid"><div className="contact-copy"><SectionHeader number="08" label="Contact / Enquiry" before="Begin your" accent="Future Step" /><p>Tell us what you are considering. A counsellor can help you understand what to explore next.</p><div className="contact-details"><a href={`tel:${siteData.contact.phone.replace(/\s+/g, "")}`}><span>Phone</span>{siteData.contact.phone}</a><a href={`https://wa.me/${siteData.contact.whatsapp.replace(/\D/g, "")}`} target="_blank" rel="noreferrer"><span>WhatsApp</span>{siteData.contact.whatsapp}</a><a href={siteData.contact.website} target="_blank" rel="noreferrer"><span>Website</span>futurestepsedu.in</a><a href="/contact-us"><span>Office Address</span>{siteData.contact.address}</a></div></div><div className="contact-form-panel"><p className="eyebrow">Send an enquiry</p><EnquiryForm /></div></div></section>
   </>;
 }
