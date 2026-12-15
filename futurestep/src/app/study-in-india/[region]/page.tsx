@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import { Breadcrumb, SectionHeader } from "@/components/foundation";
 import { RegionDirectory } from "@/components/region-directory";
 import { studyRegions } from "@/data/regions";
@@ -20,7 +21,23 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     : seoMetadata("Study destination not found", "The requested study destination is unavailable.");
 }
 
-export default async function StudyRegionPage({ params }: Props) {
+export default function StudyRegionPage({ params }: Props) {
+  return (
+    <Suspense
+      fallback={
+        <div className="study-region-page">
+          <div className="container">
+            <p className="eyebrow">Loading region colleges...</p>
+          </div>
+        </div>
+      }
+    >
+      <StudyRegionContent params={params} />
+    </Suspense>
+  );
+}
+
+async function StudyRegionContent({ params }: Props) {
   const { region: slug } = await params;
   const region = studyRegions.find((item) => item.slug === slug);
   if (!region) notFound();

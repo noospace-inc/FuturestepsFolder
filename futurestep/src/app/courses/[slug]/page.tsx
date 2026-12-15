@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import { Accordion, AdmissionTimeline, Breadcrumb, EnquiryForm, SectionHeader } from "@/components/foundation";
 import { CourseCollegeFilter, type CourseCollegeItem } from "@/components/course-college-filter";
 import type { Course } from "@/components/course-directory";
@@ -34,7 +35,23 @@ const courseFaq = [
   { question: "How can I compare college options?", answer: "Click any college below to view its campus overview, particulars table, and counselling body, or enquire with Future Step for personalised shortlisting." },
 ];
 
-export default async function CourseDetailPage({ params }: Props) {
+export default function CourseDetailPage({ params }: Props) {
+  return (
+    <Suspense
+      fallback={
+        <div className="course-detail-page study-region-page">
+          <div className="container">
+            <p className="eyebrow">Loading course colleges...</p>
+          </div>
+        </div>
+      }
+    >
+      <CourseDetailContent params={params} />
+    </Suspense>
+  );
+}
+
+async function CourseDetailContent({ params }: Props) {
   const { slug } = await params;
   const course = allCourses.find((item) => item.slug === slug);
   if (!course) notFound();

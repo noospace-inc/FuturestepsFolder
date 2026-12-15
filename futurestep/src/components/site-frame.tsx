@@ -1,9 +1,11 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { EnquiryDrawer, SiteFooter, SiteHeader } from "@/components/site-shell";
 
 export function SiteFrame({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
   const [enquiryOpen, setEnquiryOpen] = useState(false);
   const [prefillCollege, setPrefillCollege] = useState("");
   const [prefillCourse, setPrefillCourse] = useState("");
@@ -39,23 +41,16 @@ export function SiteFrame({ children }: { children: React.ReactNode }) {
         observeSection(section);
       });
     };
-    const frame = requestAnimationFrame(() => {
+    const timer = window.setTimeout(() => {
       observeSections(document);
       document.documentElement.classList.add("motion-ready");
-    });
-    const mutations = new MutationObserver((records) => records.forEach((record) => record.addedNodes.forEach((node) => {
-      if (!(node instanceof HTMLElement)) return;
-      if (node.matches("section, article")) observeSection(node);
-      observeSections(node);
-    })));
-    mutations.observe(document.querySelector("#main-content") ?? document.body, { childList: true, subtree: true });
+    }, 60);
     return () => {
-      cancelAnimationFrame(frame);
+      window.clearTimeout(timer);
       observer.disconnect();
-      mutations.disconnect();
       document.documentElement.classList.remove("motion-ready");
     };
-  }, []);
+  }, [pathname]);
   useEffect(() => {
     if (typeof window === "undefined" || !("AudioContext" in window)) return;
     let audioContext: AudioContext | null = null;
