@@ -157,17 +157,6 @@ button {
   background: var(--warm);
 }
 
-html.motion-ready #main-content :is(section, article) {
-  opacity: 0;
-  transform: translate3d(0, 24px, 0);
-  transition: opacity 650ms cubic-bezier(.2, .7, .2, 1), transform 650ms cubic-bezier(.2, .7, .2, 1);
-}
-
-html.motion-ready #main-content :is(section, article).is-revealed {
-  opacity: 1;
-  transform: translate3d(0, 0, 0);
-}
-
 .eyebrow {
   color: var(--copper-text);
   font-size: 11px;

@@ -35,7 +35,7 @@ export function CollegeContactCard({
           <ul className="college-promo-list">
             <li>
               <span className="college-promo-icon" aria-hidden="true">✓</span>
-              <span>1000+ Students Guided</span>
+              <span>10K+ Students Guided</span>
             </li>
             <li>
               <span className="college-promo-icon" aria-hidden="true">✓</span>

@@ -82,7 +82,7 @@
         "city": "Dharmapuri",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/government-dharmapuri-medical-college.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -130,7 +130,7 @@
         "city": "Tiruppur",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/government-medical-college-tiruppur.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -298,7 +298,7 @@
         "city": "Namakkal",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/government-medical-college-namakkal.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -370,7 +370,7 @@
         "city": "Ramanathapuram",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/government-medical-college-ramanathapuram.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -418,7 +418,7 @@
         "city": "Thiruvallur",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/government-medical-college-thiruvallur.png",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -562,7 +562,7 @@
         "city": "Villupuram",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/government-villupuram-medical-college.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -1190,7 +1190,7 @@
         "city": "Erode",
         "state": "Tamil Nadu",
         "type": "Private",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/nandha-medical-college-erode.jpg",
         "programmes": [
           "MBBS",
           "General Medicine & Surgery"
@@ -1553,7 +1553,7 @@
         "city": "Chennai",
         "state": "Tamil Nadu",
         "type": "Deemed",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/chettinad-hospital-research-institute.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -1764,7 +1764,7 @@
         "city": "Chennai",
         "state": "Tamil Nadu",
         "type": "Deemed",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/vels-medical-college-chennai.png",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -2914,7 +2914,7 @@
         "city": "Chennai",
         "state": "Tamil Nadu",
         "type": "Private",
-        "photo": "/images/campus-dental.jpg",
+        "photo": "/college_photos/sri-venkateswara-dental-college-hospital-chennai.jpg",
         "programmes": [
           "BDS",
           "MDS — Conservative Dentistry"

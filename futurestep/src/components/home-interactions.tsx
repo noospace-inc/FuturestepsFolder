@@ -1,10 +1,41 @@
 "use client";
 
 import { ArrowUpRightIcon, ArrowRightIcon, ArrowLeftIcon, ChevronDownIcon, CheckIcon, SearchIcon } from "@/components/icons";
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import siteData from "@/data/site.json";
+import collegesDirectory from "@data/colleges.json";
+
+type SearchCollegeEntry = {
+  id: string;
+  name: string;
+  city: string;
+  state: string;
+  programme: string;
+  programmes: string[];
+};
+
+const searchableColleges: SearchCollegeEntry[] = Object.values(
+  collegesDirectory as Record<
+    string,
+    {
+      programme?: string;
+      colleges?: { id?: string; name: string; city?: string; state?: string; programmes?: string[] }[];
+    }
+  >,
+).flatMap((bucket) =>
+  (bucket.colleges ?? [])
+    .filter((c) => Boolean(c.id))
+    .map((c) => ({
+      id: c.id!,
+      name: c.name,
+      city: c.city ?? "Tamil Nadu",
+      state: c.state ?? "Tamil Nadu",
+      programme: bucket.programme ?? "Admissions",
+      programmes: c.programmes ?? [],
+    })),
+);
 
 const heroSlides = [
   { before: "Your Future Step Starts", accent: "Here", after: "", eyebrow: "Admissions 2027-28", next: "Explore your course options", image: "/images/campus-placeholder.webp", alt: "Representative photo placeholder: students walking across a university campus", replace: "REPLACE: students on a college campus" },
@@ -63,19 +94,49 @@ export function StudySearch() {
   const [level, setLevel] = useState("");
   const [state, setState] = useState("");
   const [openMenu, setOpenMenu] = useState<"level" | "state" | null>(null);
+  const [showCollegeResults, setShowCollegeResults] = useState(false);
   const levelRef = useRef<HTMLDivElement>(null);
   const stateRef = useRef<HTMLDivElement>(null);
+  const searchShellRef = useRef<HTMLDivElement>(null);
+
+  const matchedColleges = useMemo(() => {
+    const q = course.trim().toLowerCase();
+    if (q.length < 2 && !state) return [];
+    return searchableColleges
+      .filter((c) => {
+        if (state) {
+          const st = state.toLowerCase();
+          const cCity = c.city.toLowerCase();
+          const cState = c.state.toLowerCase();
+          if (st.includes("bengaluru")) {
+            if (!cCity.includes("bengaluru") && !cState.includes("karnataka")) return false;
+          } else if (!cState.includes(st) && !cCity.includes(st)) {
+            return false;
+          }
+        }
+        if (!q) return true;
+        const hay = [c.name, c.city, c.state, c.programme, ...c.programmes].join(" ").toLowerCase();
+        return hay.includes(q);
+      })
+      .slice(0, 8);
+  }, [course, state]);
 
   useEffect(() => {
-    if (!openMenu) return;
+    if (!openMenu && !showCollegeResults) return;
     const onPointerDown = (event: MouseEvent) => {
       const target = event.target as Node;
       if (!levelRef.current?.contains(target) && !stateRef.current?.contains(target)) {
         setOpenMenu(null);
       }
+      if (!searchShellRef.current?.contains(target)) {
+        setShowCollegeResults(false);
+      }
     };
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setOpenMenu(null);
+      if (event.key === "Escape") {
+        setOpenMenu(null);
+        setShowCollegeResults(false);
+      }
     };
     document.addEventListener("mousedown", onPointerDown);
     document.addEventListener("keydown", onKeyDown);
@@ -83,7 +144,7 @@ export function StudySearch() {
       document.removeEventListener("mousedown", onPointerDown);
       document.removeEventListener("keydown", onKeyDown);
     };
-  }, [openMenu]);
+  }, [openMenu, showCollegeResults]);
 
   const search = (nextCourse = course, nextState = state, nextLevel = level) => {
     const trimmed = nextCourse.trim();
@@ -93,12 +154,20 @@ export function StudySearch() {
     const behavior: ScrollBehavior = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
     document.getElementById("courses")?.scrollIntoView({ behavior, block: "start" });
   };
-  const onSubmit = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); setOpenMenu(null); search(); };
+  const onSubmit = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    setOpenMenu(null);
+    if (matchedColleges.length > 0) {
+      setShowCollegeResults(true);
+      return;
+    }
+    search();
+  };
   const selectedLevelLabel = levelOptions.find((option) => option.value === level)?.label ?? "All levels";
   const selectedStateLabel = stateOptions.find((option) => option.value === state)?.label ?? "Any destination";
 
-  return <section className="study-search" aria-label="Search courses">
-    <div className="container">
+  return <section className="study-search" aria-label="Search courses and colleges">
+    <div className="container search-container-wrap" ref={searchShellRef}>
       <form className="search-bar-shell" onSubmit={onSubmit}>
         <label className="search-input-group">
           <span className="search-input-icon" aria-hidden="true"><SearchIcon /></span>
@@ -107,8 +176,12 @@ export function StudySearch() {
             <input
               type="text"
               value={course}
-              onChange={(event) => setCourse(event.target.value)}
-              placeholder='Try "MBBS", "B.E. CSE", "Nursing" or "Law"'
+              onFocus={() => { if (matchedColleges.length > 0) setShowCollegeResults(true); }}
+              onChange={(event) => {
+                setCourse(event.target.value);
+                setShowCollegeResults(event.target.value.trim().length >= 2);
+              }}
+              placeholder='Try "MBBS", "VIT", "Nursing" or "Coimbatore"'
               aria-label="What do you want to study?"
             />
           </span>
@@ -185,6 +258,29 @@ export function StudySearch() {
         </div>
         <button className="button button-primary search-submit-btn" type="submit">Search <span aria-hidden="true"><ArrowRightIcon /></span></button>
       </form>
+      {showCollegeResults && matchedColleges.length > 0 && (
+        <div className="search-college-results" role="region" aria-label="Matching colleges">
+          <div className="search-college-results-head">
+            <span>Matching colleges ({matchedColleges.length})</span>
+            <button type="button" onClick={() => { setShowCollegeResults(false); search(); }}>
+              Explore courses instead →
+            </button>
+          </div>
+          <ul>
+            {matchedColleges.map((c) => (
+              <li key={c.id}>
+                <Link href={`/colleges/${c.id}`} onClick={() => setShowCollegeResults(false)}>
+                  <div>
+                    <strong>{c.name}</strong>
+                    <small>{c.city}, {c.state}</small>
+                  </div>
+                  <span className="search-college-badge">{c.programme}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
     </div>
     <div className="popular-searches">
       <div className="container popular-searches-inner">
@@ -245,10 +341,24 @@ export function CourseScroller() {
   }, []);
   const visibleCourses = siteData.courses.filter((item) => !filter || item.toLowerCase().includes(filter.toLowerCase()));
   const tilePhoto = (course: string) => {
-    if (/Medical|Allied|Pharmacy|Veterinary/i.test(course)) return "/images/campus-medical.jpg";
-    if (/Dental|Nursing/i.test(course)) return "/images/campus-dental.jpg";
-    if (/Engineering|Architecture|Marine|Aviation/i.test(course)) return "/images/campus-engineering.jpg";
-    return "/images/campus-placeholder.webp";
+    const map: Record<string, string> = {
+      Engineering: "/course_photos/engineering.jpg",
+      Medical: "/course_photos/medical.jpg",
+      Dental: "/course_photos/dental.jpg",
+      Nursing: "/course_photos/nursing.jpg",
+      "Allied Health Science": "/course_photos/allied-health-science.jpg",
+      Pharmacy: "/course_photos/pharmacy.jpg",
+      "Arts & Science": "/course_photos/arts-science.jpg",
+      Management: "/course_photos/management.jpg",
+      Law: "/course_photos/law.jpg",
+      Agriculture: "/course_photos/agriculture.jpg",
+      Veterinary: "/course_photos/veterinary.jpg",
+      Architecture: "/course_photos/architecture.jpg",
+      Aviation: "/course_photos/aviation.jpg",
+      Marine: "/course_photos/marine.jpg",
+      "Hotel Management": "/course_photos/hotel-management.jpg",
+    };
+    return map[course] ?? "/images/campus-placeholder.webp";
   };
   const shouldLoop = visibleCourses.length >= 4;
   const displayCourses = shouldLoop ? [...visibleCourses, ...visibleCourses] : visibleCourses;

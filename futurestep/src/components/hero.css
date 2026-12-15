@@ -794,7 +794,7 @@
 
   .fs-collage {
     max-width: 350px;
-    min-height: 360px;
+    min-height: 385px;
   }
 
   .fs-navy-slot {
@@ -808,7 +808,7 @@
     right: 14px;
     bottom: 16px;
     width: 78%;
-    height: 325px;
+    height: 315px;
   }
 
   .fs-counsellors-slot {
@@ -837,7 +837,7 @@
   }
 
   .fs-pill-slot {
-    top: 12px;
+    top: 0;
     right: 0;
     bottom: auto;
   }

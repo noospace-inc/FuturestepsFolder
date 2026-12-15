@@ -1,11 +1,9 @@
 "use client";
 
-import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { EnquiryDrawer, SiteFooter, SiteHeader } from "@/components/site-shell";
 
 export function SiteFrame({ children }: { children: React.ReactNode }) {
-  const pathname = usePathname();
   const [enquiryOpen, setEnquiryOpen] = useState(false);
   const [prefillCollege, setPrefillCollege] = useState("");
   const [prefillCourse, setPrefillCourse] = useState("");
@@ -21,36 +19,6 @@ export function SiteFrame({ children }: { children: React.ReactNode }) {
     window.addEventListener("futurestep-open-enquiry", openWithCollege);
     return () => window.removeEventListener("futurestep-open-enquiry", openWithCollege);
   }, []);
-  useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
-    const observed = new WeakSet<HTMLElement>();
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add("is-revealed");
-        observer.unobserve(entry.target);
-      });
-    }, { threshold: 0.01, rootMargin: "0px 0px -36px 0px" });
-    const observeSection = (section: HTMLElement) => {
-      if (!section.closest("#main-content") || observed.has(section)) return;
-      observed.add(section);
-      observer.observe(section);
-    };
-    const observeSections = (root: ParentNode) => {
-      root.querySelectorAll<HTMLElement>("section, article").forEach((section) => {
-        observeSection(section);
-      });
-    };
-    const timer = window.setTimeout(() => {
-      observeSections(document);
-      document.documentElement.classList.add("motion-ready");
-    }, 60);
-    return () => {
-      window.clearTimeout(timer);
-      observer.disconnect();
-      document.documentElement.classList.remove("motion-ready");
-    };
-  }, [pathname]);
   useEffect(() => {
     if (typeof window === "undefined" || !("AudioContext" in window)) return;
     let audioContext: AudioContext | null = null;

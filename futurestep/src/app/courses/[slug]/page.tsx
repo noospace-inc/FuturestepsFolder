@@ -64,8 +64,7 @@ async function CourseDetailContent({ params }: Props) {
         ? "TNEA (Anna University) / KEA / COMEDK / University Counselling"
         : "State & University Merit / Entrance Counselling";
 
-  const isHealthcare = ["medical", "dental", "nursing", "allied-health-science", "pharmacy", "veterinary"].includes(slug);
-  const heroPhoto = isHealthcare ? "/images/campus-medical.jpg" : "/images/campus-engineering.jpg";
+  const heroPhoto = `/course_photos/${slug}.jpg`;
 
   return <div className="course-detail-page study-region-page">
     <section className="study-region-hero">

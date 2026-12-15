@@ -98,10 +98,6 @@ export function FeeComparisonChart() {
   const [filter, setFilter] = useState<FilterKey>("all");
   const [activeIdx, setActiveIdx] = useState<number>(0);
 
-  const activeItem = FEE_ITEMS[activeIdx];
-  const visibleActiveQuotas =
-    filter === "all" ? activeItem.quotas : activeItem.quotas.filter((q) => q.key === filter);
-
   // Trend line connects the highest visible fee per course
   const trendPoints = FEE_ITEMS.map((item, idx) => {
     const visible = filter === "all" ? item.quotas : item.quotas.filter((q) => q.key === filter);
@@ -275,25 +271,6 @@ export function FeeComparisonChart() {
             );
           })}
         </svg>
-      </div>
-
-      {/* Live Stock Ticker Readout for the selected/hovered course */}
-      <div className="fee-stock-readout" aria-live="polite">
-        <div className="fee-stock-readout-head">
-          <strong>{activeItem.course}</strong>
-          <span className="fee-duration-badge">{activeItem.duration}</span>
-        </div>
-        <div className="fee-stock-readout-grid">
-          {visibleActiveQuotas.map((q) => (
-            <div className="fee-stock-stat" key={q.key}>
-              <span>
-                <i style={{ backgroundColor: QUOTA_META[q.key].color }} aria-hidden="true" />
-                {q.label}
-              </span>
-              <strong>{q.rangeText}</strong>
-            </div>
-          ))}
-        </div>
       </div>
     </div>
   );

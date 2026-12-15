@@ -44,7 +44,7 @@ export const HERO_CONFIG = {
 
   // Placeholder stats — replace with verified figures when ready
   stats: [
-    { id: "students", value: 1000, suffix: "+", label: "Students Guided" },
+    { id: "students", value: 10, suffix: "K+", label: "Students Guided" },
     { id: "colleges", value: 200, suffix: "+", label: "Colleges" },
     { id: "experience", value: 6, suffix: "+", label: "Years Experience" },
   ],
