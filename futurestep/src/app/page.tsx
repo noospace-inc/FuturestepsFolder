@@ -69,9 +69,9 @@ export default function HomePage() {
     <AnimatedHero />
     <StudySearch />
 
-    <section className="partner-marquee home-section" aria-label="Partner colleges">
+    <section className="partner-marquee home-section" aria-label="Tie-up colleges">
       <div className="container">
-        <p className="eyebrow">Partner colleges</p>
+        <p className="eyebrow">Tie-up colleges</p>
         <h2 className="display">A network built on <span className="accent-word">good guidance.</span></h2>
       </div>
       <div className="partner-logos-stack">
@@ -100,7 +100,7 @@ export default function HomePage() {
       <div className="container about-grid">
         <div className="about-copy"><SectionHeader number="01" label="About us" before="Guidance for" accent="what comes next" /><p>Choosing a course and college raises big questions for students and families. Future Step Global Edu Services offers practical guidance through course choices, college options and admission steps across Tamil Nadu, Puducherry and Bengaluru.</p><a className="text-link" href="#contact">Know more about us <span aria-hidden="true"><ArrowRightIcon /></span></a></div>
         <div className="about-photo"><Image src="/images/campus-placeholder.webp" alt="Representative placeholder: students on a South Indian college campus" fill sizes="(max-width: 640px) 100vw, 48vw" quality={60} loading="lazy" /><span>REPLACE: students on a college campus</span></div>
-        <div className="about-stats"><StatRow items={[{ value: "10K+", label: "Students guided" }, { value: "200+", label: "Partner colleges" }]} /></div>
+        <div className="about-stats"><StatRow items={[{ value: "10K+", label: "Students guided" }, { value: "200+", label: "Tie-up colleges" }]} /></div>
       </div>
     </section>
 

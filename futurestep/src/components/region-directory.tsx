@@ -81,7 +81,7 @@ export function RegionDirectory({ regionSlug, regionName }: { regionSlug: string
       : `${engineeringData.sourceStatus}. Engineering college names and zone assignments are pending.`;
 
   return <div className="region-directory" id="college-directory">
-    <h2 className="partner-directory-heading">Future Step Global Edu Services <span>&#8212; Partner Colleges</span></h2>
+    <h2 className="partner-directory-heading">Future Step Global Edu Services <span>&#8212; Tie-up Colleges</span></h2>
     {activeCourse === "Engineering" && <p className="engineering-list-title">{regionSlug === "karnataka-bengaluru" ? <>Bengaluru <span>&#8211;</span> Engineering Colleges</> : <>{regionName} <span>&#8211;</span> {activeZone ? `${zoneOptions[regionSlug]?.find((zone) => zone.value === activeZone)?.label ?? activeZone} Zone` : "All Zones"} Engineering Colleges</>}</p>}
     <nav className="region-course-tabs" aria-label="Filter directory by course" role="tablist">{tabs.map((tab) => <button key={tab} id={`region-tab-${tab.toLowerCase()}`} role="tab" aria-controls="region-college-panel" aria-selected={activeCourse === tab} onClick={() => { setActiveCourse(tab); setSearch(""); }}>{tab}</button>)}</nav>
     <div id="region-college-panel" role="tabpanel" aria-labelledby={`region-tab-${activeCourse.toLowerCase()}`}>

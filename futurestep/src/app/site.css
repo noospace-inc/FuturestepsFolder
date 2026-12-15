@@ -704,7 +704,7 @@
 .directory-table td { border-bottom: 1px solid var(--hairline); padding: 14px 12px; color: #4e5357; font-size: 12px; vertical-align: middle; }
 .directory-table tbody tr:nth-child(even) { background: var(--warm); }
 .directory-table tbody tr:hover td { border-bottom-color: var(--cyan); }
-.directory-table td:first-child { width: 64px; color: var(--copper-text); font-size: 11px; text-align: center; }
+.directory-table td:first-child { width: 56px; color: var(--copper-text); font-size: 11px; text-align: left; }
 .directory-table .college-name-cell { min-width: 260px; color: var(--ink); font-size: 12px; font-weight: 650; }
 .college-row-summary { display: flex; align-items: center; gap: 12px; }
 .college-row-thumb { width: 64px; height: 44px; flex: 0 0 64px; border-radius: 6px; object-fit: cover; border: 1px solid var(--hairline); }
@@ -759,15 +759,17 @@
   .study-region-photo { min-height: 280px; }
   .study-region-copy { min-height: 250px; padding: 32px 24px; }
   .south-india-reasons .container { grid-template-columns: 1fr; gap: 30px; }
-  .study-region-hero { min-height: 610px; min-height: min(720px,calc(100svh - 100px)); }
-  .study-region-hero-inner { padding-block: 20px 24px; }
-  .study-region-hero-copy h1 { font-size: clamp(48px,12vw,66px); }
+  .study-region-hero { min-height: 0; }
+  .study-region-hero-photo::after { inset: 0; background: linear-gradient(0deg,rgba(11,13,16,.88) 0%,rgba(11,13,16,.42) 100%); }
+  .study-region-hero-inner { min-height: 0; gap: 28px; padding-block: 20px 28px; }
+  .study-region-hero-copy h1 { font-size: clamp(36px,10vw,52px); }
   .region-introduction-inner { grid-template-columns: 1fr; gap: 23px; }
   .region-course-tabs { top: 66px; margin-inline: calc(var(--gutter) * -1); padding-inline: var(--gutter); }
   .partner-directory-heading { margin-top: 25px; font-size: 17px; }
   .engineering-zone-tabs { margin-inline: calc(var(--gutter) * -1); padding-inline: var(--gutter); }
-  .region-directory-toolbar { grid-template-columns: 1fr auto; gap: 10px 15px; }
-  .region-search { grid-column: 1 / -1; }
+  .region-directory-toolbar { grid-template-columns: 1fr; gap: 12px; }
+  .region-search-bar { grid-template-columns: 1fr; }
+  .region-toolbar-meta { flex-wrap: wrap; justify-content: space-between; }
   .directory-result-count { margin-bottom: 10px; }
   .print-list { justify-self: end; }
   .region-directory-layout { grid-template-columns: 1fr; gap: 18px; }
@@ -783,7 +785,7 @@
   .directory-table tbody tr:nth-child(even) { background: var(--warm); }
   .directory-table td { display: grid; grid-template-columns: 1fr; gap: 3px; border: 0; padding: 7px 10px; font-size: 10px; }
   .directory-table td::before { color: #73777a; content: attr(data-label); font-size: 8px; letter-spacing: .07em; text-transform: uppercase; }
-  .directory-table td:first-child { width: auto; }
+  .directory-table td:first-child { width: auto; text-align: left; }
   .directory-table .college-name-cell { min-width: 0; grid-column: 1 / -1; font-size: 13px; }
   .directory-table .college-name-cell::before { content: "College name"; }
   .directory-table td:last-child { align-content: center; }
@@ -984,6 +986,10 @@
 .course-college-filters { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
 .course-filter-input { flex: 1 1 240px; min-height: 42px; border: 1px solid rgba(11, 31, 75, 0.16); border-radius: 10px; background: #ffffff; padding: 8px 14px; color: var(--ink); font-size: 13px; }
 .course-filter-select { flex: 0 1 230px; min-height: 42px; border: 1px solid rgba(11, 31, 75, 0.16); border-radius: 10px; background: #ffffff; padding: 8px 12px; color: var(--ink); font-size: 13px; }
+@media (max-width: 640px) {
+  .course-college-filters { flex-direction: column; }
+  .course-filter-input, .course-filter-select { flex: 1 1 100%; width: 100%; }
+}
 .course-filter-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; padding-bottom: 14px; border-bottom: 1px solid var(--hairline); }
 .course-filter-pill { border: 1px solid rgba(11, 31, 75, 0.14); border-radius: 999px; background: #ffffff; padding: 6px 13px; color: #0b1f4b; cursor: pointer; font-size: 11px; font-weight: 600; transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease; }
 .course-filter-pill:hover { border-color: #1e6fd9; }

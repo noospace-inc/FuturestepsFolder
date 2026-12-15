@@ -10,7 +10,7 @@
         "city": "Chengalpattu",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/chengalpattu-medical-college.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -34,7 +34,7 @@
         "city": "Coimbatore",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/coimbatore-medical-college.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -58,7 +58,7 @@
         "city": "Chennai",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/esic-medical-college-chennai.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -154,7 +154,7 @@
         "city": "Coimbatore",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/government-medical-college-esic-hospital-coimbatore.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -202,7 +202,7 @@
         "city": "Kallakurichi",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/government-medical-college-kallakurichi.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -226,7 +226,7 @@
         "city": "Karur",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/government-medical-college-karur.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -274,7 +274,7 @@
         "city": "Nagapattinam",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/government-medical-college-nagapattinam.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -346,7 +346,7 @@
         "city": "Pudukkottai",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/government-medical-college-pudukkottai.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -442,7 +442,7 @@
         "city": "Virudhunagar",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/government-medical-college-virudhunagar.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -490,7 +490,7 @@
         "city": "Sivagangai",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/government-sivagangai-medical-college.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -538,7 +538,7 @@
         "city": "Vellore",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/government-vellore-medical-college.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -610,7 +610,7 @@
         "city": "Kanyakumari",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/kanyakumari-government-medical-college.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -634,7 +634,7 @@
         "city": "Chennai",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/kilpauk-medical-college-chennai.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -658,7 +658,7 @@
         "city": "Chennai",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/madras-medical-college-chennai.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -682,7 +682,7 @@
         "city": "Madurai",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/madurai-medical-college.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -706,7 +706,7 @@
         "city": "Salem",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/mohan-kumaramangalam-medical-college-salem.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -730,7 +730,7 @@
         "city": "Cuddalore",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/government-medical-college-cuddalore.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -778,7 +778,7 @@
         "city": "Thanjavur",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/thanjavur-medical-college.png",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -850,7 +850,7 @@
         "city": "Thoothukudi",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/thoothukudi-medical-college.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -874,7 +874,7 @@
         "city": "Tirunelveli",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/tirunelveli-medical-college.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -964,7 +964,7 @@
         "city": "Vellore",
         "state": "Tamil Nadu",
         "type": "Private",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/christian-medical-college-vellore.jpg",
         "programmes": [
           "MBBS",
           "General Medicine & Surgery"
@@ -1032,7 +1032,7 @@
         "city": "Thiruvallur",
         "state": "Tamil Nadu",
         "type": "Private",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/indira-medical-college-thiruvallur.png",
         "programmes": [
           "MBBS",
           "General Medicine & Surgery"
@@ -1054,7 +1054,7 @@
         "city": "Kanyakumari",
         "state": "Tamil Nadu",
         "type": "Private",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/kanyakumari-medical-mission-research-centre.jpg",
         "programmes": [
           "MBBS",
           "General Medicine & Surgery"
@@ -1145,7 +1145,7 @@
         "city": "Chennai",
         "state": "Tamil Nadu",
         "type": "Private",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/madha-medical-college-chennai.jpg",
         "programmes": [
           "MBBS",
           "General Medicine & Surgery"
@@ -1416,7 +1416,7 @@
         "city": "Chennai",
         "state": "Tamil Nadu",
         "type": "Private",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/tagore-medical-college-chennai.jpg",
         "programmes": [
           "MBBS",
           "General Medicine & Surgery"
@@ -1507,7 +1507,7 @@
         "city": "Chennai",
         "state": "Tamil Nadu",
         "type": "Deemed",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/acs-medical-college-chennai.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -1600,7 +1600,7 @@
         "city": "Kanchipuram",
         "state": "Tamil Nadu",
         "type": "Deemed",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/meenakshi-medical-college-kanchipuram.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -1624,7 +1624,7 @@
         "city": "Chennai",
         "state": "Tamil Nadu",
         "type": "Deemed",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/saveetha-medical-college.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -1648,7 +1648,7 @@
         "city": "Chennai",
         "state": "Tamil Nadu",
         "type": "Deemed",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/shri-sathya-sai-medical-college.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -1740,7 +1740,7 @@
         "city": "Kattankulathur",
         "state": "Tamil Nadu",
         "type": "Deemed",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/srm-medical-college-kattankulathur.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -1834,7 +1834,7 @@
         "city": "Puducherry",
         "state": "Puducherry",
         "type": "Government",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/jipmer-puducherry-central-institution.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -1857,7 +1857,7 @@
         "city": "Karaikal",
         "state": "Puducherry",
         "type": "Government",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/jipmer-karaikal-central-institution.jpg",
         "programmes": [
           "MBBS",
           "MD / MS",
@@ -1880,7 +1880,7 @@
         "city": "Puducherry",
         "state": "Puducherry",
         "type": "Private",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/pondicherry-institute-of-medical-sciences.jpg",
         "programmes": [
           "MBBS",
           "General Medicine & Surgery"
@@ -1972,7 +1972,7 @@
         "city": "Puducherry",
         "state": "Puducherry",
         "type": "Private",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/mahatma-gandhi-medical-college-research-institute.jpg",
         "programmes": [
           "MBBS",
           "General Medicine & Surgery"
@@ -2040,7 +2040,7 @@
         "city": "Bengaluru",
         "state": "Karnataka",
         "type": "Private",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/st-john-s-medical-college.png",
         "programmes": [
           "MBBS",
           "General Medicine & Surgery"
@@ -2062,7 +2062,7 @@
         "city": "Bengaluru",
         "state": "Karnataka",
         "type": "Private",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/m-s-ramaiah-medical-college.jpg",
         "programmes": [
           "MBBS",
           "General Medicine & Surgery"
@@ -2106,7 +2106,7 @@
         "city": "Bengaluru",
         "state": "Karnataka",
         "type": "Private",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/dr-b-r-ambedkar-medical-college.jpg",
         "programmes": [
           "MBBS",
           "General Medicine & Surgery"
@@ -2128,7 +2128,7 @@
         "city": "Bengaluru",
         "state": "Karnataka",
         "type": "Private",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/vydehi-institute-of-medical-sciences.png",
         "programmes": [
           "MBBS",
           "General Medicine & Surgery"
@@ -2150,7 +2150,7 @@
         "city": "Bengaluru",
         "state": "Karnataka",
         "type": "Private",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/mvj-medical-college.jpg",
         "programmes": [
           "MBBS",
           "General Medicine & Surgery"
@@ -2172,7 +2172,7 @@
         "city": "Bengaluru",
         "state": "Karnataka",
         "type": "Private",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/the-oxford-medical-college.jpg",
         "programmes": [
           "MBBS",
           "General Medicine & Surgery"
@@ -2261,7 +2261,7 @@
         "city": "Bengaluru",
         "state": "Karnataka",
         "type": "Private",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/pes-university-institute-of-medical-sciences.jpg",
         "programmes": [
           "MBBS",
           "General Medicine & Surgery"
@@ -2283,7 +2283,7 @@
         "city": "Bengaluru",
         "state": "Karnataka",
         "type": "Private",
-        "photo": "/images/library-placeholder.webp",
+        "photo": "/college_photos/bgs-medical-college-hospital.jpg",
         "programmes": [
           "MBBS",
           "General Medicine & Surgery"
@@ -2368,7 +2368,7 @@
       },
       {
         "id": "mbbs-tamil-nadu-aiims-madurai-all-india-institute-of-medical-sciences-103",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/aiims-madurai-all-india-institute-of-medical-sciences.jpg",
         "name": "AIIMS Madurai (All India Institute of Medical Sciences)",
         "city": "Madurai",
         "state": "Tamil Nadu",
@@ -2478,7 +2478,7 @@
       },
       {
         "id": "mbbs-tamil-nadu-psp-medical-college-hospital-research-institute-kancheepuram-108",
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/psp-medical-college-hospital-research-institute-kancheepuram.jpg",
         "name": "PSP Medical College Hospital & Research Institute, Kancheepuram",
         "city": "Kancheepuram",
         "state": "Tamil Nadu",
@@ -2510,7 +2510,7 @@
         "city": "Chennai",
         "state": "Tamil Nadu",
         "type": "Government",
-        "photo": "/images/campus-dental.jpg",
+        "photo": "/college_photos/tamil-nadu-government-dental-college-hospital-chennai.jpg",
         "programmes": [
           "BDS",
           "MDS — Orthodontics",
@@ -3209,7 +3209,7 @@
         "state": "Tamil Nadu",
         "zone": "Chennai Zone",
         "type": "Deemed",
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/vellore-institute-of-technology-vit-vellore.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -3240,7 +3240,7 @@
         "state": "Tamil Nadu",
         "zone": "Chennai Zone",
         "type": "Deemed",
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/vellore-institute-of-technology-vit-chennai.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -3364,7 +3364,7 @@
         "state": "Tamil Nadu",
         "zone": "Chennai Zone",
         "type": "Deemed",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/sathyabama-institute-of-science-and-technology-chennai.png",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -3484,7 +3484,7 @@
         "state": "Tamil Nadu",
         "zone": "Chennai Zone",
         "type": "Private Autonomous",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/saveetha-engineering-college-autonomous-chennai.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -3757,7 +3757,7 @@
         "state": "Tamil Nadu",
         "zone": "Chennai Zone",
         "type": "Deemed",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/bharath-institute-of-higher-education-and-research-chennai.png",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -3818,7 +3818,7 @@
         "state": "Tamil Nadu",
         "zone": "Chennai Zone",
         "type": "Deemed",
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/amet-university-chennai.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -3877,7 +3877,7 @@
         "state": "Tamil Nadu",
         "zone": "Chennai Zone",
         "type": "Private",
-        "photo": "/images/campus-placeholder.webp",
+        "photo": "/college_photos/anand-institute-of-higher-technology-chennai.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -3905,7 +3905,7 @@
         "state": "Tamil Nadu",
         "zone": "Chennai Zone",
         "type": "Private",
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/sri-balaji-arts-science-college-co-education-chennai.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -3933,7 +3933,7 @@
         "state": "Tamil Nadu",
         "zone": "Chennai Zone",
         "type": "Private",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/peri-institute-of-technology-chennai.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -4074,7 +4074,7 @@
         "state": "Tamil Nadu",
         "zone": "Coimbatore Zone",
         "type": "Deemed",
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/amrita-school-of-engineering-coimbatore.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -4105,7 +4105,7 @@
         "state": "Tamil Nadu",
         "zone": "Chennai Zone",
         "type": "Deemed",
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/amrita-school-of-engineering-chennai.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -4136,7 +4136,7 @@
         "state": "Tamil Nadu",
         "zone": "Coimbatore Zone",
         "type": "Private",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/psg-college-of-technology-coimbatore.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -4167,7 +4167,7 @@
         "state": "Tamil Nadu",
         "zone": "Coimbatore Zone",
         "type": "Private",
-        "photo": "/images/campus-placeholder.webp",
+        "photo": "/college_photos/kumaraguru-college-of-technology-coimbatore.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -4227,7 +4227,7 @@
         "state": "Tamil Nadu",
         "zone": "Coimbatore Zone",
         "type": "Private",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/kpr-institute-of-engineering-and-technology-coimbatore.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -4513,7 +4513,7 @@
         "state": "Tamil Nadu",
         "zone": "Coimbatore Zone",
         "type": "Private",
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/sree-sakthi-engineering-college.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -4683,7 +4683,7 @@
         "state": "Tamil Nadu",
         "zone": "Coimbatore Zone",
         "type": "Private",
-        "photo": "/images/campus-placeholder.webp",
+        "photo": "/college_photos/rvs-college-of-engineering-and-technology.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -4795,7 +4795,7 @@
         "state": "Tamil Nadu",
         "zone": "Coimbatore Zone",
         "type": "Private",
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/adithya-institute-of-technology.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -4879,7 +4879,7 @@
         "state": "Tamil Nadu",
         "zone": "Coimbatore Zone",
         "type": "Private",
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/jct-college-of-engineering-technology.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -4991,7 +4991,7 @@
         "state": "Tamil Nadu",
         "zone": "Coimbatore Zone",
         "type": "Private",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/sns-college-of-engineering.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -5019,7 +5019,7 @@
         "state": "Tamil Nadu",
         "zone": "Coimbatore Zone",
         "type": "Private",
-        "photo": "/images/campus-placeholder.webp",
+        "photo": "/college_photos/cms-college-of-engineering-and-technology.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -5189,7 +5189,7 @@
         "state": "Tamil Nadu",
         "zone": "Coimbatore Zone",
         "type": "Private",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/vsb-college-of-engineering.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -5217,7 +5217,7 @@
         "state": "Tamil Nadu",
         "zone": "Coimbatore Zone",
         "type": "Private",
-        "photo": "/images/campus-placeholder.webp",
+        "photo": "/college_photos/arjun-college-of-technology.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -5987,7 +5987,7 @@
         "state": "Tamil Nadu",
         "zone": "Trichy Zone",
         "type": "Private",
-        "photo": "/images/campus-placeholder.webp",
+        "photo": "/college_photos/oxford-engineering-college-trichy.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -6071,7 +6071,7 @@
         "state": "Tamil Nadu",
         "zone": "Trichy Zone",
         "type": "Deemed",
-        "photo": "/images/campus-placeholder.webp",
+        "photo": "/college_photos/periyar-maniammai-institute-of-science-and-technology-thanjavur.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -6101,7 +6101,7 @@
         "state": "Tamil Nadu",
         "zone": "Trichy Zone",
         "type": "Private",
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/jamal-mohamed-college-trichy.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -6213,7 +6213,7 @@
         "state": "Karnataka",
         "zone": "Bengaluru",
         "type": "Deemed",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/christ-deemed-to-be-university-bengaluru.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -6271,7 +6271,7 @@
         "state": "Karnataka",
         "zone": "Bengaluru",
         "type": "Private",
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/ramaiah-institute-of-technology.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -6412,7 +6412,7 @@
         "state": "Karnataka",
         "zone": "Bengaluru",
         "type": "Private",
-        "photo": "/images/campus-placeholder.webp",
+        "photo": "/college_photos/cmr-institute-of-technology.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -6440,7 +6440,7 @@
         "state": "Karnataka",
         "zone": "Bengaluru",
         "type": "Deemed",
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/m-s-ramaiah-university-of-applied-sciences.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -6470,7 +6470,7 @@
         "state": "Karnataka",
         "zone": "Bengaluru",
         "type": "Private",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/jss-academy-of-technical-education.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -6641,7 +6641,7 @@
         "state": "Karnataka",
         "zone": "Bengaluru",
         "type": "Private",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/cambridge-institute-of-technology.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -6755,7 +6755,7 @@
         "state": "Karnataka",
         "zone": "Bengaluru",
         "type": "Private",
-        "photo": "/images/campus-placeholder.webp",
+        "photo": "/college_photos/new-horizon-college-of-engineering.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -6811,7 +6811,7 @@
         "state": "Karnataka",
         "zone": "Bengaluru",
         "type": "Deemed",
-        "photo": "/assets/campus.jpg",
+        "photo": "/college_photos/reva-university.png",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -6869,7 +6869,7 @@
         "state": "Karnataka",
         "zone": "Bengaluru",
         "type": "Deemed",
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/jain-deemed-to-be-university.jpg",
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
@@ -6936,7 +6936,7 @@
           "B.Sc. Nursing",
           "M.Sc. Nursing"
         ],
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/college-of-nursing-madras-medical-college.jpg",
         "note": "TN Medical Selection Government Quota",
         "logo": "/institution_logos/web-tnmgrmu-ac-in.png"
       },
@@ -6951,7 +6951,7 @@
           "GNM",
           "M.Sc. Nursing"
         ],
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/christian-medical-college-cmc-college-of-nursing.jpg",
         "note": "INC & TNNMC recognised"
       },
       {
@@ -7147,7 +7147,7 @@
           "D.Pharm",
           "M.Pharm"
         ],
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/madras-medical-college-college-of-pharmacy.jpg",
         "logo": "/institution_logos/web-tnmgrmu-ac-in.png",
         "note": "PCI & AICTE approved"
       },
@@ -7178,7 +7178,7 @@
           "Pharm.D",
           "M.Pharm"
         ],
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/annamalai-university-department-of-pharmacy.jpg",
         "note": "State University Pharmacy Faculty",
         "logo": "/institution_logos/web-tnmgrmu-ac-in.png"
       },
@@ -7251,7 +7251,7 @@
           "B.Pharm",
           "D.Pharm"
         ],
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/sathyabama-school-of-pharmacy.png",
         "logo": "/institution_logos/SATHYABAMA.png",
         "note": "Sathyabama Institute of Science & Technology"
       },
@@ -7486,7 +7486,7 @@
           "D.Pharm",
           "M.Pharm"
         ],
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/mother-theresa-post-graduate-research-institute-of-health-sciences-pha.jpg",
         "note": "CENTAC Government Counselling"
       }
     ]
@@ -7538,7 +7538,7 @@
           "B.Com.",
           "B.A."
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/madras-christian-college-mcc.jpg",
         "note": "University of Madras affiliated",
         "logo": "/institution_logos/web-mcc-edu-in.png"
       },
@@ -7554,7 +7554,7 @@
           "B.A.",
           "BCA"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/stella-maris-college.jpg",
         "note": "Women's autonomous institution"
       },
       {
@@ -7584,7 +7584,7 @@
           "B.Com.",
           "B.A."
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/st-joseph-s-college.jpg",
         "note": "Bharathidasan University affiliated",
         "logo": "/institution_logos/web-stjosephs-ac-in.png"
       }
@@ -7618,7 +7618,7 @@
           "PGDM",
           "Executive MBA"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/loyola-institute-of-business-administration-liba.jpg",
         "note": "AICTE approved",
         "logo": "/institution_logos/web-loyolacollege-edu.png"
       },
@@ -7632,7 +7632,7 @@
           "PGDM",
           "PGPM"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/great-lakes-institute-of-management.jpg",
         "note": "AMBA & AACSB accredited",
         "logo": "/institution_logos/web-greatlakes-edu-in.png"
       },
@@ -7645,7 +7645,7 @@
         "programmes": [
           "MBA"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/amrita-school-of-business.jpg",
         "note": "Amrita Vishwa Vidyapeetham",
         "logo": "/institution_logos/AMRITA.png"
       },
@@ -7673,7 +7673,7 @@
           "BBA",
           "MBA"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/christ-university-school-of-business-management.jpg",
         "note": "NAAC A+ accredited"
       }
     ]
@@ -7707,7 +7707,7 @@
           "B.A. LL.B.",
           "LL.B."
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/dr-ambedkar-government-law-college.jpg",
         "note": "TNDALU merit counselling",
         "logo": "/institution_logos/web-tndalu-ac-in.png"
       },
@@ -7721,7 +7721,7 @@
           "B.A. LL.B.",
           "LL.B."
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/government-law-college-coimbatore.jpg",
         "note": "BCI approved, TNDALU affiliated"
       },
       {
@@ -7748,7 +7748,7 @@
           "B.A. LL.B. (Hons)",
           "B.B.A. LL.B. (Hons)"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/vit-school-of-law.jpg",
         "note": "BCI approved",
         "logo": "/institution_logos/VIT.png"
       },
@@ -7782,7 +7782,7 @@
           "B.Sc. (Hons) Agriculture",
           "B.Tech. Agricultural Engineering"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/agricultural-college-and-research-institute-tnau.jpg",
         "note": "TNAU Merit Counselling",
         "logo": "/institution_logos/web-tnau-ac-in.png"
       },
@@ -7795,7 +7795,7 @@
         "programmes": [
           "B.Sc. (Hons) Agriculture"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/agricultural-college-and-research-institute-madurai.jpg",
         "note": "Constituent college of TNAU"
       },
       {
@@ -7846,7 +7846,7 @@
         "programmes": [
           "B.Sc. (Hons) Agriculture"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/kumaraguru-institute-of-agriculture.jpg",
         "note": "Affiliated to TNAU",
         "logo": "/institution_logos/web-kct-ac-in.png"
       }
@@ -7865,7 +7865,7 @@
         "programmes": [
           "B.V.Sc. & A.H."
         ],
-        "photo": "/images/campus-medical.jpg",
+        "photo": "/college_photos/madras-veterinary-college-tanuvas.jpg",
         "note": "TANUVAS & VCI counselling"
       },
       {
@@ -7932,7 +7932,7 @@
           "B.Arch",
           "B.Plan"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/school-of-architecture-and-planning-sap-anna-university.jpg",
         "note": "TNEA / NATA counselling"
       },
       {
@@ -7944,7 +7944,7 @@
         "programmes": [
           "B.Arch"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/nit-tiruchirappalli-department-of-architecture.jpg",
         "note": "JoSAA / JEE Main Paper 2",
         "logo": "/institution_logos/web-nitt-edu.png"
       },
@@ -8018,7 +8018,7 @@
           "B.Sc. Aviation",
           "AME"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/hindustan-institute-of-technology-and-science-aerospace-aviation.jpg",
         "note": "DGCA CAR-147 approved",
         "logo": "/institution_logos/HINDUSTAN_COIMBATORE.png"
       },
@@ -8046,7 +8046,7 @@
         "programmes": [
           "B.E. Aeronautical Engineering"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/madras-institute-of-technology-mit-anna-university.jpg",
         "note": "TNEA counselling"
       },
       {
@@ -8105,7 +8105,7 @@
           "B.E. Marine Engineering",
           "B.Sc. Nautical Science"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/amet-university-academy-of-maritime-education-and-training.jpg",
         "note": "DGS & IMU CET",
         "logo": "/institution_logos/web-ametuniv-ac-in.png"
       },
@@ -8120,7 +8120,7 @@
           "GME",
           "GP Rating"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/coimbatore-marine-college.png",
         "note": "DGS approved"
       },
       {
@@ -8190,7 +8190,7 @@
         "programmes": [
           "B.Sc. Hotel & Catering Management"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/vels-school-of-hotel-catering-management.jpg",
         "note": "VISTAS Deemed University",
         "logo": "/institution_logos/web-velsuniv-ac-in.png"
       },
@@ -8216,7 +8216,7 @@
         "programmes": [
           "B.Sc. Catering & Hotel Management"
         ],
-        "photo": "/images/campus-engineering.jpg",
+        "photo": "/college_photos/subbalakshmi-lakshmipathy-college-of-science-hospitality.jpg",
         "note": "NAAC A+ accredited"
       }
     ]

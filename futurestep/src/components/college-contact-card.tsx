@@ -39,7 +39,7 @@ export function CollegeContactCard({
             </li>
             <li>
               <span className="college-promo-icon" aria-hidden="true">✓</span>
-              <span>200+ Partner Colleges</span>
+              <span>200+ Tie-up Colleges</span>
             </li>
             <li>
               <span className="college-promo-icon" aria-hidden="true">✓</span>

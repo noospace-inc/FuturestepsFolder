@@ -26,7 +26,7 @@
       "type": "Deemed",
       "region": "tamil-nadu",
       "zone": "Chennai Zone",
-      "photo": "/images/campus-engineering.jpg",
+      "photo": "/college_photos/vellore-institute-of-technology-vit-vellore.jpg",
       "logo": "/institution_logos/VIT.png",
       "info": [
         "Vellore Institute of Technology (VIT), Vellore offers B.E. / B.Tech engineering programmes in Vellore, Tamil Nadu (Chennai Zone).",
@@ -47,7 +47,7 @@
       "type": "Deemed",
       "region": "tamil-nadu",
       "zone": "Chennai Zone",
-      "photo": "/images/campus-engineering.jpg",
+      "photo": "/college_photos/vellore-institute-of-technology-vit-chennai.jpg",
       "logo": "/institution_logos/VIT.png",
       "info": [
         "Chennai Institute of Technology (VIT), Chennai offers B.E. / B.Tech engineering programmes in Vellore, Tamil Nadu (Chennai Zone).",
@@ -131,7 +131,7 @@
       "type": "Deemed",
       "region": "tamil-nadu",
       "zone": "Chennai Zone",
-      "photo": "/assets/campus.jpg",
+      "photo": "/college_photos/sathyabama-institute-of-science-and-technology-chennai.png",
       "logo": "/institution_logos/SATHYABAMA.png",
       "info": [
         "Sathyabama Institute of Science and Technology, Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
@@ -215,7 +215,7 @@
       "type": "Private Autonomous",
       "region": "tamil-nadu",
       "zone": "Chennai Zone",
-      "photo": "/assets/campus.jpg",
+      "photo": "/college_photos/saveetha-engineering-college-autonomous-chennai.jpg",
       "logo": "/institution_logos/SAVEETHA.png",
       "info": [
         "Saveetha Engineering College (Autonomous), Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
@@ -402,7 +402,7 @@
       "type": "Deemed",
       "region": "tamil-nadu",
       "zone": "Chennai Zone",
-      "photo": "/assets/campus.jpg",
+      "photo": "/college_photos/bharath-institute-of-higher-education-and-research-chennai.png",
       "info": [
         "Bharath Institute of Higher Education and Research, Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
         "Institution classification: Deemed / Private University (Deemed category) located in the Chennai Zone.",
@@ -443,7 +443,7 @@
       "type": "Deemed",
       "region": "tamil-nadu",
       "zone": "Chennai Zone",
-      "photo": "/images/campus-engineering.jpg",
+      "photo": "/college_photos/amet-university-chennai.jpg",
       "info": [
         "AMET University, Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
         "Institution classification: Deemed / Private University (Deemed category) located in the Chennai Zone.",
@@ -484,7 +484,7 @@
       "type": "Private",
       "region": "tamil-nadu",
       "zone": "Chennai Zone",
-      "photo": "/images/campus-placeholder.webp",
+      "photo": "/college_photos/anand-institute-of-higher-technology-chennai.jpg",
       "info": [
         "Anand Institute of Higher Technology, Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
         "Institution classification: Engineering College (Private category) located in the Chennai Zone.",
@@ -504,7 +504,7 @@
       "type": "Private",
       "region": "tamil-nadu",
       "zone": "Chennai Zone",
-      "photo": "/images/campus-engineering.jpg",
+      "photo": "/college_photos/sri-balaji-arts-science-college-co-education-chennai.jpg",
       "info": [
         "Sri Balaji Arts & Science College (Co-Education), Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
         "Institution classification: Engineering College (Private category) located in the Chennai Zone.",
@@ -524,7 +524,7 @@
       "type": "Private",
       "region": "tamil-nadu",
       "zone": "Chennai Zone",
-      "photo": "/assets/campus.jpg",
+      "photo": "/college_photos/peri-institute-of-technology-chennai.jpg",
       "info": [
         "Peri Institute of Technology, Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
         "Institution classification: Engineering College (Private category) located in the Chennai Zone.",
@@ -625,7 +625,7 @@
       "type": "Deemed",
       "region": "tamil-nadu",
       "zone": "Coimbatore Zone",
-      "photo": "/images/campus-engineering.jpg",
+      "photo": "/college_photos/amrita-school-of-engineering-coimbatore.jpg",
       "logo": "/institution_logos/AMRITA.png",
       "info": [
         "Amrita School of Engineering, Coimbatore offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -646,7 +646,7 @@
       "type": "Deemed",
       "region": "tamil-nadu",
       "zone": "Chennai Zone",
-      "photo": "/images/campus-engineering.jpg",
+      "photo": "/college_photos/amrita-school-of-engineering-chennai.jpg",
       "logo": "/institution_logos/AMRITA.png",
       "info": [
         "Amrita School of Engineering, Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Coimbatore Zone).",
@@ -667,7 +667,7 @@
       "type": "Private",
       "region": "tamil-nadu",
       "zone": "Coimbatore Zone",
-      "photo": "/assets/campus.jpg",
+      "photo": "/college_photos/psg-college-of-technology-coimbatore.jpg",
       "logo": "/institution_logos/PSG.png",
       "info": [
         "PSG College of Technology, Coimbatore offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -688,7 +688,7 @@
       "type": "Private",
       "region": "tamil-nadu",
       "zone": "Coimbatore Zone",
-      "photo": "/images/campus-placeholder.webp",
+      "photo": "/college_photos/kumaraguru-college-of-technology-coimbatore.jpg",
       "info": [
         "Kumaraguru College of Technology, Coimbatore offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
         "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
@@ -730,7 +730,7 @@
       "type": "Private",
       "region": "tamil-nadu",
       "zone": "Coimbatore Zone",
-      "photo": "/assets/campus.jpg",
+      "photo": "/college_photos/kpr-institute-of-engineering-and-technology-coimbatore.jpg",
       "info": [
         "KPR Institute of Engineering and Technology, Coimbatore offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
         "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
@@ -937,7 +937,7 @@
       "type": "Private",
       "region": "tamil-nadu",
       "zone": "Coimbatore Zone",
-      "photo": "/images/campus-engineering.jpg",
+      "photo": "/college_photos/sree-sakthi-engineering-college.jpg",
       "info": [
         "Sree Sakthi Engineering College offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
         "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
@@ -1059,7 +1059,7 @@
       "type": "Private",
       "region": "tamil-nadu",
       "zone": "Coimbatore Zone",
-      "photo": "/images/campus-placeholder.webp",
+      "photo": "/college_photos/rvs-college-of-engineering-and-technology.jpg",
       "info": [
         "RVS College of Engineering and Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
         "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
@@ -1139,7 +1139,7 @@
       "type": "Private",
       "region": "tamil-nadu",
       "zone": "Coimbatore Zone",
-      "photo": "/images/campus-engineering.jpg",
+      "photo": "/college_photos/adithya-institute-of-technology.jpg",
       "info": [
         "Adithya Institute of Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
         "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
@@ -1199,7 +1199,7 @@
       "type": "Private",
       "region": "tamil-nadu",
       "zone": "Coimbatore Zone",
-      "photo": "/images/campus-engineering.jpg",
+      "photo": "/college_photos/jct-college-of-engineering-technology.jpg",
       "info": [
         "JCT College of Engineering & Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
         "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
@@ -1279,7 +1279,7 @@
       "type": "Private",
       "region": "tamil-nadu",
       "zone": "Coimbatore Zone",
-      "photo": "/assets/campus.jpg",
+      "photo": "/college_photos/sns-college-of-engineering.jpg",
       "info": [
         "SNS College of Engineering offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
         "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
@@ -1299,7 +1299,7 @@
       "type": "Private",
       "region": "tamil-nadu",
       "zone": "Coimbatore Zone",
-      "photo": "/images/campus-placeholder.webp",
+      "photo": "/college_photos/cms-college-of-engineering-and-technology.jpg",
       "info": [
         "CMS College of Engineering and Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
         "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
@@ -1419,7 +1419,7 @@
       "type": "Private",
       "region": "tamil-nadu",
       "zone": "Coimbatore Zone",
-      "photo": "/assets/campus.jpg",
+      "photo": "/college_photos/vsb-college-of-engineering.jpg",
       "info": [
         "VSB College of Engineering offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
         "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
@@ -1439,7 +1439,7 @@
       "type": "Private",
       "region": "tamil-nadu",
       "zone": "Coimbatore Zone",
-      "photo": "/images/campus-placeholder.webp",
+      "photo": "/college_photos/arjun-college-of-technology.jpg",
       "info": [
         "Arjun College of Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
         "Institution classification: Engineering College (Private category) located in the Coimbatore Zone.",
@@ -1991,7 +1991,7 @@
       "type": "Private",
       "region": "tamil-nadu",
       "zone": "Trichy Zone",
-      "photo": "/images/campus-placeholder.webp",
+      "photo": "/college_photos/oxford-engineering-college-trichy.jpg",
       "info": [
         "Oxford Engineering College, Trichy offers B.E. / B.Tech engineering programmes in Trichy, Tamil Nadu (Trichy Zone).",
         "Institution classification: Engineering College (Private category) located in the Trichy Zone.",
@@ -2051,7 +2051,7 @@
       "type": "Deemed",
       "region": "tamil-nadu",
       "zone": "Trichy Zone",
-      "photo": "/images/campus-placeholder.webp",
+      "photo": "/college_photos/periyar-maniammai-institute-of-science-and-technology-thanjavur.jpg",
       "info": [
         "Periyar Maniammai Institute of Science and Technology, Thanjavur offers B.E. / B.Tech engineering programmes in Thanjavur, Tamil Nadu (Trichy Zone).",
         "Institution classification: Deemed / Private University (Deemed category) located in the Trichy Zone.",
@@ -2071,7 +2071,7 @@
       "type": "Private",
       "region": "tamil-nadu",
       "zone": "Trichy Zone",
-      "photo": "/images/campus-engineering.jpg",
+      "photo": "/college_photos/jamal-mohamed-college-trichy.jpg",
       "info": [
         "Jamal Mohamed College, Trichy offers B.E. / B.Tech engineering programmes in Trichy, Tamil Nadu (Trichy Zone).",
         "Institution classification: Engineering College (Private category) located in the Trichy Zone.",
@@ -2151,7 +2151,7 @@
       "type": "Deemed",
       "region": "karnataka-bengaluru",
       "zone": "Bengaluru",
-      "photo": "/assets/campus.jpg",
+      "photo": "/college_photos/christ-deemed-to-be-university-bengaluru.jpg",
       "info": [
         "CHRIST (Deemed to be University), Bengaluru offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
         "Institution classification: Deemed / Private University (Deemed category) located in the Bengaluru.",
@@ -2191,7 +2191,7 @@
       "type": "Private",
       "region": "karnataka-bengaluru",
       "zone": "Bengaluru",
-      "photo": "/images/campus-engineering.jpg",
+      "photo": "/college_photos/ramaiah-institute-of-technology.jpg",
       "info": [
         "Ramaiah Institute of Technology offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
         "Institution classification: Engineering College (Private category) located in the Bengaluru.",
@@ -2292,7 +2292,7 @@
       "type": "Private",
       "region": "karnataka-bengaluru",
       "zone": "Bengaluru",
-      "photo": "/images/campus-placeholder.webp",
+      "photo": "/college_photos/cmr-institute-of-technology.jpg",
       "info": [
         "CMR Institute of Technology offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
         "Institution classification: Engineering College (Private category) located in the Bengaluru.",
@@ -2312,7 +2312,7 @@
       "type": "Deemed",
       "region": "karnataka-bengaluru",
       "zone": "Bengaluru",
-      "photo": "/images/campus-engineering.jpg",
+      "photo": "/college_photos/m-s-ramaiah-university-of-applied-sciences.jpg",
       "info": [
         "M.S. Ramaiah University of Applied Sciences offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
         "Institution classification: Deemed / Private University (Deemed category) located in the Bengaluru.",
@@ -2332,7 +2332,7 @@
       "type": "Private",
       "region": "karnataka-bengaluru",
       "zone": "Bengaluru",
-      "photo": "/assets/campus.jpg",
+      "photo": "/college_photos/jss-academy-of-technical-education.jpg",
       "info": [
         "JSS Academy of Technical Education offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
         "Institution classification: Engineering College (Private category) located in the Bengaluru.",
@@ -2453,7 +2453,7 @@
       "type": "Private",
       "region": "karnataka-bengaluru",
       "zone": "Bengaluru",
-      "photo": "/assets/campus.jpg",
+      "photo": "/college_photos/cambridge-institute-of-technology.jpg",
       "info": [
         "Cambridge Institute of Technology offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
         "Institution classification: Engineering College (Private category) located in the Bengaluru.",
@@ -2533,7 +2533,7 @@
       "type": "Private",
       "region": "karnataka-bengaluru",
       "zone": "Bengaluru",
-      "photo": "/images/campus-placeholder.webp",
+      "photo": "/college_photos/new-horizon-college-of-engineering.jpg",
       "info": [
         "New Horizon College of Engineering offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
         "Institution classification: Engineering College (Private category) located in the Bengaluru.",
@@ -2573,7 +2573,7 @@
       "type": "Deemed",
       "region": "karnataka-bengaluru",
       "zone": "Bengaluru",
-      "photo": "/assets/campus.jpg",
+      "photo": "/college_photos/reva-university.png",
       "info": [
         "REVA University offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
         "Institution classification: Deemed / Private University (Deemed category) located in the Bengaluru.",
@@ -2613,7 +2613,7 @@
       "type": "Deemed",
       "region": "karnataka-bengaluru",
       "zone": "Bengaluru",
-      "photo": "/images/campus-engineering.jpg",
+      "photo": "/college_photos/jain-deemed-to-be-university.jpg",
       "info": [
         "JAIN (Deemed-to-be University) offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
         "Institution classification: Deemed / Private University (Deemed category) located in the Bengaluru.",

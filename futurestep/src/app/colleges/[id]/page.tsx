@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import { Breadcrumb } from "@/components/foundation";
 import { CollegeContactCard } from "@/components/college-contact-card";
 import { allDetailedColleges, getCollegeById } from "@/data/college-lookup";
@@ -24,7 +25,23 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     : seoMetadata("College not found", "The requested college page is unavailable.");
 }
 
-export default async function CollegeDetailPage({ params }: Props) {
+export default function CollegeDetailPage({ params }: Props) {
+  return (
+    <Suspense
+      fallback={
+        <div className="college-page">
+          <div className="container">
+            <p className="eyebrow">Loading college details...</p>
+          </div>
+        </div>
+      }
+    >
+      <CollegeDetailContent params={params} />
+    </Suspense>
+  );
+}
+
+async function CollegeDetailContent({ params }: Props) {
   const { id } = await params;
   const college = getCollegeById(id);
   if (!college) notFound();

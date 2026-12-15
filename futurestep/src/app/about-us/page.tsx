@@ -16,7 +16,7 @@ const milestones = [
   { year: "2019", detail: "Founded Future Step Global Edu Services to provide transparent MBBS, BDS, and Engineering admission guidance in Tamil Nadu." },
   { year: "2021", detail: "Expanded direct institutional partnerships to 100+ accredited medical, dental, nursing, and engineering colleges." },
   { year: "2023", detail: "Crossed 5,000+ students guided through NEET, TNEA, and merit-based counselling rounds." },
-  { year: "2025", detail: "Surpassed 10,000+ students guided across 200+ partner colleges with end-to-end support through college completion." },
+  { year: "2025", detail: "Surpassed 10,000+ students guided across 200+ tie-up colleges with end-to-end support through college completion." },
 ];
 
 export default function AboutUsPage() {
