@@ -99,7 +99,7 @@ export default function HomePage() {
     <section className="home-about home-section" id="about">
       <div className="container about-grid">
         <div className="about-copy"><SectionHeader number="01" label="About us" before="Guidance for" accent="what comes next" /><p>Choosing a course and college raises big questions for students and families. Future Step Global Edu Services offers practical guidance through course choices, college options and admission steps across Tamil Nadu, Puducherry and Bengaluru.</p><a className="text-link" href="#contact">Know more about us <span aria-hidden="true"><ArrowRightIcon /></span></a></div>
-        <div className="about-photo"><video src="/images/StoryExport.mov" autoPlay loop muted playsInline preload="metadata" aria-label="Future Step Global Edu Services" /></div>
+        <div className="about-photo"><video src="/images/StoryExport.mp4" autoPlay loop muted playsInline preload="metadata" aria-label="Future Step Global Edu Services" /></div>
         <div className="about-stats"><StatRow items={[{ value: "10K+", label: "Students guided" }, { value: "200+", label: "Tie-up colleges" }]} /></div>
       </div>
     </section>
