@@ -4,8 +4,8 @@ import { ArrowUpRightIcon, ArrowRightIcon, MinusIcon, PlusIcon } from "@/compone
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { buildEnquiryWhatsAppUrl } from "@/lib/whatsapp";
 
-export function SectionHeader({ number, label, before, accent, after = "" }: { number: string; label: string; before: string; accent: string; after?: string }) {
-  return <header className="section-header"><div className="section-kicker"><span className="section-number">{number}</span><span className="eyebrow">{label}</span></div><h2 className="display section-title">{before} <span className="accent-word">{accent}</span>{after ? ` ${after}` : ""}</h2></header>;
+export function SectionHeader({ before, accent, after = "" }: { number?: string; label?: string; before: string; accent: string; after?: string }) {
+  return <header className="section-header"><h2 className="display section-title">{before} <span className="accent-word">{accent}</span>{after ? ` ${after}` : ""}</h2></header>;
 }
 
 export function StatRow({ items }: { items: { value: number | string; suffix?: string; label: string }[] }) {
@@ -67,7 +67,7 @@ export function Accordion({ items }: { items: { question: string; answer: string
 export function Breadcrumb({ items }: { items: { label: string; href?: string }[] }) {
   const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://futurestep.example";
   const jsonLd = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map((item, index) => ({ "@type": "ListItem", position: index + 1, name: item.label, ...(index < items.length - 1 && item.href ? { item: new URL(item.href, siteUrl).toString() } : {}) })) };
-  return <><nav aria-label="Breadcrumb" className="breadcrumb"><ol>{items.map((item, i) => <li key={item.label}>{i > 0 && <span aria-hidden="true">/</span>}{item.href && i < items.length - 1 ? <a href={item.href}>{item.label}</a> : <span aria-current={i === items.length - 1 ? "page" : undefined}>{item.label}</span>}</li>)}</ol></nav><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} /></>;
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />;
 }
 
 export function Tabs({ tabs }: { tabs: { label: string; content: ReactNode }[] }) {

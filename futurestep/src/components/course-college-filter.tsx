@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { Fragment, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useState } from "react";
 import { ArrowRightIcon, ArrowUpRightIcon } from "@/components/icons";
 
 export type CourseCollegeItem = {
@@ -67,54 +67,64 @@ export function CourseCollegeFilter({
   heading: string;
   defaultCounselling?: string;
 }) {
-  const [query, setQuery] = useState("");
-  const [selectedProgramme, setSelectedProgramme] = useState("all");
   const [selectedLocation, setSelectedLocation] = useState("all");
-  const [selectedType, setSelectedType] = useState("all");
+  const [activeSection, setActiveSection] = useState("government");
   const [expandedKey, setExpandedKey] = useState<string | null>(null);
 
-  const programmeOptions = useMemo(() => {
-    const set = new Set<string>();
-    colleges.forEach((c) => c.programmes?.forEach((p) => set.add(p)));
-    return Array.from(set);
-  }, [colleges]);
-
-  const locationOptions = useMemo(() => {
-    const set = new Set<string>();
-    colleges.forEach((c) => {
-      if (c.city) set.add(c.city);
-    });
-    return Array.from(set).sort((a, b) => a.localeCompare(b));
-  }, [colleges]);
-
-  const typeOptions = useMemo(() => {
-    const set = new Set<string>();
-    colleges.forEach((c) => {
-      if (c.type) set.add(c.type);
-    });
-    return Array.from(set);
-  }, [colleges]);
+  useEffect(() => {
+    const syncStateParam = () => {
+      const stateParam = new URLSearchParams(window.location.search).get("state");
+      setSelectedLocation(stateParam || "all");
+    };
+    syncStateParam();
+    window.addEventListener("popstate", syncStateParam);
+    return () => window.removeEventListener("popstate", syncStateParam);
+  }, []);
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
     return colleges.filter((c) => {
-      if (selectedProgramme !== "all" && !(c.programmes ?? []).includes(selectedProgramme)) {
-        return false;
+      if (selectedLocation !== "all") {
+        const matchesLocation =
+          selectedLocation === "Tamil Nadu"
+            ? c.state === "Tamil Nadu"
+            : selectedLocation === "Puducherry"
+              ? c.state === "Puducherry"
+              : selectedLocation === "Bengaluru"
+                ? c.city === "Bengaluru" || c.state === "Karnataka"
+                : c.city === selectedLocation;
+        if (!matchesLocation) return false;
       }
-      if (selectedLocation !== "all" && c.city !== selectedLocation) {
-        return false;
-      }
-      if (selectedType !== "all" && c.type !== selectedType) {
-        return false;
-      }
-      if (!q) return true;
-      const hay = [c.name, c.city, c.state, c.type, c.category, c.counselling, ...(c.programmes ?? []), c.note]
-        .filter(Boolean)
-        .join(" ")
-        .toLowerCase();
-      return hay.includes(q);
+      return true;
     });
-  }, [colleges, query, selectedProgramme, selectedLocation, selectedType]);
+  }, [colleges, selectedLocation]);
+
+  const sections = useMemo(() => {
+    const government: CourseCollegeItem[] = [];
+    const deemed: CourseCollegeItem[] = [];
+    const privateList: CourseCollegeItem[] = [];
+
+    for (const c of filtered) {
+      const label = `${c.type ?? ""} ${c.category ?? ""}`;
+      if (/government|central|aided/i.test(label)) {
+        government.push(c);
+      } else if (/deemed/i.test(label)) {
+        deemed.push(c);
+      } else {
+        privateList.push(c);
+      }
+    }
+
+    return [
+      { key: "government", title: "Government", items: government },
+      { key: "private", title: "Private", items: privateList },
+      { key: "deemed", title: "Deemed University", items: deemed },
+    ].filter((section) => section.items.length > 0);
+  }, [filtered]);
+
+  const currentSection = useMemo(
+    () => sections.find((s) => s.key === activeSection) ?? sections[0] ?? null,
+    [sections, activeSection]
+  );
 
   const enquire = (collegeName = "") => {
     window.dispatchEvent(new CustomEvent("futurestep-open-enquiry", { detail: { collegeName } }));
@@ -123,222 +133,186 @@ export function CourseCollegeFilter({
   return (
     <div className="programme-colleges">
       <div className="course-college-toolbar">
-        <p className="programme-colleges-heading">{heading}</p>
+        <p className="programme-colleges-heading">
+          {heading}
+          {selectedLocation !== "all" ? ` — ${selectedLocation}` : ""}
+        </p>
         <span className="course-college-count">
           Showing {filtered.length} of {colleges.length} colleges
         </span>
       </div>
 
-      <div className="course-college-filters">
-        <input
-          type="search"
-          className="course-filter-input"
-          placeholder="Search college, city, or course..."
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-          aria-label="Search colleges"
-        />
+      {sections.length && currentSection ? (
+        <div className="course-college-sections">
+          <div className="course-section-tabs" role="tablist" aria-label="Institution category">
+            {sections.map((section) => {
+              const isSelected = currentSection.key === section.key;
+              return (
+                <button
+                  key={section.key}
+                  type="button"
+                  role="tab"
+                  aria-selected={isSelected}
+                  className={`course-section-tab${isSelected ? " is-active" : ""}`}
+                  onClick={() => {
+                    setActiveSection(section.key);
+                    setExpandedKey(null);
+                  }}
+                >
+                  <span>{section.title}</span>
+                </button>
+              );
+            })}
+          </div>
 
-        {programmeOptions.length > 0 && (
-          <select
-            className="course-filter-select"
-            value={selectedProgramme}
-            onChange={(e) => setSelectedProgramme(e.target.value)}
-            aria-label="Filter by course or sub-programme"
-          >
-            <option value="all">All Courses / Sub-programmes</option>
-            {programmeOptions.map((prog) => (
-              <option key={prog} value={prog}>
-                {prog}
-              </option>
-            ))}
-          </select>
-        )}
+          <section className="course-college-section" aria-label={currentSection.title}>
+            <div className="directory-table-wrap">
+              <table className="directory-table">
+                <thead>
+                  <tr>
+                    <th scope="col">No.</th>
+                    <th scope="col">College name</th>
+                    <th scope="col">City</th>
+                    <th scope="col">Category</th>
+                    <th scope="col">Courses / Counselling</th>
+                    <th scope="col">
+                      <span className="visually-hidden">Actions</span>
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {currentSection.items.map((college, index) => {
+                    const rowKey = college.id ?? `${currentSection.key}-${college.name}-${index}`;
+                    const isExpanded = expandedKey === rowKey;
+                    const photoSrc = college.photo ?? "/images/campus-placeholder.webp";
+                    const infoLines = college.info ?? [];
+                    const categoryLabel = college.category || college.type || "Institution";
+                    const subTypeLabel = college.category ? college.type : college.state || "Tamil Nadu";
+                    const counsellingText =
+                      college.programmes?.slice(0, 3).join(" · ") ||
+                      college.counselling ||
+                      defaultCounselling ||
+                      "Merit & Counselling";
 
-        {locationOptions.length > 1 && (
-          <select
-            className="course-filter-select"
-            value={selectedLocation}
-            onChange={(e) => setSelectedLocation(e.target.value)}
-            aria-label="Filter by location"
-          >
-            <option value="all">All Locations</option>
-            {locationOptions.map((loc) => (
-              <option key={loc} value={loc}>
-                {loc}
-              </option>
-            ))}
-          </select>
-        )}
-
-        {typeOptions.length > 1 && (
-          <select
-            className="course-filter-select"
-            value={selectedType}
-            onChange={(e) => setSelectedType(e.target.value)}
-            aria-label="Filter by institution type"
-          >
-            <option value="all">All Institution Types</option>
-            {typeOptions.map((t) => (
-              <option key={t} value={t}>
-                {t}
-              </option>
-            ))}
-          </select>
-        )}
-      </div>
-
-      {filtered.length ? (
-        <div className="directory-table-wrap" style={{ marginTop: "18px" }}>
-          <table className="directory-table">
-            <thead>
-              <tr>
-                <th scope="col">No.</th>
-                <th scope="col">College name</th>
-                <th scope="col">City</th>
-                <th scope="col">Category</th>
-                <th scope="col">Courses / Counselling</th>
-                <th scope="col">
-                  <span className="visually-hidden">Actions</span>
-                </th>
-              </tr>
-            </thead>
-            <tbody>
-              {filtered.map((college, index) => {
-                const rowKey = college.id ?? `${college.name}-${index}`;
-                const isExpanded = expandedKey === rowKey;
-                const photoSrc = college.photo ?? "/images/campus-placeholder.webp";
-                const infoLines = college.info ?? [];
-                const categoryLabel = college.category || college.type || "Institution";
-                const subTypeLabel = college.category ? college.type : college.state || "Tamil Nadu";
-                const counsellingText =
-                  college.programmes?.slice(0, 3).join(" · ") ||
-                  college.counselling ||
-                  defaultCounselling ||
-                  "Merit & Counselling";
-
-                return (
-                  <Fragment key={rowKey}>
-                    <tr>
-                      <td data-label="No.">{String(index + 1).padStart(2, "0")}</td>
-                      <td data-label="College name" className="college-name-cell">
-                        <div className="college-row-summary">
-                          <CollegeDp name={college.name} logo={college.logo} />
-                          <div>
-                            {college.id ? (
-                              <Link href={`/colleges/${college.id}`} className="college-name-trigger">
-                                {college.name}
-                              </Link>
-                            ) : (
-                              <span className="college-name-trigger">{college.name}</span>
-                            )}
-                            <button
-                              type="button"
-                              className="college-info-toggle"
-                              onClick={() => setExpandedKey(isExpanded ? null : rowKey)}
-                              aria-expanded={isExpanded}
-                            >
-                              {isExpanded ? "Hide info" : "Quick preview"}
-                            </button>
-                          </div>
-                        </div>
-                      </td>
-                      <td data-label="City">{college.city || "Tamil Nadu"}</td>
-                      <td data-label="Category">
-                        <span>{categoryLabel}</span>
-                        {subTypeLabel && <small>{subTypeLabel}</small>}
-                      </td>
-                      <td data-label="Courses / Counselling">{counsellingText}</td>
-                      <td data-label="Enquire">
-                        <button
-                          className="text-link"
-                          type="button"
-                          onClick={() => enquire(college.name)}
-                        >
-                          Enquire <span aria-hidden="true"><ArrowRightIcon /></span>
-                        </button>
-                      </td>
-                    </tr>
-                    {isExpanded && (
-                      <tr className="college-detail-row">
-                        <td colSpan={6}>
-                          <div className="college-detail-card">
-                            <div className="college-detail-media">
-                              <Image
-                                src={photoSrc}
-                                alt={`${college.name} campus view`}
-                                width={400}
-                                height={260}
-                                unoptimized
-                                className="college-detail-photo"
-                              />
-                            </div>
-                            <div className="college-detail-body">
-                              <p className="eyebrow">
-                                {[college.category || college.type, college.city, college.state].filter(Boolean).join(" · ")}
-                              </p>
-                              <div className="college-detail-title-row">
-                                <CollegeDp name={college.name} logo={college.logo} />
-                                <h3>{college.name}</h3>
-                              </div>
-                              {college.programmes?.length ? (
-                                <div className="college-detail-programmes" aria-label="Courses offered">
-                                  {college.programmes.map((prog) => (
-                                    <span className="college-detail-prog-pill" key={prog}>
-                                      {prog}
-                                    </span>
-                                  ))}
-                                </div>
-                              ) : null}
-                              {infoLines.length > 0 ? (
-                                <ul className="college-info-lines">
-                                  {infoLines.map((line, i) => (
-                                    <li key={i}>{line}</li>
-                                  ))}
-                                </ul>
-                              ) : college.note ? (
-                                <p className="college-detail-note">{college.note}</p>
-                              ) : null}
-                              <div className="college-detail-actions">
+                    return (
+                      <Fragment key={rowKey}>
+                        <tr>
+                          <td data-label="No.">{String(index + 1).padStart(2, "0")}</td>
+                          <td data-label="College name" className="college-name-cell">
+                            <div className="college-row-summary">
+                              <CollegeDp name={college.name} logo={college.logo} />
+                              <div>
+                                {college.id ? (
+                                  <Link href={`/colleges/${college.id}`} className="college-name-trigger">
+                                    {college.name}
+                                  </Link>
+                                ) : (
+                                  <span className="college-name-trigger">{college.name}</span>
+                                )}
                                 <button
                                   type="button"
-                                  className="button button-primary"
-                                  onClick={() => enquire(college.name)}
+                                  className="college-info-toggle"
+                                  onClick={() => setExpandedKey(isExpanded ? null : rowKey)}
+                                  aria-expanded={isExpanded}
                                 >
-                                  Enquire about this college{" "}
-                                  <span aria-hidden="true"><ArrowUpRightIcon /></span>
+                                  {isExpanded ? "Hide info" : "Quick preview"}
                                 </button>
-                                {college.id && (
-                                  <Link href={`/colleges/${college.id}`} className="button button-secondary">
-                                    View full profile <span aria-hidden="true"><ArrowRightIcon /></span>
-                                  </Link>
-                                )}
                               </div>
                             </div>
-                          </div>
-                        </td>
-                      </tr>
-                    )}
-                  </Fragment>
-                );
-              })}
-            </tbody>
-          </table>
+                          </td>
+                          <td data-label="City">{college.city || "Tamil Nadu"}</td>
+                          <td data-label="Category">
+                            <span>{categoryLabel}</span>
+                            {subTypeLabel && <small>{subTypeLabel}</small>}
+                          </td>
+                          <td data-label="Courses / Counselling">{counsellingText}</td>
+                          <td data-label="Enquire">
+                            <button
+                              className="text-link"
+                              type="button"
+                              onClick={() => enquire(college.name)}
+                            >
+                              Enquire <span aria-hidden="true"><ArrowRightIcon /></span>
+                            </button>
+                          </td>
+                        </tr>
+                        {isExpanded && (
+                          <tr className="college-detail-row">
+                            <td colSpan={6}>
+                              <div className="college-detail-card">
+                                <div className="college-detail-media">
+                                  <Image
+                                    src={photoSrc}
+                                    alt={`${college.name} campus view`}
+                                    width={400}
+                                    height={260}
+                                    unoptimized
+                                    className="college-detail-photo"
+                                  />
+                                </div>
+                                <div className="college-detail-body">
+                                  <p className="eyebrow">
+                                    {[college.category || college.type, college.city, college.state].filter(Boolean).join(" · ")}
+                                  </p>
+                                  <div className="college-detail-title-row">
+                                    <CollegeDp name={college.name} logo={college.logo} />
+                                    <h3>{college.name}</h3>
+                                  </div>
+                                  {infoLines.length > 0 ? (
+                                    <ul className="college-info-lines">
+                                      {infoLines.map((line, i) => (
+                                        <li key={i}>{line}</li>
+                                      ))}
+                                    </ul>
+                                  ) : college.note ? (
+                                    <p className="college-detail-note">{college.note}</p>
+                                  ) : null}
+                                  {college.programmes?.length ? (
+                                    <div className="college-detail-programmes" aria-label="Courses offered">
+                                      {college.programmes.map((prog) => (
+                                        <span className="college-detail-prog-pill" key={prog}>
+                                          {prog}
+                                        </span>
+                                      ))}
+                                    </div>
+                                  ) : null}
+                                  <div className="college-detail-actions">
+                                    <button
+                                      type="button"
+                                      className="button button-primary"
+                                      onClick={() => enquire(college.name)}
+                                    >
+                                      Enquire about this college{" "}
+                                      <span aria-hidden="true"><ArrowUpRightIcon /></span>
+                                    </button>
+                                    {college.id && (
+                                      <Link href={`/colleges/${college.id}`} className="button button-secondary">
+                                        View full profile <span aria-hidden="true"><ArrowRightIcon /></span>
+                                      </Link>
+                                    )}
+                                  </div>
+                                </div>
+                              </div>
+                            </td>
+                          </tr>
+                        )}
+                      </Fragment>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </section>
         </div>
       ) : (
         <div className="college-data-pending">
-          <p>No colleges match the selected filter. Try clearing the search or choosing another course.</p>
+          <p>No colleges listed for {selectedLocation}. Enquire with our counselling desk for options.</p>
           <button
             type="button"
             className="text-link"
-            onClick={() => {
-              setQuery("");
-              setSelectedProgramme("all");
-              setSelectedLocation("all");
-              setSelectedType("all");
-            }}
+            onClick={() => setSelectedLocation("all")}
           >
-            Reset filters
+            Show all locations
           </button>
         </div>
       )}

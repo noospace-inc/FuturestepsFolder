@@ -5,10 +5,17 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState, type FormEvent, type HTMLAttributes } from "react";
 import siteData from "@/data/site.json";
+import { abroadDestinations } from "@/data/abroad";
 import { buildEnquiryWhatsAppUrl } from "@/lib/whatsapp";
 
 const courses = siteData.courses;
 const states = siteData.destinations.map((destination) => destination.name);
+const studyInIndiaPrograms = [
+  { name: "MBBS", href: "/courses/medical", count: 108 },
+  { name: "BDS", href: "/courses/dental", count: 30 },
+  { name: "Engineering", href: "/courses/engineering", count: 129 },
+];
+const studySubRegions = ["Tamil Nadu", "Puducherry", "Bengaluru"];
 const courseSlugs: Record<string, string> = { "Allied Health Science": "allied-health-science", "Arts & Science": "arts-science", "Hotel Management": "hotel-management" };
 const courseHref = (course: string) => `/courses/${courseSlugs[course] ?? course.toLowerCase().replace(/\s+/g, "-")}`;
 const stateHref = (state: string) => `/study-in-india/${state === "Bengaluru" ? "karnataka-bengaluru" : state.toLowerCase().replace(/\s+/g, "-")}`;
@@ -16,13 +23,27 @@ const phoneHref = siteData.contact.phone ? `tel:${siteData.contact.phone}` : "#c
 const emailHref = siteData.contact.email ? `mailto:${siteData.contact.email}` : "#contact";
 const whatsappHref = siteData.contact.whatsapp ? `https://wa.me/${siteData.contact.whatsapp.replace(/\D/g, "")}` : "#contact";
 const instagramHref = siteData.contact.instagram || "#contact";
-const navItems = ["About Us", "Courses", "Study in India", "Student Services", "Partner With Us", "Contact Us"];
+const navItems = ["About Us", "Courses", "Study in India", /* "Study in Abroad", */ "Student Services", "Partner With Us", "Contact Us"];
 const footerGroups = [
   { title: "About", links: ["Our approach", "Student guidance", "Partner with us"] },
   { title: "Courses", links: courses.slice(0, 5) },
   { title: "Study in India", links: states },
   { title: "Support", links: ["Student services", "Blog", "FAQs", "Privacy Policy", "Terms & Conditions"] },
 ];
+
+function AbroadFlag({ code }: { code: string }) {
+  return (
+    <span className="mega-abroad-flag" aria-hidden="true">
+      {code === "RU" && <svg viewBox="0 0 24 24"><rect width="24" height="8" y="0" fill="#ffffff" /><rect width="24" height="8" y="8" fill="#0039A6" /><rect width="24" height="8" y="16" fill="#D52B1E" /></svg>}
+      {code === "GE" && <svg viewBox="0 0 24 24"><rect width="24" height="24" fill="#ffffff" /><rect x="10" width="4" height="24" fill="#FF0000" /><rect y="10" width="24" height="4" fill="#FF0000" /><rect x="4" y="3" width="2" height="4" fill="#FF0000" /><rect x="3" y="4" width="4" height="2" fill="#FF0000" /><rect x="18" y="3" width="2" height="4" fill="#FF0000" /><rect x="17" y="4" width="4" height="2" fill="#FF0000" /><rect x="4" y="17" width="2" height="4" fill="#FF0000" /><rect x="3" y="18" width="4" height="2" fill="#FF0000" /><rect x="18" y="17" width="2" height="4" fill="#FF0000" /><rect x="17" y="18" width="4" height="2" fill="#FF0000" /></svg>}
+      {code === "UZ" && <svg viewBox="0 0 24 24"><rect width="24" height="7.5" y="0" fill="#0099B5" /><rect width="24" height="1" y="7.5" fill="#CE1126" /><rect width="24" height="7" y="8.5" fill="#ffffff" /><rect width="24" height="1" y="15.5" fill="#CE1126" /><rect width="24" height="7.5" y="16.5" fill="#1EB53A" /></svg>}
+      {code === "KZ" && <svg viewBox="0 0 24 24"><rect width="24" height="24" fill="#00AFCA" /><circle cx="12" cy="12" r="5" fill="#FEC50C" /></svg>}
+      {code === "KG" && <svg viewBox="0 0 24 24"><rect width="24" height="24" fill="#E8112D" /><circle cx="12" cy="12" r="5" fill="#FFEF00" /></svg>}
+      {code === "TJ" && <svg viewBox="0 0 24 24"><rect width="24" height="7" y="0" fill="#CC0000" /><rect width="24" height="10" y="7" fill="#ffffff" /><rect width="24" height="7" y="17" fill="#006600" /><circle cx="12" cy="12" r="2.2" fill="#F8C300" /></svg>}
+      {code === "PH" && <svg viewBox="0 0 24 24"><rect width="24" height="12" y="0" fill="#0038A8" /><rect width="24" height="12" y="12" fill="#CE1126" /><polygon points="0,0 11,12 0,24" fill="#ffffff" /><circle cx="4.2" cy="12" r="2.2" fill="#FCD116" /></svg>}
+    </span>
+  );
+}
 
 function BrandLogo({ priority = false }: { priority?: boolean }) {
   return (
@@ -41,8 +62,10 @@ function BrandLogo({ priority = false }: { priority?: boolean }) {
 
 export function SiteHeader({ onEnquire }: { onEnquire: () => void }) {
   const [activeMenu, setActiveMenu] = useState<string | null>(null);
+  const [activeStudyProgram, setActiveStudyProgram] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileSubmenu, setMobileSubmenu] = useState<string | null>(null);
+  const [mobileStudyProgram, setMobileStudyProgram] = useState<string | null>(null);
   const [compact, setCompact] = useState(false);
 
   useEffect(() => {
@@ -73,25 +96,25 @@ export function SiteHeader({ onEnquire }: { onEnquire: () => void }) {
     </div>
     <header className={`site-header${compact ? " is-compact" : ""}`}>
       <div className="container header-inner">
-        <Link href="/" className="brand-link"><BrandLogo priority /></Link>
+        <Link href="/" className="brand-link" onClick={() => { setActiveMenu(null); setMobileOpen(false); }}><BrandLogo priority /></Link>
         <nav className="desktop-nav" aria-label="Main navigation">
           <Link href="/">Home</Link>
-          {navItems.map((item) => item === "Courses" || item === "Study in India" ? <button key={item} aria-expanded={activeMenu === item} onMouseEnter={() => setActiveMenu(item)} onFocus={() => setActiveMenu(item)} onClick={() => setActiveMenu(activeMenu === item ? null : item)}>{item}<span className="chevron" aria-hidden="true"><ChevronDownIcon /></span></button> : <Link key={item} href={item === "Contact Us" ? "/contact-us" : item === "About Us" ? "/about-us" : item === "Student Services" ? "/student-services" : item === "Partner With Us" ? "/partner-with-us" : "#"}>{item}</Link>)}
+          {navItems.map((item) => item === "Courses" || item === "Study in India" || item === "Study in Abroad" ? <button key={item} aria-expanded={activeMenu === item} onMouseEnter={() => setActiveMenu(item)} onFocus={() => setActiveMenu(item)} onClick={() => setActiveMenu(activeMenu === item ? null : item)}>{item}<span className="chevron" aria-hidden="true"><ChevronDownIcon /></span></button> : <Link key={item} href={item === "Contact Us" ? "/contact-us" : item === "About Us" ? "/about-us" : item === "Student Services" ? "/student-services" : item === "Partner With Us" ? "/partner-with-us" : "#"}>{item}</Link>)}
         </nav>
         <button className="button button-primary header-cta" onClick={openEnquiry}>Apply / Enquire Now</button>
         <button className="menu-toggle" aria-label={mobileOpen ? "Close menu" : "Open menu"} aria-expanded={mobileOpen} onClick={() => setMobileOpen(!mobileOpen)}><span /><span /></button>
       </div>
       {activeMenu && <div className="mega-menu" onMouseLeave={() => setActiveMenu(null)} onKeyDown={(event) => { if (event.key === "Escape") setActiveMenu(null); }}>
         <div className="container mega-inner">
-          <div><p className="eyebrow">{activeMenu === "Courses" ? "Find your path" : "Study destinations"}</p><h2 className="display">{activeMenu === "Courses" ? "Explore courses" : "Study in India"}</h2></div>
-          {activeMenu === "Courses" ? <ul className="mega-course-list">{courses.map((course, index) => <li key={course}><span className="mega-index">{String(index + 1).padStart(2, "0")}</span><Link href={courseHref(course)} onClick={() => setActiveMenu(null)}>{course}<span aria-hidden="true"><ArrowUpRightIcon /></span></Link></li>)}</ul> : <ul className="mega-state-list">{states.map((state) => { const count = siteData.destinations.find((d) => d.name === state)?.collegeCount; return <li key={state}><Link href={stateHref(state)} onClick={() => setActiveMenu(null)}>{state}<span>{count ? `${count} colleges` : "Explore colleges"}</span><b aria-hidden="true"><ArrowUpRightIcon /></b></Link></li>; })}</ul>}
+          <div><p className="eyebrow">{activeMenu === "Courses" ? "Find your path" : activeMenu === "Study in Abroad" ? "Top destinations" : "Study destinations"}</p><h2 className="display">{activeMenu === "Courses" ? "Explore courses" : activeMenu === "Study in Abroad" ? "Study in Abroad" : "Study in India"}</h2></div>
+          {activeMenu === "Courses" ? <ul className="mega-course-list">{courses.map((course, index) => <li key={course}><span className="mega-index">{String(index + 1).padStart(2, "0")}</span><Link href={courseHref(course)} onClick={() => setActiveMenu(null)}>{course}<span aria-hidden="true"><ArrowUpRightIcon /></span></Link></li>)}</ul> : activeMenu === "Study in Abroad" ? <ul className="mega-abroad-list">{abroadDestinations.map((dest) => <li key={dest.slug}><Link href={`/study-abroad/${dest.slug}`} onClick={() => setActiveMenu(null)}><AbroadFlag code={dest.code} /><span>{dest.name}</span><b aria-hidden="true"><ArrowUpRightIcon /></b></Link></li>)}</ul> : <ul className="mega-state-list">{studyInIndiaPrograms.map((program) => { const isOpen = activeStudyProgram === program.name; return <li key={program.name} className={`mega-state-item${isOpen ? " is-open" : ""}`} onMouseEnter={() => setActiveStudyProgram(program.name)} onMouseLeave={() => setActiveStudyProgram(null)}><button type="button" className="mega-state-main" aria-expanded={isOpen} onClick={() => setActiveStudyProgram(isOpen ? null : program.name)}>{program.name}<b aria-hidden="true"><ChevronDownIcon /></b></button><div className="mega-suboptions">{studySubRegions.map((region) => <Link key={region} href={`${program.href}?state=${encodeURIComponent(region)}`} onClick={() => { setActiveMenu(null); setActiveStudyProgram(null); }}>{region}</Link>)}</div></li>; })}</ul>}
         </div>
       </div>}
       {mobileOpen && <nav className="mobile-menu" aria-label="Mobile navigation">
         <div className="mobile-menu-scroll"><Link className="mobile-home" href="/" onClick={() => setMobileOpen(false)}>Home</Link>
           {navItems.map((item) => {
-            if (item === "Courses" || item === "Study in India") {
-              return <section className="mobile-nav-group" key={item}><button aria-expanded={mobileSubmenu === item} onClick={() => setMobileSubmenu(mobileSubmenu === item ? null : item)}>{item}<span>{mobileSubmenu === item ? <MinusIcon /> : <PlusIcon />}</span></button>{mobileSubmenu === item && <ul>{(item === "Courses" ? courses : states).map((entry) => { const count = item === "Study in India" ? siteData.destinations.find((d) => d.name === entry)?.collegeCount : undefined; return <li key={entry}><Link href={item === "Courses" ? courseHref(entry) : stateHref(entry)} onClick={() => setMobileOpen(false)}>{entry}{item === "Study in India" && <small>{count ? `${count} colleges` : "Explore colleges"}</small>}</Link></li>; })}</ul>}</section>;
+            if (item === "Courses" || item === "Study in India" || item === "Study in Abroad") {
+              return <section className="mobile-nav-group" key={item}><button aria-expanded={mobileSubmenu === item} onClick={() => setMobileSubmenu(mobileSubmenu === item ? null : item)}>{item}<span>{mobileSubmenu === item ? <MinusIcon /> : <PlusIcon />}</span></button>{mobileSubmenu === item && <ul>{item === "Courses" ? courses.map((entry) => <li key={entry}><Link href={courseHref(entry)} onClick={() => setMobileOpen(false)}>{entry}</Link></li>) : item === "Study in Abroad" ? abroadDestinations.map((dest) => <li key={dest.slug}><Link href={`/study-abroad/${dest.slug}`} className="mobile-abroad-link" onClick={() => setMobileOpen(false)}><AbroadFlag code={dest.code} /><span>{dest.name}</span></Link></li>) : studyInIndiaPrograms.map((program) => { const isOpen = mobileStudyProgram === program.name; return <li key={program.name} className="mobile-study-item"><button type="button" className="mobile-study-trigger" aria-expanded={isOpen} onClick={() => setMobileStudyProgram(isOpen ? null : program.name)}><span>{program.name}</span></button>{isOpen && <div className="mobile-suboptions">{studySubRegions.map((region) => <Link key={region} href={`${program.href}?state=${encodeURIComponent(region)}`} onClick={() => { setMobileOpen(false); setMobileStudyProgram(null); }}>{region}</Link>)}</div>}</li>; })}</ul>}</section>;
             }
             return <Link className="mobile-link" key={item} href={item === "Contact Us" ? "/contact-us" : item === "About Us" ? "/about-us" : item === "Student Services" ? "/student-services" : item === "Partner With Us" ? "/partner-with-us" : "#"} onClick={() => setMobileOpen(false)}>{item}<span aria-hidden="true"><ArrowUpRightIcon /></span></Link>;
           })}
@@ -105,7 +128,7 @@ export function SiteFooter() {
   return <footer className="site-footer" id="contact">
     <div className="footer-copper-line" />
     <div className="container footer-main">
-      <div className="footer-brand"><div className="footer-logo-plate"><BrandLogo /></div><p>{siteData.brand}</p><address>{siteData.contact.address}</address><div className="footer-contact"><a href={phoneHref}>{siteData.contact.phone}</a><a href={siteData.contact.website} target="_blank" rel="noreferrer">futurestepsedu.in</a><a href={whatsappHref} target="_blank" rel="noreferrer">WhatsApp · {siteData.contact.whatsapp} <ArrowUpRightIcon /></a></div><div className="social-links"><a href={instagramHref} target="_blank" rel="noreferrer">Instagram</a><a href={siteData.contact.facebook} target="_blank" rel="noreferrer">Facebook</a></div></div>
+      <div className="footer-brand"><Link href="/" className="footer-logo-plate" aria-label="Future Step Global Edu Services Home"><BrandLogo /></Link><p>{siteData.brand}</p><address>{siteData.contact.address}</address><div className="footer-contact"><a href={phoneHref}>{siteData.contact.phone}</a><a href={siteData.contact.website} target="_blank" rel="noreferrer">futurestepsedu.in</a><a href={whatsappHref} target="_blank" rel="noreferrer">WhatsApp · {siteData.contact.whatsapp} <ArrowUpRightIcon /></a></div><div className="social-links"><a href={instagramHref} target="_blank" rel="noreferrer">Instagram</a><a href={siteData.contact.facebook} target="_blank" rel="noreferrer">Facebook</a></div></div>
       <div className="footer-links">{footerGroups.map((group) => <div key={group.title}><p className="footer-heading">{group.title}</p><ul>{group.links.map((link) => <li key={link}><Link href={group.title === "Courses" ? courseHref(link) : group.title === "Study in India" ? stateHref(link) : link === "FAQs" ? "/faqs" : link === "Blog" ? "/blog" : link === "Privacy Policy" ? "/privacy-policy" : link === "Terms & Conditions" ? "/terms-and-conditions" : link === "Partner with us" ? "/partner-with-us" : link === "Student services" ? "/student-services" : group.title === "About" ? "/about-us" : "/contact-us"}>{link}</Link></li>)}</ul></div>)}</div>
     </div>
     <div className="container footer-bottom"><span>© Future Step Global Edu Services</span><span>Guidance for your next step.</span></div>

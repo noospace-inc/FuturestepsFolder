@@ -29,9 +29,9 @@ const faqRows = [
 ];
 
 const statesPhoto = [
-  { name: "Tamil Nadu", alt: "Representative photo placeholder: university library in Tamil Nadu" },
-  { name: "Puducherry", alt: "Representative photo placeholder: college campus in Puducherry" },
-  { name: "Bengaluru", alt: "Representative photo placeholder: university campus in Bengaluru" },
+  { name: "Tamil Nadu", image: "/images/destinations/tamil-nadu.jpg", alt: "Meenakshi Amman Temple, Madurai — Tamil Nadu" },
+  { name: "Puducherry", image: "/images/destinations/puducherry.jpg", alt: "Matrimandir, Auroville — Puducherry" },
+  { name: "Bengaluru", image: "/images/destinations/bengaluru.jpg", alt: "Vidhana Soudha, Bengaluru — Karnataka" },
 ];
 
 const institutionLogos = [
@@ -99,7 +99,7 @@ export default function HomePage() {
     <section className="home-about home-section" id="about">
       <div className="container about-grid">
         <div className="about-copy"><SectionHeader number="01" label="About us" before="Guidance for" accent="what comes next" /><p>Choosing a course and college raises big questions for students and families. Future Step Global Edu Services offers practical guidance through course choices, college options and admission steps across Tamil Nadu, Puducherry and Bengaluru.</p><a className="text-link" href="#contact">Know more about us <span aria-hidden="true"><ArrowRightIcon /></span></a></div>
-        <div className="about-photo"><Image src="/images/campus-placeholder.webp" alt="Representative placeholder: students on a South Indian college campus" fill sizes="(max-width: 640px) 100vw, 48vw" quality={60} loading="lazy" /><span>REPLACE: students on a college campus</span></div>
+        <div className="about-photo"><video src="/images/StoryExport.mov" autoPlay loop muted playsInline preload="metadata" aria-label="Future Step Global Edu Services" /></div>
         <div className="about-stats"><StatRow items={[{ value: "10K+", label: "Students guided" }, { value: "200+", label: "Tie-up colleges" }]} /></div>
       </div>
     </section>
@@ -132,7 +132,7 @@ export default function HomePage() {
       const data = siteData.destinations.find((destination) => destination.name === place.name);
       const count = data?.collegeCount;
       return <article className={`destination-panel${index % 2 ? " destination-reverse" : ""}`} key={place.name}>
-        <div className="destination-photo"><Image src={index % 2 ? "/images/library-placeholder.webp" : "/images/campus-placeholder.webp"} alt={place.alt} fill sizes="(max-width: 640px) 100vw, 50vw" quality={60} loading="lazy" /><span>REPLACE: campus photograph for {place.name}</span></div>
+        <div className="destination-photo"><Image src={place.image} alt={place.alt} fill sizes="(max-width: 640px) 100vw, 50vw" quality={75} loading="lazy" /></div>
         <div className="destination-copy"><p className="eyebrow">Study in India · 0{index + 1}</p><h2 className="display">{place.name}</h2><p className="destination-count">{count === null || count === undefined ? "College count: REPLACE from approved data" : `${count} colleges`}</p><a className="text-link" href="#enquiry">Explore colleges <span aria-hidden="true"><ArrowRightIcon /></span></a></div>
       </article>;
     })}</section>

@@ -3211,15 +3211,50 @@
         "type": "Deemed",
         "photo": "/college_photos/vellore-institute-of-technology-vit-vellore.jpg",
         "programmes": [
-          "B.E. CSE",
-          "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
-          "B.Tech. IT",
-          "B.E. Civil",
-          "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech Biotechnology",
+          "B.Tech Civil Engineering",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Robotics)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
+          "B.Tech Computer Science and Engineering (Quantum Computing)",
+          "B.Tech Electrical and Computer Science Engineering",
+          "B.Tech Electrical and Electronics Engineering",
+          "B.Tech Electronics and Communication Engineering",
+          "B.Tech Electronics and Computer Engineering",
+          "B.Tech Electronics Engineering (VLSI Design and Technology)",
+          "B.Tech Fashion Technology",
+          "B.Tech Mechanical Engineering",
+          "B.Tech Mechanical Engineering (Electric Vehicles)",
+          "B.Tech Mechatronics and Automation",
+          "B.Sc Computer Science",
+          "B.Sc Economics (Hons.)",
+          "B.Sc Fashion Design",
+          "B.Sc Multimedia and Animation",
+          "B.Sc Visual Communication",
+          "BBA Business Administration (Hons.)",
+          "B.Com Commerce (Hons.)",
+          "B.A., LL.B. (Hons.)",
+          "B.B.A., LL.B. (Hons.)",
+          "M.Tech Artificial Intelligence and Data Science",
+          "M.Tech Artificial Intelligence and Machine Learning",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech Computer Science and Engineering (Big Data Analytics)",
+          "M.Tech Electric Mobility",
+          "M.Tech Embedded Systems",
+          "M.Tech Mechatronics",
+          "M.Tech Structural Engineering",
+          "M.Tech VLSI Design",
+          "MBA Master of Business Administration",
+          "MCA Master of Computer Applications",
+          "MSc Chemistry",
+          "MSc Data Science",
+          "MSc Physics",
+          "LLM Corporate Law",
+          "LLM Intellectual Property Law",
+          "LLM International Law and Development",
+          "PhD Doctor of Philosophy"
         ],
         "logo": "/institution_logos/VIT.png",
         "info": [
@@ -3231,7 +3266,9 @@
           "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
         ],
         "category": "Deemed / Private University",
-        "counselling": "University / Direct Counselling"
+        "counselling": "University / Direct Counselling",
+        "sourceUrl": "https://chennai.vit.ac.in/admissions/programmes-offered/",
+        "verificationStatus": "official_website_verified"
       },
       {
         "id": "eng-tn-vellore-institute-of-technology-vit-chennai-3",
@@ -3242,15 +3279,50 @@
         "type": "Deemed",
         "photo": "/college_photos/vellore-institute-of-technology-vit-chennai.jpg",
         "programmes": [
-          "B.E. CSE",
-          "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
-          "B.Tech. IT",
-          "B.E. Civil",
-          "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech Biotechnology",
+          "B.Tech Civil Engineering",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Robotics)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
+          "B.Tech Computer Science and Engineering (Quantum Computing)",
+          "B.Tech Electrical and Computer Science Engineering",
+          "B.Tech Electrical and Electronics Engineering",
+          "B.Tech Electronics and Communication Engineering",
+          "B.Tech Electronics and Computer Engineering",
+          "B.Tech Electronics Engineering (VLSI Design and Technology)",
+          "B.Tech Fashion Technology",
+          "B.Tech Mechanical Engineering",
+          "B.Tech Mechanical Engineering (Electric Vehicles)",
+          "B.Tech Mechatronics and Automation",
+          "B.Sc Computer Science",
+          "B.Sc Economics (Hons.)",
+          "B.Sc Fashion Design",
+          "B.Sc Multimedia and Animation",
+          "B.Sc Visual Communication",
+          "BBA Business Administration (Hons.)",
+          "B.Com Commerce (Hons.)",
+          "B.A., LL.B. (Hons.)",
+          "B.B.A., LL.B. (Hons.)",
+          "M.Tech Artificial Intelligence and Data Science",
+          "M.Tech Artificial Intelligence and Machine Learning",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech Computer Science and Engineering (Big Data Analytics)",
+          "M.Tech Electric Mobility",
+          "M.Tech Embedded Systems",
+          "M.Tech Mechatronics",
+          "M.Tech Structural Engineering",
+          "M.Tech VLSI Design",
+          "MBA Master of Business Administration",
+          "MCA Master of Computer Applications",
+          "MSc Chemistry",
+          "MSc Data Science",
+          "MSc Physics",
+          "LLM Corporate Law",
+          "LLM Intellectual Property Law",
+          "LLM International Law and Development",
+          "PhD Doctor of Philosophy"
         ],
         "logo": "/institution_logos/VIT.png",
         "info": [
@@ -3262,7 +3334,9 @@
           "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
         ],
         "category": "Deemed / Private University",
-        "counselling": "University / Direct Counselling"
+        "counselling": "University / Direct Counselling",
+        "sourceUrl": "https://chennai.vit.ac.in/admissions/programmes-offered/",
+        "verificationStatus": "official_website_verified"
       },
       {
         "id": "eng-tamil-nadu-srm-university-kattankulathur-2",
@@ -3273,15 +3347,25 @@
         "type": "Deemed",
         "photo": "/assets/campus.jpg",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/SRM.png",
         "info": [
@@ -3304,15 +3388,25 @@
         "type": "Deemed",
         "photo": "/images/campus-placeholder.webp",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/SRM.png",
         "info": [
@@ -3335,15 +3429,25 @@
         "type": "Deemed",
         "photo": "/images/campus-engineering.jpg",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/SRM.png",
         "info": [
@@ -3366,15 +3470,25 @@
         "type": "Deemed",
         "photo": "/college_photos/sathyabama-institute-of-science-and-technology-chennai.png",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/SATHYABAMA.png",
         "info": [
@@ -3397,13 +3511,25 @@
         "type": "Private",
         "photo": "/images/campus-placeholder.webp",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/DS_TRICHY.png",
         "info": [
@@ -3428,11 +3554,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "logo": "/institution_logos/DS_TRICHY.png",
         "info": [
@@ -3455,15 +3587,25 @@
         "type": "Deemed",
         "photo": "/assets/campus.jpg",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/SAVEETHA.png",
         "info": [
@@ -3487,14 +3629,24 @@
         "photo": "/college_photos/saveetha-engineering-college-autonomous-chennai.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/SAVEETHA.png",
         "info": [
@@ -3519,13 +3671,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "logo": "/institution_logos/web-care-edu-in.png",
         "info": [
@@ -3548,15 +3704,25 @@
         "type": "Deemed",
         "photo": "/images/campus-engineering.jpg",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/web-kalasalingam-ac-in.png",
         "info": [
@@ -3581,13 +3747,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "logo": "/institution_logos/web-vinayakamission-com.png",
         "info": [
@@ -3610,15 +3780,25 @@
         "type": "Deemed",
         "photo": "/images/campus-placeholder.webp",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/web-veltech-edu-in.png",
         "info": [
@@ -3641,15 +3821,25 @@
         "type": "Deemed",
         "photo": "/images/campus-engineering.jpg",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/web-velsuniv-ac-in.png",
         "info": [
@@ -3672,15 +3862,25 @@
         "type": "Deemed",
         "photo": "/assets/campus.jpg",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/web-drmgrdu-ac-in.png",
         "info": [
@@ -3703,13 +3903,25 @@
         "type": "Private",
         "photo": "/images/campus-placeholder.webp",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "Takshashila University, Villupuram offers B.E. / B.Tech engineering programmes in Villupuram, Tamil Nadu (Chennai Zone).",
@@ -3733,11 +3945,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Sree Balaji Institute of Science and Technology, Chromepet offers B.E. / B.Tech engineering programmes in Chromepet, Tamil Nadu (Chennai Zone).",
@@ -3759,15 +3977,25 @@
         "type": "Deemed",
         "photo": "/college_photos/bharath-institute-of-higher-education-and-research-chennai.png",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/web-bharathuniv-ac-in.png",
         "info": [
@@ -3790,15 +4018,25 @@
         "type": "Deemed",
         "photo": "/images/campus-placeholder.webp",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "Jeppiaar University, Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
@@ -3820,15 +4058,14 @@
         "type": "Deemed",
         "photo": "/college_photos/amet-university-chennai.jpg",
         "programmes": [
-          "B.E. CSE",
-          "B.Tech. AI & DS",
-          "B.E. ECE",
+          "B.E. Marine Engineering",
+          "B.Sc. Nautical Science",
+          "B.Tech. Naval Architecture & Offshore Engineering",
           "B.E. Mechanical",
-          "B.E. EEE",
-          "B.Tech. IT",
-          "B.E. Civil",
-          "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.E. EEE (Marine)",
+          "B.E. Mining Engineering",
+          "BBA Shipping",
+          "MBA Shipping & Logistics Management"
         ],
         "logo": "/institution_logos/web-ametuniv-ac-in.png",
         "info": [
@@ -3853,11 +4090,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Agni College of Technology, Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
@@ -3881,11 +4124,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Anand Institute of Higher Technology, Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
@@ -3907,13 +4156,12 @@
         "type": "Private",
         "photo": "/college_photos/sri-balaji-arts-science-college-co-education-chennai.jpg",
         "programmes": [
-          "B.E. CSE",
-          "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
-          "B.Tech. IT",
-          "B.E. Civil"
+          "B.Sc. Computer Science",
+          "BCA",
+          "B.Com.",
+          "BBA",
+          "B.A. English",
+          "B.Sc. Visual Communication"
         ],
         "info": [
           "Sri Balaji Arts & Science College (Co-Education), Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
@@ -3937,11 +4185,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Peri Institute of Technology, Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
@@ -3965,11 +4219,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "logo": "/institution_logos/web-svce-ac-in.png",
         "info": [
@@ -3994,11 +4254,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "DhaanIsh College of Engineering, Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
@@ -4022,11 +4288,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "J.N.N. Institute of Engineering, Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
@@ -4050,11 +4322,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "P.B. College of Engineering, Chennai offers B.E. / B.Tech engineering programmes in Chennai, Tamil Nadu (Chennai Zone).",
@@ -4076,15 +4354,25 @@
         "type": "Deemed",
         "photo": "/college_photos/amrita-school-of-engineering-coimbatore.jpg",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/AMRITA.png",
         "info": [
@@ -4107,15 +4395,25 @@
         "type": "Deemed",
         "photo": "/college_photos/amrita-school-of-engineering-chennai.jpg",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/AMRITA.png",
         "info": [
@@ -4139,14 +4437,24 @@
         "photo": "/college_photos/psg-college-of-technology-coimbatore.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/PSG.png",
         "info": [
@@ -4169,15 +4477,39 @@
         "type": "Private",
         "photo": "/college_photos/kumaraguru-college-of-technology-coimbatore.jpg",
         "programmes": [
-          "B.E. CSE",
-          "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
-          "B.Tech. IT",
-          "B.E. Civil",
-          "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "BE Aeronautical Engineering",
+          "B.Tech Artificial Intelligence & Data Science",
+          "BE Automobile Engineering",
+          "B.Tech Biotechnology",
+          "BE Civil Engineering",
+          "BE Computer Science and Engineering",
+          "BE Electrical and Electronics Engineering",
+          "BE Electronics and Communication Engineering",
+          "BE Electronics and Instrumentation Engineering",
+          "B.Tech Fashion Technology",
+          "B.Tech Information Technology",
+          "BE Mechanical Engineering",
+          "BE Mechatronics Engineering",
+          "B.Tech Textile Technology",
+          "ME Construction Planning and Management",
+          "ME Industrial Automation and Robotics",
+          "ME Embedded System & Computing",
+          "ME Computer Science and Engineering (Cyber Security)",
+          "ME Environmental Engineering",
+          "ME Structural Engineering",
+          "ME VLSI Design",
+          "M.Tech Biotechnology",
+          "M.Tech Data Science",
+          "M.Tech Defence Technology",
+          "M.Tech Masters of Technology Management",
+          "M.Tech Technical Textile",
+          "MCA Master of Computer Applications",
+          "MBA Master of Business Administration",
+          "MBA Innovation, Entrepreneurship & Venture Development",
+          "MBA Project Management",
+          "MBA Logistics & Supply Chain Management",
+          "MBA Agri Business Management",
+          "MBA Sustainability Management"
         ],
         "logo": "/institution_logos/web-kct-ac-in.png",
         "info": [
@@ -4189,7 +4521,9 @@
           "Counsellors support choice-list ordering, fee clarity, education loan documentation, and campus admission guidance."
         ],
         "category": "Engineering College",
-        "counselling": "TNEA / Anna University"
+        "counselling": "TNEA / Anna University",
+        "sourceUrl": "https://kct.ac.in/our-programmes/",
+        "verificationStatus": "official_website_verified"
       },
       {
         "id": "eng-tamil-nadu-sri-krishna-college-of-technology-coimbatore-31",
@@ -4201,12 +4535,24 @@
         "photo": "/images/campus-engineering.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/web-skcet-ac-in.png",
         "info": [
@@ -4230,12 +4576,24 @@
         "photo": "/college_photos/kpr-institute-of-engineering-and-technology-coimbatore.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "KPR Institute of Engineering and Technology, Coimbatore offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4258,12 +4616,24 @@
         "photo": "/images/campus-placeholder.webp",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "Sri Eshwar College of Engineering, Coimbatore offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4285,13 +4655,25 @@
         "type": "Deemed",
         "photo": "/images/campus-engineering.jpg",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/KARPAGAM.png",
         "info": [
@@ -4315,12 +4697,25 @@
         "photo": "/images/campus-engineering.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA",
+          "B.E. Aeronautical Engineering"
         ],
         "logo": "/institution_logos/KARPAGAM.png",
         "info": [
@@ -4345,11 +4740,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "logo": "/institution_logos/KARPAGAM.png",
         "info": [
@@ -4374,11 +4775,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "logo": "/institution_logos/DS_TRICHY.png",
         "info": [
@@ -4402,12 +4809,25 @@
         "photo": "/images/campus-placeholder.webp",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA",
+          "B.E. Aeronautical Engineering"
         ],
         "logo": "/institution_logos/RATHINAM_GROUP.png",
         "info": [
@@ -4431,12 +4851,25 @@
         "photo": "/images/campus-engineering.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA",
+          "B.E. Aeronautical Engineering"
         ],
         "info": [
           "Hindusthan College of Engineering and Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4460,11 +4893,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Study World College of Engineering offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4488,11 +4927,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "logo": "/institution_logos/EASA.png",
         "info": [
@@ -4517,11 +4962,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Sree Sakthi Engineering College offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4545,11 +4996,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "KIT – Kalaignar Karunanidhi Institute of Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4572,12 +5029,24 @@
         "photo": "/images/campus-placeholder.webp",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "Dr. N.G.P. Institute of Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4600,12 +5069,24 @@
         "photo": "/images/campus-engineering.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "KGISL Institute of Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4629,11 +5110,19 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA",
+          "B.Tech. Agricultural Engineering",
+          "B.Tech. Food Technology"
         ],
         "logo": "/institution_logos/NEHRU.png",
         "info": [
@@ -4658,11 +5147,19 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA",
+          "B.Tech. Agricultural Engineering",
+          "B.Tech. Food Technology"
         ],
         "logo": "/institution_logos/NEHRU.png",
         "info": [
@@ -4687,11 +5184,19 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA",
+          "B.Tech. Agricultural Engineering",
+          "B.Tech. Food Technology"
         ],
         "info": [
           "RVS College of Engineering and Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4715,11 +5220,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Sri Ranganathar Institute of Engineering and Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4743,11 +5254,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "PPG Institute of Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4771,11 +5288,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Info Institute of Engineering offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4799,11 +5322,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Adithya Institute of Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4827,11 +5356,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Akshaya College of Engineering and Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4855,11 +5390,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Suguna College of Engineering offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4883,11 +5424,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "JCT College of Engineering & Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4911,11 +5458,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "CIET – Coimbatore Institute of Engineering and Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4939,11 +5492,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "United Institute of Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4967,11 +5526,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Jansons Institute of Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -4994,12 +5559,24 @@
         "photo": "/college_photos/sns-college-of-engineering.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "SNS College of Engineering offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -5023,11 +5600,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "CMS College of Engineering and Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -5049,15 +5632,25 @@
         "type": "Deemed",
         "photo": "/images/campus-engineering.jpg",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "Christ The King Engineering College offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -5081,11 +5674,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Kathir College of Engineering (Autonomous) offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -5109,11 +5708,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Sasurie College of Engineering, Tiruppur offers B.E. / B.Tech engineering programmes in Tiruppur, Tamil Nadu (Coimbatore Zone).",
@@ -5137,11 +5742,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Sasurie Academy of Engineering, Coimbatore offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -5165,11 +5776,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "DhaanIsh Ahmed Institute of Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -5193,11 +5810,19 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA",
+          "B.Tech. Agricultural Engineering",
+          "B.Tech. Food Technology"
         ],
         "info": [
           "VSB College of Engineering offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -5221,11 +5846,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Arjun College of Technology offers B.E. / B.Tech engineering programmes in Coimbatore, Tamil Nadu (Coimbatore Zone).",
@@ -5248,12 +5879,24 @@
         "photo": "/images/campus-engineering.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/MAHENDRA.png",
         "info": [
@@ -5278,11 +5921,19 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA",
+          "B.Tech. Agricultural Engineering",
+          "B.Tech. Food Technology"
         ],
         "logo": "/institution_logos/MAHENDRA.png",
         "info": [
@@ -5307,11 +5958,19 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA",
+          "B.Tech. Agricultural Engineering",
+          "B.Tech. Food Technology"
         ],
         "logo": "/institution_logos/MAHENDRA.png",
         "info": [
@@ -5335,12 +5994,24 @@
         "photo": "/assets/campus.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/PAAVAI.png",
         "info": [
@@ -5365,11 +6036,19 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA",
+          "B.Tech. Agricultural Engineering",
+          "B.Tech. Food Technology"
         ],
         "logo": "/institution_logos/PAAVAI.png",
         "info": [
@@ -5394,11 +6073,19 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA",
+          "B.Tech. Agricultural Engineering",
+          "B.Tech. Food Technology"
         ],
         "logo": "/institution_logos/MUTHAYAMMAL.png",
         "info": [
@@ -5423,11 +6110,19 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA",
+          "B.Tech. Agricultural Engineering",
+          "B.Tech. Food Technology"
         ],
         "logo": "/institution_logos/web-erode-sengunthar-ac-in.png",
         "info": [
@@ -5452,11 +6147,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Sengunthar Engineering College, Tiruchengode offers B.E. / B.Tech engineering programmes in Tiruchengode, Tamil Nadu (Salem–Namakkal–Erode Zone).",
@@ -5480,11 +6181,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "logo": "/institution_logos/GANAMANI.png",
         "info": [
@@ -5509,11 +6216,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "R.P. Sarathy College of Engineering offers B.E. / B.Tech engineering programmes in Salem / Namakkal, Tamil Nadu (Salem–Namakkal–Erode Zone).",
@@ -5537,11 +6250,19 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA",
+          "B.Tech. Agricultural Engineering",
+          "B.Tech. Food Technology"
         ],
         "info": [
           "Excel Engineering College offers B.E. / B.Tech engineering programmes in Salem / Namakkal, Tamil Nadu (Salem–Namakkal–Erode Zone).",
@@ -5565,11 +6286,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Selvam College of Technology offers B.E. / B.Tech engineering programmes in Salem / Namakkal, Tamil Nadu (Salem–Namakkal–Erode Zone).",
@@ -5593,11 +6320,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Ganesh College of Engineering offers B.E. / B.Tech engineering programmes in Salem / Namakkal, Tamil Nadu (Salem–Namakkal–Erode Zone).",
@@ -5621,13 +6354,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "logo": "/institution_logos/web-vinayakamission-com.png",
         "info": [
@@ -5652,11 +6389,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Sri Shanmugha College of Engineering and Technology offers B.E. / B.Tech engineering programmes in Salem / Namakkal, Tamil Nadu (Salem–Namakkal–Erode Zone).",
@@ -5680,11 +6423,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "AVS Engineering College offers B.E. / B.Tech engineering programmes in Salem / Namakkal, Tamil Nadu (Salem–Namakkal–Erode Zone).",
@@ -5708,11 +6457,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Annapoorana Engineering College offers B.E. / B.Tech engineering programmes in Salem / Namakkal, Tamil Nadu (Salem–Namakkal–Erode Zone).",
@@ -5736,11 +6491,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "logo": "/institution_logos/web-svce-ac-in.png",
         "info": [
@@ -5765,11 +6526,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "logo": "/institution_logos/DS_TRICHY.png",
         "info": [
@@ -5794,11 +6561,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "logo": "/institution_logos/DS_TRICHY.png",
         "info": [
@@ -5823,11 +6596,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "CARE College of Engineering, Tiruchirappalli offers B.E. / B.Tech engineering programmes in Tiruchirappalli, Tamil Nadu (Trichy Zone).",
@@ -5851,11 +6630,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "M.A.M. College of Engineering and Technology, Trichy offers B.E. / B.Tech engineering programmes in Trichy, Tamil Nadu (Trichy Zone).",
@@ -5879,11 +6664,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Indra Ganesan College of Engineering, Trichy offers B.E. / B.Tech engineering programmes in Trichy, Tamil Nadu (Trichy Zone).",
@@ -5907,11 +6698,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Shivani Engineering College, Trichy offers B.E. / B.Tech engineering programmes in Trichy, Tamil Nadu (Trichy Zone).",
@@ -5935,11 +6732,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Imayam College of Engineering, Trichy offers B.E. / B.Tech engineering programmes in Trichy, Tamil Nadu (Trichy Zone).",
@@ -5963,11 +6766,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "J.J. College of Engineering and Technology, Trichy offers B.E. / B.Tech engineering programmes in Trichy, Tamil Nadu (Trichy Zone).",
@@ -5991,11 +6800,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Oxford Engineering College, Trichy offers B.E. / B.Tech engineering programmes in Trichy, Tamil Nadu (Trichy Zone).",
@@ -6019,11 +6834,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Mother Teresa College of Engineering and Technology, Pudukottai offers B.E. / B.Tech engineering programmes in Pudukottai, Tamil Nadu (Trichy Zone).",
@@ -6047,11 +6868,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Chendurann College of Engineering, Pudukottai offers B.E. / B.Tech engineering programmes in Pudukottai, Tamil Nadu (Trichy Zone).",
@@ -6073,15 +6900,25 @@
         "type": "Deemed",
         "photo": "/college_photos/periyar-maniammai-institute-of-science-and-technology-thanjavur.jpg",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "Periyar Maniammai Institute of Science and Technology, Thanjavur offers B.E. / B.Tech engineering programmes in Thanjavur, Tamil Nadu (Trichy Zone).",
@@ -6103,13 +6940,16 @@
         "type": "Private",
         "photo": "/college_photos/jamal-mohamed-college-trichy.jpg",
         "programmes": [
-          "B.E. CSE",
-          "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
-          "B.Tech. IT",
-          "B.E. Civil"
+          "B.Sc. Computer Science",
+          "BCA",
+          "B.Com.",
+          "BBA",
+          "B.Sc. Biotechnology",
+          "B.Sc. Microbiology",
+          "B.Sc. Mathematics",
+          "M.Sc. Computer Science",
+          "MCA",
+          "MBA"
         ],
         "info": [
           "Jamal Mohamed College, Trichy offers B.E. / B.Tech engineering programmes in Trichy, Tamil Nadu (Trichy Zone).",
@@ -6133,11 +6973,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "GTN Engineering College, Dindigul offers B.E. / B.Tech engineering programmes in Dindigul, Tamil Nadu (Trichy Zone).",
@@ -6161,11 +7007,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "M.I.E.T. Engineering College, Trichy offers B.E. / B.Tech engineering programmes in Trichy, Tamil Nadu (Trichy Zone).",
@@ -6189,11 +7041,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Sudharsan Engineering College, Pudukottai offers B.E. / B.Tech engineering programmes in Pudukottai, Tamil Nadu (Trichy Zone).",
@@ -6215,15 +7073,25 @@
         "type": "Deemed",
         "photo": "/college_photos/christ-deemed-to-be-university-bengaluru.jpg",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "CHRIST (Deemed to be University), Bengaluru offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6246,12 +7114,24 @@
         "photo": "/images/campus-placeholder.webp",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "B.M.S. College of Engineering offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6274,12 +7154,24 @@
         "photo": "/college_photos/ramaiah-institute-of-technology.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "Ramaiah Institute of Technology offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6302,12 +7194,24 @@
         "photo": "/assets/campus.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "R.V. College of Engineering offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6330,12 +7234,24 @@
         "photo": "/images/campus-placeholder.webp",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "Bangalore Institute of Technology offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6358,12 +7274,24 @@
         "photo": "/images/campus-engineering.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "logo": "/institution_logos/web-maher-ac-in.png",
         "info": [
@@ -6387,12 +7315,24 @@
         "photo": "/assets/campus.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "Dayananda Sagar College of Engineering offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6415,12 +7355,24 @@
         "photo": "/college_photos/cmr-institute-of-technology.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "CMR Institute of Technology offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6442,15 +7394,25 @@
         "type": "Deemed",
         "photo": "/college_photos/m-s-ramaiah-university-of-applied-sciences.jpg",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "M.S. Ramaiah University of Applied Sciences offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6474,11 +7436,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "JSS Academy of Technical Education offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6502,11 +7470,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "The Oxford College of Engineering offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6530,11 +7504,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "M.V.J. College of Engineering offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6557,12 +7537,24 @@
         "photo": "/assets/campus.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "R.N.S. Institute of Technology offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6586,11 +7578,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "logo": "/institution_logos/web-sairam-edu-in.png",
         "info": [
@@ -6613,15 +7611,25 @@
         "type": "Deemed",
         "photo": "/images/campus-engineering.jpg",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "Presidency University offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6645,11 +7653,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Cambridge Institute of Technology offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6673,11 +7687,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Dayananda Sagar Academy of Technology and Management offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6701,11 +7721,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "T. John Institute of Technology offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6727,15 +7753,25 @@
         "type": "Deemed",
         "photo": "/assets/campus.jpg",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "PES University offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6758,12 +7794,24 @@
         "photo": "/college_photos/new-horizon-college-of-engineering.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "New Horizon College of Engineering offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6786,12 +7834,24 @@
         "photo": "/images/campus-engineering.jpg",
         "programmes": [
           "B.E. CSE",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Electronics and Instrumentation Engineering",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Automobile Engineering",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.E. Computer Science and Engineering",
+          "M.E. VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "BMS Institute of Technology and Management offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6813,15 +7873,25 @@
         "type": "Deemed",
         "photo": "/college_photos/reva-university.png",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "REVA University offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6845,11 +7915,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Dr. Ambedkar Institute of Technology offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6871,15 +7947,25 @@
         "type": "Deemed",
         "photo": "/college_photos/jain-deemed-to-be-university.jpg",
         "programmes": [
-          "B.E. CSE",
+          "B.Tech Computer Science and Engineering",
+          "B.Tech Computer Science and Engineering (Artificial Intelligence and Machine Learning)",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.Tech Computer Science and Engineering (Data Science)",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
           "B.E. Civil",
+          "B.E. Mechatronics",
+          "B.E. Aerospace Engineering",
           "B.E. Biomedical",
-          "B.Tech. Biotechnology"
+          "B.Tech. Biotechnology",
+          "B.Tech. Chemical Engineering",
+          "M.Tech Computer Science and Engineering",
+          "M.Tech VLSI Design",
+          "MBA",
+          "MCA"
         ],
         "info": [
           "JAIN (Deemed-to-be University) offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -6903,11 +7989,17 @@
         "programmes": [
           "B.E. CSE",
           "B.Tech. AI & DS",
-          "B.E. ECE",
-          "B.E. Mechanical",
-          "B.E. EEE",
           "B.Tech. IT",
-          "B.E. Civil"
+          "B.E. ECE",
+          "B.E. EEE",
+          "B.E. Mechanical",
+          "B.E. Civil",
+          "B.E. Biomedical",
+          "B.Tech. Biotechnology",
+          "B.Tech Computer Science and Engineering (Cyber Security)",
+          "B.E. Robotics and Automation",
+          "M.E. Computer Science and Engineering",
+          "MBA"
         ],
         "info": [
           "Acharya Institute of Technology offers B.E. / B.Tech engineering programmes in Bengaluru, Karnataka (Bengaluru).",
@@ -7052,7 +8144,11 @@
         "programmes": [
           "B.Sc. AHS",
           "BPT",
-          "BOT"
+          "BOT",
+          "B.Sc. Medical Laboratory Technology (MLT)",
+          "B.Sc. Operation Theatre & Anaesthesia Technology",
+          "B.Sc. Optometry",
+          "B.Sc. Physician Assistant"
         ],
         "photo": "/images/campus-medical.jpg",
         "note": "NAAC A++ accredited"
@@ -7066,7 +8162,11 @@
         "programmes": [
           "B.Sc. Cardiac Technology",
           "B.Sc. Radiology",
-          "BPT"
+          "BPT",
+          "B.Sc. Medical Laboratory Technology (MLT)",
+          "B.Sc. Operation Theatre & Anaesthesia Technology",
+          "B.Sc. Optometry",
+          "B.Sc. Physician Assistant"
         ],
         "photo": "/images/campus-medical.jpg",
         "note": "TN Dr. M.G.R. Medical University",
@@ -7081,7 +8181,11 @@
         "programmes": [
           "B.Sc. Dialysis",
           "B.Sc. Operation Theatre",
-          "BPT"
+          "BPT",
+          "B.Sc. Medical Laboratory Technology (MLT)",
+          "B.Sc. Operation Theatre & Anaesthesia Technology",
+          "B.Sc. Optometry",
+          "B.Sc. Physician Assistant"
         ],
         "photo": "/images/campus-medical.jpg",
         "note": "Multi-specialty teaching hospital",
@@ -7096,7 +8200,10 @@
         "programmes": [
           "B.Sc. MLT",
           "B.Sc. Optometry",
-          "BPT"
+          "BPT",
+          "B.Sc. Medical Laboratory Technology (MLT)",
+          "B.Sc. Operation Theatre & Anaesthesia Technology",
+          "B.Sc. Physician Assistant"
         ],
         "photo": "/images/campus-medical.jpg",
         "note": "SRMIST Deemed University",
@@ -7110,7 +8217,11 @@
         "type": "Deemed",
         "programmes": [
           "B.Sc. AHS",
-          "B.Sc. Perfusion Technology"
+          "B.Sc. Perfusion Technology",
+          "B.Sc. Medical Laboratory Technology (MLT)",
+          "B.Sc. Operation Theatre & Anaesthesia Technology",
+          "B.Sc. Optometry",
+          "B.Sc. Physician Assistant"
         ],
         "photo": "/images/campus-medical.jpg",
         "note": "CARE Deemed University",
@@ -7124,7 +8235,11 @@
         "type": "Deemed",
         "programmes": [
           "B.Sc. AHS",
-          "BPT"
+          "BPT",
+          "B.Sc. Medical Laboratory Technology (MLT)",
+          "B.Sc. Operation Theatre & Anaesthesia Technology",
+          "B.Sc. Optometry",
+          "B.Sc. Physician Assistant"
         ],
         "photo": "/images/campus-medical.jpg",
         "note": "SIMATS Deemed University",
@@ -7505,7 +8620,13 @@
           "B.Sc.",
           "B.Com.",
           "B.A.",
-          "BCA"
+          "BCA",
+          "B.Sc. Computer Science",
+          "BBA",
+          "M.Sc.",
+          "M.Com.",
+          "M.A.",
+          "MCA"
         ],
         "photo": "/images/campus-engineering.jpg",
         "note": "NAAC A++ autonomous college",
@@ -7521,7 +8642,11 @@
           "B.Sc.",
           "B.Com.",
           "BBA",
-          "BCA"
+          "BCA",
+          "B.Sc. Computer Science",
+          "M.Sc.",
+          "M.Com.",
+          "MCA"
         ],
         "photo": "/images/campus-engineering.jpg",
         "note": "Bharathiar University affiliated",
@@ -7536,7 +8661,13 @@
         "programmes": [
           "B.Sc.",
           "B.Com.",
-          "B.A."
+          "B.A.",
+          "B.Sc. Computer Science",
+          "BBA",
+          "BCA",
+          "M.Sc.",
+          "M.Com.",
+          "M.A."
         ],
         "photo": "/college_photos/madras-christian-college-mcc.jpg",
         "note": "University of Madras affiliated",
@@ -7552,7 +8683,11 @@
           "B.Sc.",
           "B.Com.",
           "B.A.",
-          "BCA"
+          "BCA",
+          "B.Sc. Computer Science",
+          "BBA",
+          "M.Sc.",
+          "M.Com."
         ],
         "photo": "/college_photos/stella-maris-college.jpg",
         "note": "Women's autonomous institution"
@@ -7567,7 +8702,11 @@
           "B.Sc.",
           "B.Com.",
           "BCA",
-          "BBA"
+          "BBA",
+          "B.Sc. Computer Science",
+          "M.Sc.",
+          "M.Com.",
+          "MCA"
         ],
         "photo": "/images/campus-engineering.jpg",
         "note": "NAAC A accredited",
@@ -7582,7 +8721,13 @@
         "programmes": [
           "B.Sc.",
           "B.Com.",
-          "B.A."
+          "B.A.",
+          "B.Sc. Computer Science",
+          "BBA",
+          "BCA",
+          "M.Sc.",
+          "M.Com.",
+          "M.A."
         ],
         "photo": "/college_photos/st-joseph-s-college.jpg",
         "note": "Bharathidasan University affiliated",
@@ -7602,7 +8747,12 @@
         "type": "Private Autonomous",
         "programmes": [
           "MBA",
-          "PGDM"
+          "PGDM",
+          "MBA — Finance",
+          "MBA — Marketing",
+          "MBA — Human Resource Management",
+          "MBA — Business Analytics",
+          "Ph.D. Management"
         ],
         "photo": "/images/campus-engineering.jpg",
         "note": "AICTE approved, TANCET / CAT / MAT",
@@ -7616,7 +8766,12 @@
         "type": "Private Autonomous",
         "programmes": [
           "PGDM",
-          "Executive MBA"
+          "Executive MBA",
+          "MBA — Finance",
+          "MBA — Marketing",
+          "MBA — Human Resource Management",
+          "MBA — Business Analytics",
+          "Ph.D. Management"
         ],
         "photo": "/college_photos/loyola-institute-of-business-administration-liba.jpg",
         "note": "AICTE approved",
@@ -7630,7 +8785,12 @@
         "type": "Private",
         "programmes": [
           "PGDM",
-          "PGPM"
+          "PGPM",
+          "MBA — Finance",
+          "MBA — Marketing",
+          "MBA — Human Resource Management",
+          "MBA — Business Analytics",
+          "Ph.D. Management"
         ],
         "photo": "/college_photos/great-lakes-institute-of-management.jpg",
         "note": "AMBA & AACSB accredited",
@@ -7643,7 +8803,12 @@
         "state": "Tamil Nadu",
         "type": "Deemed",
         "programmes": [
-          "MBA"
+          "MBA",
+          "MBA — Finance",
+          "MBA — Marketing",
+          "MBA — Human Resource Management",
+          "MBA — Business Analytics",
+          "Ph.D. Management"
         ],
         "photo": "/college_photos/amrita-school-of-business.jpg",
         "note": "Amrita Vishwa Vidyapeetham",
@@ -7657,7 +8822,11 @@
         "type": "Deemed",
         "programmes": [
           "BBA",
-          "MBA"
+          "MBA",
+          "MBA — Finance",
+          "MBA — Marketing",
+          "MBA — Human Resource Management",
+          "MBA — Business Analytics"
         ],
         "photo": "/images/campus-engineering.jpg",
         "note": "SRMIST Deemed University",
@@ -7671,7 +8840,11 @@
         "type": "Deemed",
         "programmes": [
           "BBA",
-          "MBA"
+          "MBA",
+          "MBA — Finance",
+          "MBA — Marketing",
+          "MBA — Human Resource Management",
+          "MBA — Business Analytics"
         ],
         "photo": "/college_photos/christ-university-school-of-business-management.jpg",
         "note": "NAAC A+ accredited"
@@ -7691,7 +8864,8 @@
         "programmes": [
           "B.A. LL.B. (Hons)",
           "B.Com. LL.B. (Hons)",
-          "LL.B."
+          "LL.B.",
+          "LL.M."
         ],
         "photo": "/images/campus-engineering.jpg",
         "note": "Tamil Nadu Dr. Ambedkar Law University",
@@ -7733,7 +8907,8 @@
         "programmes": [
           "B.A. LL.B. (Hons)",
           "B.Com. LL.B. (Hons)",
-          "B.B.A. LL.B. (Hons)"
+          "B.B.A. LL.B. (Hons)",
+          "LL.M."
         ],
         "photo": "/images/campus-engineering.jpg",
         "note": "CLAT / 10+2 merit"
@@ -7746,7 +8921,8 @@
         "type": "Deemed",
         "programmes": [
           "B.A. LL.B. (Hons)",
-          "B.B.A. LL.B. (Hons)"
+          "B.B.A. LL.B. (Hons)",
+          "LL.M."
         ],
         "photo": "/college_photos/vit-school-of-law.jpg",
         "note": "BCI approved",
@@ -7760,7 +8936,8 @@
         "type": "Deemed",
         "programmes": [
           "B.A. LL.B. (Hons)",
-          "B.B.A. LL.B. (Hons)"
+          "B.B.A. LL.B. (Hons)",
+          "LL.M."
         ],
         "photo": "/images/campus-engineering.jpg",
         "note": "SIMATS Deemed University",
@@ -7780,7 +8957,10 @@
         "type": "Government University",
         "programmes": [
           "B.Sc. (Hons) Agriculture",
-          "B.Tech. Agricultural Engineering"
+          "B.Tech. Agricultural Engineering",
+          "M.Sc. Agriculture",
+          "B.Sc. (Hons) Horticulture",
+          "B.Sc. (Hons) Forestry"
         ],
         "photo": "/college_photos/agricultural-college-and-research-institute-tnau.jpg",
         "note": "TNAU Merit Counselling",
@@ -7793,7 +8973,8 @@
         "state": "Tamil Nadu",
         "type": "Government",
         "programmes": [
-          "B.Sc. (Hons) Agriculture"
+          "B.Sc. (Hons) Agriculture",
+          "M.Sc. Agriculture"
         ],
         "photo": "/college_photos/agricultural-college-and-research-institute-madurai.jpg",
         "note": "Constituent college of TNAU"
@@ -7805,7 +8986,8 @@
         "state": "Tamil Nadu",
         "type": "Government",
         "programmes": [
-          "B.Sc. (Hons) Agriculture"
+          "B.Sc. (Hons) Agriculture",
+          "M.Sc. Agriculture"
         ],
         "photo": "/images/campus-engineering.jpg",
         "note": "Constituent college of TNAU"
@@ -7831,7 +9013,8 @@
         "type": "Deemed",
         "programmes": [
           "B.Sc. (Hons) Agriculture",
-          "B.Sc. (Hons) Horticulture"
+          "B.Sc. (Hons) Horticulture",
+          "M.Sc. Agriculture"
         ],
         "photo": "/images/campus-engineering.jpg",
         "note": "SRMIST Deemed University",
@@ -7863,7 +9046,9 @@
         "state": "Tamil Nadu",
         "type": "Government University",
         "programmes": [
-          "B.V.Sc. & A.H."
+          "B.V.Sc. & A.H.",
+          "M.V.Sc.",
+          "Ph.D. Veterinary Science"
         ],
         "photo": "/college_photos/madras-veterinary-college-tanuvas.jpg",
         "note": "TANUVAS & VCI counselling"
@@ -7875,7 +9060,9 @@
         "state": "Tamil Nadu",
         "type": "Government",
         "programmes": [
-          "B.V.Sc. & A.H."
+          "B.V.Sc. & A.H.",
+          "M.V.Sc.",
+          "Ph.D. Veterinary Science"
         ],
         "photo": "/images/campus-medical.jpg",
         "note": "Constituent college of TANUVAS"
@@ -7887,7 +9074,9 @@
         "state": "Tamil Nadu",
         "type": "Government",
         "programmes": [
-          "B.V.Sc. & A.H."
+          "B.V.Sc. & A.H.",
+          "M.V.Sc.",
+          "Ph.D. Veterinary Science"
         ],
         "photo": "/images/campus-medical.jpg",
         "note": "Constituent college of TANUVAS"
@@ -7899,7 +9088,8 @@
         "state": "Tamil Nadu",
         "type": "Government",
         "programmes": [
-          "B.V.Sc. & A.H."
+          "B.V.Sc. & A.H.",
+          "M.V.Sc."
         ],
         "photo": "/images/campus-medical.jpg",
         "note": "Constituent college of TANUVAS"
@@ -7911,7 +9101,9 @@
         "state": "Puducherry",
         "type": "Government",
         "programmes": [
-          "B.V.Sc. & A.H."
+          "B.V.Sc. & A.H.",
+          "M.V.Sc.",
+          "Ph.D. Veterinary Science"
         ],
         "photo": "/images/campus-medical.jpg",
         "note": "CENTAC & VCI counselling"
@@ -7930,7 +9122,8 @@
         "type": "Government University",
         "programmes": [
           "B.Arch",
-          "B.Plan"
+          "B.Plan",
+          "M.Arch"
         ],
         "photo": "/college_photos/school-of-architecture-and-planning-sap-anna-university.jpg",
         "note": "TNEA / NATA counselling"
@@ -7942,7 +9135,8 @@
         "state": "Tamil Nadu",
         "type": "Government (INI)",
         "programmes": [
-          "B.Arch"
+          "B.Arch",
+          "M.Arch"
         ],
         "photo": "/college_photos/nit-tiruchirappalli-department-of-architecture.jpg",
         "note": "JoSAA / JEE Main Paper 2",
@@ -7955,7 +9149,8 @@
         "state": "Tamil Nadu",
         "type": "Government Aided",
         "programmes": [
-          "B.Arch"
+          "B.Arch",
+          "M.Arch"
         ],
         "photo": "/images/campus-engineering.jpg",
         "note": "COA approved, NATA merit",
@@ -7969,7 +9164,8 @@
         "type": "Deemed",
         "programmes": [
           "B.Arch",
-          "B.Des"
+          "B.Des",
+          "M.Arch"
         ],
         "photo": "/images/campus-engineering.jpg",
         "note": "COA approved",
@@ -7982,7 +9178,8 @@
         "state": "Tamil Nadu",
         "type": "Deemed",
         "programmes": [
-          "B.Arch"
+          "B.Arch",
+          "M.Arch"
         ],
         "photo": "/images/campus-engineering.jpg",
         "note": "COA approved",
@@ -8163,7 +9360,9 @@
         "state": "Tamil Nadu",
         "type": "Central Government",
         "programmes": [
-          "B.Sc. Hospitality & Hotel Administration"
+          "B.Sc. Hospitality & Hotel Administration",
+          "M.Sc. Hospitality Administration",
+          "Diploma in Food Production & Bakery"
         ],
         "photo": "/images/campus-engineering.jpg",
         "note": "NCHM JEE counselling"
@@ -8175,7 +9374,9 @@
         "state": "Tamil Nadu",
         "type": "Deemed",
         "programmes": [
-          "B.Sc. Hotel & Catering Management"
+          "B.Sc. Hotel & Catering Management",
+          "M.Sc. Hospitality Administration",
+          "Diploma in Food Production & Bakery"
         ],
         "photo": "/images/campus-engineering.jpg",
         "note": "SRMIST Deemed University",
@@ -8188,7 +9389,9 @@
         "state": "Tamil Nadu",
         "type": "Deemed",
         "programmes": [
-          "B.Sc. Hotel & Catering Management"
+          "B.Sc. Hotel & Catering Management",
+          "M.Sc. Hospitality Administration",
+          "Diploma in Food Production & Bakery"
         ],
         "photo": "/college_photos/vels-school-of-hotel-catering-management.jpg",
         "note": "VISTAS Deemed University",

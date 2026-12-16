@@ -11,6 +11,7 @@ const tamilFont = Noto_Sans_Tamil({ subsets: ["tamil"], variable: "--font-noto-t
 export const metadata: Metadata = {
   title: { default: "Future Step Global Edu Services", template: "%s | Future Step Global Edu Services" },
   description: "Education admission guidance for students and parents exploring MBBS, BDS, Engineering and other courses in Tamil Nadu, Puducherry and Bengaluru.",
+  icons: { icon: "/images/logo-emblem.png", shortcut: "/images/logo-emblem.png", apple: "/images/logo-emblem.png" },
   openGraph: { type: "website", siteName: "Future Step Global Edu Services", title: "Future Step Global Edu Services", description: "Education admission guidance in Tamil Nadu, Puducherry and Bengaluru." },
   twitter: { card: "summary_large_image", title: "Future Step Global Edu Services", description: "Education admission guidance in South India." },
 };

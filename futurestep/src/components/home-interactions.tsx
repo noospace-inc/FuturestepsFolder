@@ -356,6 +356,13 @@ export function CourseScroller() {
     };
     return map[course] ?? "/images/campus-placeholder.webp";
   };
+  const courseSlugMap: Record<string, string> = {
+    "Allied Health Science": "allied-health-science",
+    "Arts & Science": "arts-science",
+    "Hotel Management": "hotel-management",
+  };
+  const courseHref = (course: string) =>
+    `/courses/${courseSlugMap[course] ?? course.toLowerCase().replace(/\s+/g, "-")}`;
   const shouldLoop = visibleCourses.length >= 4;
   const displayCourses = shouldLoop ? [...visibleCourses, ...visibleCourses] : visibleCourses;
   return <>
@@ -364,9 +371,9 @@ export function CourseScroller() {
       {visibleCourses.length ? (
         <div className={`course-scroller-track${shouldLoop ? " is-animated" : ""}`}>
           {displayCourses.map((course, index) => (
-            <a
+            <Link
               className="course-tile"
-              href="#enquiry"
+              href={courseHref(course)}
               key={`${course}-${index}`}
               aria-hidden={shouldLoop && index >= visibleCourses.length ? true : undefined}
               tabIndex={shouldLoop && index >= visibleCourses.length ? -1 : undefined}
@@ -375,7 +382,7 @@ export function CourseScroller() {
               <span className="tile-number" aria-hidden="true">{String((index % visibleCourses.length) + 1).padStart(2, "0")}</span>
               <strong>{course}</strong>
               <span className="tile-arrow" aria-hidden="true"><ArrowUpRightIcon /></span>
-            </a>
+            </Link>
           ))}
         </div>
       ) : <p className="course-empty">No exact course tile for this search. Contact us and we’ll help you find the right option.</p>}

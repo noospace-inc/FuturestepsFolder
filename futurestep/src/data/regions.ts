@@ -17,8 +17,8 @@ export const studyRegions: StudyRegion[] = [
       "Compare Government, Private, and Deemed institutions through TN Medical Selection, TNEA, and MCC counselling.",
       "Review eligibility, cut-offs, and fee categories before finalising your choice list.",
     ],
-    photo: "/images/campus-engineering.jpg",
-    photoAlt: "College campus in Tamil Nadu",
+    photo: "/images/destinations/tamil-nadu.jpg",
+    photoAlt: "Meenakshi Amman Temple, Madurai — Tamil Nadu",
   },
   {
     slug: "puducherry",
@@ -29,8 +29,8 @@ export const studyRegions: StudyRegion[] = [
       "Admissions are routed through CENTAC Puducherry and MCC All India counselling based on NEET UG merit.",
       "Compare campus facilities, clinical exposure, and fee structures before applying.",
     ],
-    photo: "/images/campus-medical.jpg",
-    photoAlt: "Medical college campus in Puducherry",
+    photo: "/images/destinations/puducherry.jpg",
+    photoAlt: "Matrimandir, Auroville — Puducherry",
   },
   {
     slug: "karnataka-bengaluru",
@@ -41,8 +41,8 @@ export const studyRegions: StudyRegion[] = [
       "Admissions are conducted through KEA (KCET / NEET), COMEDK UGET, MCC, and university counselling.",
       "Evaluate specialisations, accreditation, and placement ecosystems with guided support.",
     ],
-    photo: "/images/campus-dental.jpg",
-    photoAlt: "University campus in Bengaluru",
+    photo: "/images/destinations/bengaluru.jpg",
+    photoAlt: "Vidhana Soudha, Bengaluru — Karnataka",
   },
 ];
 
