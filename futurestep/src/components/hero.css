@@ -791,28 +791,59 @@
     width: 100%;
   }
 
-  .fs-campus-slot,
-  .fs-courses-slot {
-    display: none;
-  }
-
   .fs-collage {
     max-width: 350px;
-    min-height: 385px;
+    min-height: 390px;
+  }
+
+  .fs-campus-slot {
+    top: 88px;
+    left: 4px;
+  }
+
+  .fs-campus-card {
+    width: 152px;
+    height: 98px;
+    border-width: 3px;
+    border-radius: 12px;
+  }
+
+  .fs-courses-slot {
+    top: 0;
+    left: 10px;
+  }
+
+  .fs-courses-card {
+    width: 148px;
+    padding: 9px 10px;
+    border-radius: 12px;
+  }
+
+  .fs-card-title {
+    margin-bottom: 6px;
+    font-size: 10px;
+  }
+
+  .fs-course-toggles {
+    gap: 5px;
+  }
+
+  .fs-course-toggles li {
+    font-size: 10px;
   }
 
   .fs-navy-slot {
-    right: 6px;
-    bottom: 16px;
-    width: 84%;
-    height: 265px;
+    right: 4px;
+    bottom: 14px;
+    width: 74%;
+    height: 245px;
   }
 
   .fs-student-slot {
-    right: 14px;
-    bottom: 16px;
-    width: 78%;
-    height: 315px;
+    right: 12px;
+    bottom: 14px;
+    width: 68%;
+    height: 300px;
   }
 
   .fs-counsellors-slot {

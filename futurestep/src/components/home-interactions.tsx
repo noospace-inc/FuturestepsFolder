@@ -288,15 +288,13 @@ export function StudySearch() {
         <div className="popular-marquee-wrap">
           <div className="popular-marquee-track">
             {[...popular, ...popular].map((item, index) => (
-              <button
+              <span
                 key={`${item}-${index}`}
+                className="popular-course-item"
                 aria-hidden={index >= popular.length || undefined}
-                tabIndex={index >= popular.length ? -1 : undefined}
-                onClick={() => { setCourse(item); search(item); }}
               >
                 {item}
-                <span aria-hidden="true"><ArrowUpRightIcon /></span>
-              </button>
+              </span>
             ))}
           </div>
         </div>
@@ -308,15 +306,13 @@ export function StudySearch() {
         <div className="popular-marquee-wrap">
           <div className="popular-marquee-track popular-marquee-reverse">
             {[...popularAreas, ...popularAreas].map((area, index) => (
-              <Link
+              <span
                 key={`${area.name}-${index}`}
-                href={area.href}
+                className="popular-area-item"
                 aria-hidden={index >= popularAreas.length || undefined}
-                tabIndex={index >= popularAreas.length ? -1 : undefined}
               >
                 {area.name}
-                <span aria-hidden="true"><ArrowUpRightIcon /></span>
-              </Link>
+              </span>
             ))}
           </div>
         </div>

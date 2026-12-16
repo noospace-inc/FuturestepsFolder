@@ -266,16 +266,12 @@
 .popular-marquee-wrap { flex: 1 1 auto; min-width: 0; overflow: hidden; }
 .popular-marquee-track { display: flex; width: max-content; align-items: center; animation: marquee 22s linear infinite; }
 .popular-marquee-wrap:hover .popular-marquee-track, .popular-marquee-wrap:focus-within .popular-marquee-track { animation-play-state: paused; }
-.popular-searches button { display: inline-flex; min-width: 44px; min-height: 44px; align-items: center; gap: 6px; border: 0; background: none; padding: 8px 22px; color: var(--ink); cursor: pointer; font-family: var(--font-display); font-size: 14px; font-weight: 600; white-space: nowrap; }
-.popular-searches button:hover { color: var(--navy); }
-.popular-searches button span { color: var(--navy); font-size: 13px; }
+.popular-course-item { display: inline-flex; min-height: 44px; align-items: center; padding: 8px 22px; color: var(--ink); font-family: var(--font-display); font-size: 14px; font-weight: 600; white-space: nowrap; }
 .popular-areas { border-top: 1px solid #26292e; background: var(--ink); color: white; }
 .popular-areas-label { flex: 0 0 auto; color: var(--copper); font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
 .popular-marquee-reverse { animation: marquee-reverse 24s linear infinite; }
 @keyframes marquee-reverse { from { transform: translateX(-50%); } to { transform: translateX(0); } }
-.popular-areas a { display: inline-flex; min-width: 44px; min-height: 44px; align-items: center; gap: 6px; padding: 8px 22px; color: #f0f0ef; font-family: var(--font-display); font-size: 14px; font-weight: 600; white-space: nowrap; }
-.popular-areas a:hover { color: var(--cyan); }
-.popular-areas a span { color: var(--cyan); font-size: 13px; }
+.popular-area-item { display: inline-flex; min-height: 44px; align-items: center; padding: 8px 22px; color: #f0f0ef; font-family: var(--font-display); font-size: 14px; font-weight: 600; white-space: nowrap; }
 .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; column-gap: clamp(40px, 8vw, 115px); align-items: center; }
 .about-copy { grid-row: 1; }
 .about-copy .section-header { margin-bottom: 22px; }
