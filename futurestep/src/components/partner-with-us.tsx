@@ -2,6 +2,7 @@
 
 import { ArrowUpRightIcon, ArrowRightIcon } from "@/components/icons";
 import { useState, type FormEvent } from "react";
+import { buildPartnerWhatsAppUrl } from "@/lib/whatsapp";
 
 const audiences = [
   {
@@ -92,10 +93,11 @@ function PartnerRegistrationForm({ partnerType, onPartnerTypeChange }: { partner
     event.preventDefault();
     setStatus("Sending registration…");
     const form = event.currentTarget;
+    const payload = Object.fromEntries(new FormData(form).entries());
     try {
-      const response = await fetch("/api/partner-registration", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(Object.fromEntries(new FormData(form).entries())) });
+      const response = await fetch("/api/partner-registration", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
       const result = await response.json();
-      if (response.ok) { window.location.assign("/thank-you/partner"); return; }
+      if (response.ok) { window.location.assign(buildPartnerWhatsAppUrl(payload)); return; }
       setStatus(result.error ?? "Please review the form and try again.");
     } catch { setStatus("Unable to send right now. Please try again."); }
   }

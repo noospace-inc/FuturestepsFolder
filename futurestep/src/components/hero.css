@@ -751,7 +751,7 @@
   }
 }
 
-/* Mobile (< 768px): single column, text first, student card + pill + counsellors only */
+/* Mobile (< 768px): animation first, then copy, student card + pill + counsellors only */
 @media (max-width: 767px) {
   .fs-hero {
     min-height: auto;
@@ -759,9 +759,9 @@
   }
 
   .fs-hero-orbits-bg {
-    top: auto;
+    top: 24px;
     right: 50%;
-    bottom: 24px;
+    bottom: auto;
     width: 110vw;
     transform: translateX(50%);
   }
@@ -769,6 +769,10 @@
   .fs-hero-grid {
     grid-template-columns: 1fr;
     gap: 30px;
+  }
+
+  .fs-visual-col {
+    order: -1;
   }
 
   .fs-h1 {

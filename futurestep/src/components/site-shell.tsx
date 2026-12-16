@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState, type FormEvent, type HTMLAttributes } from "react";
 import siteData from "@/data/site.json";
+import { buildEnquiryWhatsAppUrl } from "@/lib/whatsapp";
 
 const courses = siteData.courses;
 const states = siteData.destinations.map((destination) => destination.name);
@@ -162,7 +163,7 @@ export function EnquiryDrawer({
           window.setTimeout(() => window.print(), 180);
           return;
         }
-        window.location.assign("/thank-you/enquiry");
+        window.location.assign(buildEnquiryWhatsAppUrl(payload));
         return;
       }
       setStatus(result.error ?? "Please check the form and try again.");
@@ -181,7 +182,6 @@ export function EnquiryDrawer({
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" strokeWidth="1.9"/><circle cx="12" cy="12" r="4" stroke="currentColor" strokeWidth="1.9"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg>
       </a>
     </div>
-    <div className="mobile-action-bar"><a href={phoneHref} aria-label="Call Future Step" aria-disabled={!siteData.contact.phone}>Call</a><a href={wa} target={siteData.contact.whatsapp ? "_blank" : undefined} rel="noreferrer">WhatsApp</a><button onClick={onOpen}>Enquire Now</button></div>
     {open && <div className="drawer-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) onClose(); }}>
       <aside ref={drawerRef} className="enquiry-drawer" role="dialog" aria-modal="true" aria-labelledby="enquiry-heading"><div className="drawer-top"><div><p className="eyebrow">{downloadPdfOnSuccess ? "Download college list (PDF)" : "Start a conversation"}</p><h2 id="enquiry-heading" className="display">{downloadPdfOnSuccess ? "Fill course details to download" : "Enquire now"}</h2></div><button className="drawer-close" onClick={onClose} aria-label="Close enquiry form"><CloseIcon /></button></div>
         <form key={`${prefillCourse}-${prefillCollege}-${downloadPdfOnSuccess}`} className="enquiry-form" onSubmit={submit}>
@@ -194,5 +194,5 @@ export function EnquiryDrawer({
 }
 
 function Field({ label, name, type = "text", required = false, autoComplete, inputMode, as = "input", options = [], className = "", defaultValue = "" }: { label: string; name: string; type?: string; required?: boolean; autoComplete?: string; inputMode?: HTMLAttributes<HTMLInputElement>["inputMode"]; as?: "input" | "select" | "textarea"; options?: string[]; className?: string; defaultValue?: string }) {
-  return <div className={`field ${className}`}><label htmlFor={`enquiry-${name}`}>{label}{required && <span aria-hidden="true"> *</span>}</label>{as === "select" ? <select id={`enquiry-${name}`} name={name} defaultValue=""><option value="">Select {label.toLowerCase()}</option>{options.map((option) => <option key={option}>{option}</option>)}</select> : as === "textarea" ? <textarea id={`enquiry-${name}`} name={name} defaultValue={defaultValue} /> : <input id={`enquiry-${name}`} name={name} type={type} required={required} autoComplete={autoComplete} inputMode={inputMode} defaultValue={defaultValue} />}</div>;
+  return <div className={`field ${className}`}><label htmlFor={`enquiry-${name}`}>{label}{required && <span aria-hidden="true"> *</span>}</label>{as === "select" ? <select id={`enquiry-${name}`} name={name} defaultValue={defaultValue}><option value="">Select {label.toLowerCase()}</option>{options.map((option) => <option key={option}>{option}</option>)}</select> : as === "textarea" ? <textarea id={`enquiry-${name}`} name={name} defaultValue={defaultValue} /> : <input id={`enquiry-${name}`} name={name} type={type} required={required} autoComplete={autoComplete} inputMode={inputMode} defaultValue={defaultValue} />}</div>;
 }

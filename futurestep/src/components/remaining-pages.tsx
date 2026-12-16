@@ -3,6 +3,7 @@
 import { ArrowRightIcon } from "@/components/icons";
 import Link from "next/link";
 import { useMemo, useState, type FormEvent } from "react";
+import { buildPartnerWhatsAppUrl } from "@/lib/whatsapp";
 
 type Post = { slug: string; title: string; category: string; date: string; excerpt: string; body: string };
 export function BlogListing({ posts }: { posts: Post[] }) {
@@ -27,8 +28,8 @@ export function FAQSearch({ groups }: { groups: { name: string; items: { questio
 export function PartnerRegistrationForm() {
   const [status, setStatus] = useState("");
   async function submit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault(); setStatus("Sending registration…"); const form = event.currentTarget;
-    try { const response = await fetch("/api/partner-registration", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(Object.fromEntries(new FormData(form).entries())) }); const result = await response.json(); if (!response.ok) { setStatus(result.error || "Please check your details and try again."); return; } window.location.assign("/thank-you/partner"); } catch { setStatus("We could not send your details. Please try again."); }
+    event.preventDefault(); setStatus("Sending registration…"); const form = event.currentTarget; const payload = Object.fromEntries(new FormData(form).entries());
+    try { const response = await fetch("/api/partner-registration", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) }); const result = await response.json(); if (!response.ok) { setStatus(result.error || "Please check your details and try again."); return; } window.location.assign(buildPartnerWhatsAppUrl(payload)); } catch { setStatus("We could not send your details. Please try again."); }
   }
   return <form className="enquiry-form" onSubmit={submit}><div className="form-grid">
     <div className="field"><label htmlFor="partner-name">Name *</label><input id="partner-name" name="name" required minLength={2} autoComplete="name" /></div>
