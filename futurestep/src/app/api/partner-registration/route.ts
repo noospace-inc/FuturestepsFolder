@@ -1,4 +1,24 @@
-const partnerTypes = ["Educational Consultants", "College Representatives", "Freelancers", "Referral Partners"];
+import { z } from "zod";
+import { addPartnerLead } from "@/lib/admin-store";
+
+const partnerTypes = ["Educational Consultants", "College Representatives", "Freelancers", "Referral Partners"] as const;
+
+const partnerSchema = z.object({
+  website: z.string().optional(),
+  name: z.string().trim().min(2, "Please enter your name.").max(120),
+  organisation: z.string().trim().max(160).optional(),
+  partnerType: z.enum(partnerTypes),
+  city: z.string().trim().min(1, "Please enter your city.").max(100),
+  state: z.string().trim().min(1, "Please enter your state.").max(100),
+  phone: z.string().trim().max(24),
+  email: z.string().trim().email("Please enter a valid email address."),
+  experience: z.string().trim().max(10).optional(),
+  message: z.string().trim().max(2000).optional(),
+  sourcePage: z.string().trim().max(300).optional(),
+  utmSource: z.string().trim().max(100).optional(),
+  utmMedium: z.string().trim().max(100).optional(),
+  utmCampaign: z.string().trim().max(100).optional(),
+});
 
 export async function POST(request: Request) {
   let body: Record<string, unknown>;
@@ -9,25 +29,38 @@ export async function POST(request: Request) {
   }
 
   if (typeof body.website === "string" && body.website.trim()) {
-    return Response.json({ ok: true, message: "Thanks. Your registration details were received by the demo form." }, { status: 202 });
+    return Response.json({ ok: true }, { status: 202 });
   }
 
-  const name = typeof body.name === "string" ? body.name.trim() : "";
-  const type = typeof body.partnerType === "string" ? body.partnerType : "";
-  const city = typeof body.city === "string" ? body.city.trim() : "";
-  const state = typeof body.state === "string" ? body.state.trim() : "";
-  const phone = typeof body.phone === "string" ? body.phone.trim() : "";
-  const digits = phone.replace(/\D/g, "");
-  const email = typeof body.email === "string" ? body.email.trim() : "";
-  const experience = typeof body.experience === "string" ? body.experience.trim() : "";
+  const parsed = partnerSchema.safeParse(body);
+  if (!parsed.success) {
+    return Response.json({ error: parsed.error.issues[0]?.message || "Please check your registration details." }, { status: 400 });
+  }
 
-  if (name.length < 2) return Response.json({ error: "Please enter your name." }, { status: 400 });
-  if (!partnerTypes.includes(type)) return Response.json({ error: "Please select a partner type." }, { status: 400 });
-  if (!city) return Response.json({ error: "Please enter your city." }, { status: 400 });
-  if (!state) return Response.json({ error: "Please enter your state." }, { status: 400 });
-  if (digits.length < 7 || digits.length > 15) return Response.json({ error: "Please enter a valid phone number." }, { status: 400 });
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return Response.json({ error: "Please enter a valid email address." }, { status: 400 });
-  if (experience && (!Number.isInteger(Number(experience)) || Number(experience) < 0)) return Response.json({ error: "Experience must be a whole number of years, or left blank." }, { status: 400 });
+  const d = parsed.data;
+  const digits = d.phone.replace(/\D/g, "");
+  if (digits.length < 7 || digits.length > 15) {
+    return Response.json({ error: "Please enter a valid phone number." }, { status: 400 });
+  }
+  if (d.experience && (!Number.isInteger(Number(d.experience)) || Number(d.experience) < 0)) {
+    return Response.json({ error: "Experience must be a whole number of years, or left blank." }, { status: 400 });
+  }
 
-  return Response.json({ ok: true, message: "Your details passed validation. Connect partner intake storage before accepting live registrations." }, { status: 202 });
+  const partner = await addPartnerLead({
+    name: d.name,
+    organisation: d.organisation ?? "",
+    partnerType: d.partnerType,
+    city: d.city,
+    state: d.state,
+    phone: d.phone,
+    email: d.email,
+    experience: d.experience ?? "",
+    message: d.message ?? "",
+    sourcePage: d.sourcePage || request.headers.get("referer") || "",
+    utmSource: d.utmSource ?? "",
+    utmMedium: d.utmMedium ?? "",
+    utmCampaign: d.utmCampaign ?? "",
+  });
+
+  return Response.json({ ok: true, id: partner.id, message: "Your partner registration has been recorded." }, { status: 202 });
 }

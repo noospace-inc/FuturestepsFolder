@@ -46,15 +46,36 @@ function AbroadFlag({ code }: { code: string }) {
 }
 
 function BrandLogo({ priority = false }: { priority?: boolean }) {
+  const [logoSrc, setLogoSrc] = useState("/images/Logo copy.png");
+
+  useEffect(() => {
+    let active = true;
+    fetch("/api/site-settings", { cache: "no-store" })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data: { logoUrl?: string } | null) => {
+        if (active && data?.logoUrl) setLogoSrc(data.logoUrl);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  if (logoSrc.startsWith("data:")) {
+    // eslint-disable-next-line @next/next/no-img-element
+    return <img src={logoSrc} alt="Future Step Global Edu Services" className="brand-logo" />;
+  }
+
   return (
     <Image
-      src="/images/Logo copy.png"
+      src={logoSrc}
       alt="Future Step Global Edu Services"
       width={2000}
       height={2000}
       sizes="(max-width: 640px) 80px, 140px"
       quality={75}
       priority={priority}
+      unoptimized={logoSrc !== "/images/Logo copy.png"}
       className="brand-logo"
     />
   );
@@ -173,7 +194,14 @@ export function EnquiryDrawer({
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault(); setStatus("Sending your enquiry…");
     const form = event.currentTarget;
-    const payload = Object.fromEntries(new FormData(form).entries());
+    const params = new URLSearchParams(window.location.search);
+    const payload = {
+      ...Object.fromEntries(new FormData(form).entries()),
+      sourcePage: window.location.pathname,
+      utmSource: params.get("utm_source") ?? "",
+      utmMedium: params.get("utm_medium") ?? "",
+      utmCampaign: params.get("utm_campaign") ?? "",
+    };
     try {
       const response = await fetch("/api/enquiry", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
       const result = await response.json();

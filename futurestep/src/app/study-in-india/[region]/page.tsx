@@ -3,6 +3,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Breadcrumb, SectionHeader } from "@/components/foundation";
+import { DirectorySkeleton } from "@/components/skeletons";
 import { RegionDirectory } from "@/components/region-directory";
 import { studyRegions } from "@/data/regions";
 import { seoMetadata } from "@/data/seo";
@@ -23,15 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default function StudyRegionPage({ params }: Props) {
   return (
-    <Suspense
-      fallback={
-        <div className="study-region-page">
-          <div className="container">
-            <p className="eyebrow">Loading region colleges...</p>
-          </div>
-        </div>
-      }
-    >
+    <Suspense fallback={<DirectorySkeleton />}>
       <StudyRegionContent params={params} />
     </Suspense>
   );

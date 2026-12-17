@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Breadcrumb, EnquiryForm, SectionHeader } from "@/components/foundation";
+import { PageSkeleton } from "@/components/skeletons";
 import { abroadDestinations } from "@/data/abroad";
 import { seoMetadata } from "@/data/seo";
 
@@ -24,15 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default function StudyAbroadCountryPage({ params }: Props) {
   return (
-    <Suspense
-      fallback={
-        <div className="guide-hero">
-          <div className="container">
-            <p className="eyebrow">Loading study abroad destination...</p>
-          </div>
-        </div>
-      }
-    >
+    <Suspense fallback={<PageSkeleton />}>
       <StudyAbroadCountryContent params={params} />
     </Suspense>
   );

@@ -13,5 +13,19 @@
       "binding": "WORKER_SELF_REFERENCE",
       "service": "futurestep-global-edu"
     }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "futurestep-db",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "futurestep-media"
+    }
   ]
 }

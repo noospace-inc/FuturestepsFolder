@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DM_Sans, Noto_Sans_Tamil, Space_Grotesk } from "next/font/google";
 import { SiteFrame } from "@/components/site-frame";
+import Preloader from "@/components/preloader/Preloader";
 import "./globals.css";
 import "./site.css";
 
@@ -18,5 +19,5 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const organization = { "@context": "https://schema.org", "@type": "EducationalOrganization", name: "Future Step Global Edu Services", description: "Education admission guidance for students exploring colleges in Tamil Nadu, Puducherry and Bengaluru.", areaServed: ["Tamil Nadu", "Puducherry", "Bengaluru"], knowsAbout: ["MBBS admissions", "BDS admissions", "Engineering admissions", "College selection", "Career guidance"] };
-  return <html lang="en"><body className={`${displayFont.variable} ${bodyFont.variable} ${tamilFont.variable}`}><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organization).replace(/</g, "\\u003c") }} /><SiteFrame>{children}</SiteFrame></body></html>;
+  return <html lang="en"><body className={`${displayFont.variable} ${bodyFont.variable} ${tamilFont.variable}`}><Preloader /><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organization).replace(/</g, "\\u003c") }} /><SiteFrame>{children}</SiteFrame></body></html>;
 }

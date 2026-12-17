@@ -1,9 +1,12 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { EnquiryDrawer, SiteFooter, SiteHeader } from "@/components/site-shell";
 
 export function SiteFrame({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
+  const isAdminRoute = pathname?.startsWith("/admin");
   const [enquiryOpen, setEnquiryOpen] = useState(false);
   const [prefillCollege, setPrefillCollege] = useState("");
   const [prefillCourse, setPrefillCourse] = useState("");
@@ -68,5 +71,8 @@ export function SiteFrame({ children }: { children: React.ReactNode }) {
     };
   }, []);
   const openEnquiry = () => { setPrefillCollege(""); setPrefillCourse(""); setDownloadPdfOnSuccess(false); setEnquiryOpen(true); };
+  if (isAdminRoute) {
+    return <main id="main-content">{children}</main>;
+  }
   return <><a className="skip-link" href="#main-content">Skip to content</a><SiteHeader onEnquire={openEnquiry} /><main id="main-content">{children}</main><SiteFooter /><EnquiryDrawer open={enquiryOpen} prefillCollege={prefillCollege} prefillCourse={prefillCourse} downloadPdfOnSuccess={downloadPdfOnSuccess} onClose={() => setEnquiryOpen(false)} onOpen={openEnquiry} /></>;
 }

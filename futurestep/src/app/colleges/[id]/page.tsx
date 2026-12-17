@@ -4,9 +4,14 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Breadcrumb } from "@/components/foundation";
+import { CollegeDetailSkeleton } from "@/components/skeletons";
 import { CollegeContactCard } from "@/components/college-contact-card";
-import { allDetailedColleges, getCollegeById } from "@/data/college-lookup";
+import { FeeStructureDownloadButton } from "@/components/fee-structure-download";
+import { allDetailedColleges } from "@/data/college-lookup";
+import { getPublicCollegeById } from "@/lib/admin-store";
 import { seoMetadata } from "@/data/seo";
+
+export const revalidate = 60;
 
 type Props = { params: Promise<{ id: string }> };
 
@@ -16,7 +21,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { id } = await params;
-  const college = getCollegeById(id);
+  const college = await getPublicCollegeById(id);
   return college
     ? seoMetadata(
         `${college.name} — ${college.programme} Admissions`,
@@ -27,15 +32,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default function CollegeDetailPage({ params }: Props) {
   return (
-    <Suspense
-      fallback={
-        <div className="college-page">
-          <div className="container">
-            <p className="eyebrow">Loading college details...</p>
-          </div>
-        </div>
-      }
-    >
+    <Suspense fallback={<CollegeDetailSkeleton />}>
       <CollegeDetailContent params={params} />
     </Suspense>
   );
@@ -43,7 +40,7 @@ export default function CollegeDetailPage({ params }: Props) {
 
 async function CollegeDetailContent({ params }: Props) {
   const { id } = await params;
-  const college = getCollegeById(id);
+  const college = await getPublicCollegeById(id);
   if (!college) notFound();
 
   const photoSrc = college.photo ?? "/images/campus-placeholder.webp";
@@ -139,10 +136,29 @@ async function CollegeDetailContent({ params }: Props) {
                 ))}
               </tbody>
             </table>
-            <div className="college-back-links">
+            <div
+              className="college-back-links"
+              style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: "12px" }}
+            >
               <Link href={college.courseHref} className="text-link">
                 ← Back to {college.programme} colleges
               </Link>
+              <FeeStructureDownloadButton
+                id={college.id}
+                name={college.name}
+                programme={college.programme}
+                city={college.city}
+                state={college.state}
+                type={college.type}
+                category={college.category}
+                counselling={college.counselling}
+                duration={college.duration}
+                eligibility={college.eligibility}
+                entrance={college.entrance}
+                recognition={college.recognition}
+                fees={college.fees}
+                programmes={college.programmes}
+              />
             </div>
           </div>
 

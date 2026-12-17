@@ -5,16 +5,17 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Accordion, AdmissionTimeline, Breadcrumb, EnquiryForm, SectionHeader } from "@/components/foundation";
+import { DirectorySkeleton } from "@/components/skeletons";
 import { CourseCollegeFilter, type CourseCollegeItem } from "@/components/course-college-filter";
 import type { Course } from "@/components/course-directory";
 import courses from "@data/courses.json";
-import collegeDirectory from "@data/colleges.json";
+import { getPublicCourseColleges, getPublicCourses } from "@/lib/admin-store";
 import { seoMetadata } from "@/data/seo";
 
+export const dynamic = "force-dynamic";
+
 type Props = { params: Promise<{ slug: string }> };
-type CollegeBucket = { programme: string; sourceStatus: string; colleges: CourseCollegeItem[] };
 const allCourses = courses as Course[];
-const collegeBuckets = collegeDirectory as Record<string, CollegeBucket>;
 
 export function generateStaticParams() {
   return allCourses.map((course) => ({ slug: course.slug }));
@@ -37,15 +38,7 @@ const courseFaq = [
 
 export default function CourseDetailPage({ params }: Props) {
   return (
-    <Suspense
-      fallback={
-        <div className="course-detail-page study-region-page">
-          <div className="container">
-            <p className="eyebrow">Loading course colleges...</p>
-          </div>
-        </div>
-      }
-    >
+    <Suspense fallback={<DirectorySkeleton />}>
       <CourseDetailContent params={params} />
     </Suspense>
   );
@@ -53,10 +46,11 @@ export default function CourseDetailPage({ params }: Props) {
 
 async function CourseDetailContent({ params }: Props) {
   const { slug } = await params;
-  const course = allCourses.find((item) => item.slug === slug);
+  const liveCourses = await getPublicCourses();
+  const course = liveCourses.find((item) => item.slug === slug) ?? allCourses.find((item) => item.slug === slug);
   if (!course) notFound();
 
-  const collegeBucket = collegeBuckets[slug];
+  const liveColleges = await getPublicCourseColleges(slug);
   const counsellingBody =
     slug === "medical" || slug === "dental"
       ? "TN Medical Selection / CENTAC / KEA / MCC Counselling"
@@ -80,7 +74,7 @@ async function CourseDetailContent({ params }: Props) {
       </div>
     </section>
 
-    <section className="region-college-directory" id="colleges"><div className="container"><SectionHeader number="01" label="College directory" before="Find a college for your" accent="course" />{collegeBucket && collegeBucket.colleges.length ? <CourseCollegeFilter colleges={collegeBucket.colleges} heading={slug === "engineering" ? "Engineering college lists" : `${collegeBucket.programme} college list`} defaultCounselling={counsellingBody} /> : <div className="college-data-pending"><p>Colleges list coming soon - enquire now.</p><Link className="text-link" href="#enquiry">Enquire now <span aria-hidden="true"><ArrowRightIcon /></span></Link></div>}</div></section>
+    <section className="region-college-directory" id="colleges"><div className="container"><SectionHeader number="01" label="College directory" before="Find a college for your" accent="course" />{liveColleges.length ? <CourseCollegeFilter colleges={liveColleges as CourseCollegeItem[]} heading={slug === "engineering" ? "Engineering college lists" : `${course.name} college list`} defaultCounselling={counsellingBody} /> : <div className="college-data-pending"><p>Colleges list coming soon - enquire now.</p><Link className="text-link" href="#enquiry">Enquire now <span aria-hidden="true"><ArrowRightIcon /></span></Link></div>}</div></section>
 
     <section className="course-admission-section"><div className="container"><SectionHeader number="02" label="Admission process" before="A clear sequence of" accent="next steps" /><AdmissionTimeline steps={admissionSteps} note="Admission steps and timelines vary by course, counselling body, and academic year." /></div></section>
 

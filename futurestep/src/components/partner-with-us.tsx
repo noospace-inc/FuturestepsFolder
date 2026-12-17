@@ -93,7 +93,14 @@ function PartnerRegistrationForm({ partnerType, onPartnerTypeChange }: { partner
     event.preventDefault();
     setStatus("Sending registration…");
     const form = event.currentTarget;
-    const payload = Object.fromEntries(new FormData(form).entries());
+    const params = new URLSearchParams(window.location.search);
+    const payload = {
+      ...Object.fromEntries(new FormData(form).entries()),
+      sourcePage: window.location.pathname,
+      utmSource: params.get("utm_source") ?? "",
+      utmMedium: params.get("utm_medium") ?? "",
+      utmCampaign: params.get("utm_campaign") ?? "",
+    };
     try {
       const response = await fetch("/api/partner-registration", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
       const result = await response.json();

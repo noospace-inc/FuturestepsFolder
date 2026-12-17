@@ -1,0 +1,201 @@
+.wrapper {
+  --cap-navy: #0B1F4B;
+  --cap-cyan: #4FD8E8;
+  --cap-gold: #C98B4A;
+  --cap-size: 100px;
+  --cap-spin-duration: 1.8s;
+  --cap-tassel-duration: 1.2s;
+  --cap-orbit-duration: 4s;
+  --cap-exit-duration: 300ms;
+
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  opacity: 1;
+  transform: scale(1);
+  transition:
+    opacity var(--cap-exit-duration) ease,
+    transform var(--cap-exit-duration) ease;
+}
+
+.leaving {
+  opacity: 0;
+  transform: scale(0.92);
+}
+
+.card {
+  width: 160px;
+  padding: 20px 16px 16px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(79, 216, 232, 0.35);
+  box-shadow:
+    0 16px 40px rgba(11, 31, 75, 0.14),
+    0 0 0 1px rgba(11, 31, 75, 0.04);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.stage {
+  position: relative;
+  width: var(--cap-size);
+  height: var(--cap-size);
+  display: grid;
+  place-items: center;
+  perspective: 600px;
+}
+
+.orbit {
+  position: absolute;
+  inset: 4px;
+  width: calc(var(--cap-size) - 8px);
+  height: calc(var(--cap-size) - 8px);
+  animation: capOrbit var(--cap-orbit-duration) linear infinite;
+  will-change: transform;
+}
+
+.capWrap {
+  width: 76px;
+  height: 76px;
+  transform-style: preserve-3d;
+  animation: capSpin var(--cap-spin-duration) ease-in-out infinite;
+  will-change: transform;
+}
+
+.capSvg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+
+.tasselGroup {
+  transform-origin: 50px 35px;
+  animation: tasselSwing var(--cap-tassel-duration) ease-in-out 0.18s alternate infinite;
+  will-change: transform;
+}
+
+.shadow {
+  width: 56px;
+  height: 8px;
+  margin-top: -6px;
+  border-radius: 999px;
+  background: radial-gradient(closest-side, rgba(11, 31, 75, 0.22), rgba(11, 31, 75, 0));
+  animation: shadowPulse var(--cap-spin-duration) ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.label {
+  margin: 4px 0 0;
+  color: var(--cap-navy);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  display: inline-flex;
+  align-items: center;
+}
+
+.dot1,
+.dot2,
+.dot3 {
+  display: inline-block;
+  opacity: 0;
+  animation: dotFade 1.4s ease-in-out infinite;
+}
+
+.dot2 {
+  animation-delay: 0.25s;
+}
+
+.dot3 {
+  animation-delay: 0.5s;
+}
+
+@keyframes capSpin {
+  0% {
+    transform: rotateY(0deg);
+  }
+  100% {
+    transform: rotateY(360deg);
+  }
+}
+
+@keyframes tasselSwing {
+  0% {
+    transform: rotate(-12deg);
+  }
+  100% {
+    transform: rotate(12deg);
+  }
+}
+
+@keyframes shadowPulse {
+  0%,
+  100% {
+    transform: scaleX(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scaleX(0.48);
+    opacity: 0.35;
+  }
+}
+
+@keyframes capOrbit {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes dotFade {
+  0%,
+  20% {
+    opacity: 0;
+  }
+  50%,
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit,
+  .tasselGroup,
+  .shadow,
+  .dot1,
+  .dot2,
+  .dot3 {
+    animation: none;
+  }
+
+  .dot1,
+  .dot2,
+  .dot3 {
+    opacity: 1;
+  }
+
+  .capWrap {
+    animation: capReducedPulse 1.6s ease-in-out infinite;
+  }
+}
+
+@keyframes capReducedPulse {
+  0%,
+  100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
