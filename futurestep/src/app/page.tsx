@@ -7,8 +7,13 @@ import { FeeComparisonChart } from "@/components/fee-comparison-chart";
 import { AnimatedHero } from "@/components/animated-hero";
 import { HomeAnimatedWatermark } from "@/components/home-watermark";
 import { CourseScroller, StudySearch } from "@/components/home-interactions";
+import { HomeBannerCarousel } from "@/components/home-banner-carousel";
+import { BranchesSlider } from "@/components/branches-slider";
 import siteData from "@/data/site.json";
+import { getPublicSiteSettings } from "@/lib/admin-store";
 import { seoMetadata } from "@/data/seo";
+
+export const revalidate = 60;
 export const metadata: Metadata = seoMetadata("Education Guidance for Your Next Step", "Explore MBBS admission in Tamil Nadu, BDS colleges in Tamil Nadu, engineering colleges in Coimbatore and other course guidance across South India.");
 
 const serviceRows = [
@@ -63,11 +68,14 @@ const logoRows = [
   { items: [...institutionLogos.slice(14), ...institutionLogos.slice(0, 14)], variant: "sm", direction: "ltr" },
 ] as const;
 
-export default function HomePage() {
+export default async function HomePage() {
+  const siteSettings = await getPublicSiteSettings();
+  const aboutVideoUrl = siteSettings.aboutVideoUrl || "/images/StoryExport.mp4";
   return <>
     <HomeAnimatedWatermark />
     <AnimatedHero />
     <StudySearch />
+    <HomeBannerCarousel slides={siteSettings.homeBanners} />
 
     <section className="partner-marquee home-section" aria-label="Tie-up colleges">
       <div className="container">
@@ -99,7 +107,7 @@ export default function HomePage() {
     <section className="home-about home-section" id="about">
       <div className="container about-grid">
         <div className="about-copy"><SectionHeader number="01" label="About us" before="Guidance for" accent="what comes next" /><p>Choosing a course and college raises big questions for students and families. Future Step Global Edu Services offers practical guidance through course choices, college options and admission steps across Tamil Nadu, Puducherry and Bengaluru.</p><a className="text-link" href="#contact">Know more about us <span aria-hidden="true"><ArrowRightIcon /></span></a></div>
-        <div className="about-photo"><video src="/images/StoryExport.mp4" autoPlay loop muted playsInline preload="metadata" aria-label="Future Step Global Edu Services" /></div>
+        <div className="about-photo"><video src={aboutVideoUrl} autoPlay loop muted playsInline preload="metadata" aria-label="Future Step Global Edu Services" /></div>
         <div className="about-stats"><StatRow items={[{ value: "10K+", label: "Students guided" }, { value: "200+", label: "Tie-up colleges" }]} /></div>
       </div>
     </section>
@@ -139,6 +147,6 @@ export default function HomePage() {
 
     <section className="home-journal home-section section-warm" id="journal"><div className="container journal-grid"><div className="faq-column" id="faq"><SectionHeader number="" label="FAQs" before="Questions from" accent="families" /><Accordion items={faqRows} /><a className="text-link" href="/faqs">Browse all FAQs <span aria-hidden="true"><ArrowRightIcon /></span></a></div></div></section>
 
-    <section className="home-contact home-section" id="enquiry"><div className="container contact-grid"><div className="contact-copy"><SectionHeader number="08" label="Contact / Enquiry" before="Begin your" accent="Future Step" /><p>Tell us what you are considering. A counsellor can help you understand what to explore next.</p><div className="contact-details"><a href={`tel:${siteData.contact.phone.replace(/\s+/g, "")}`}><span>Phone</span>{siteData.contact.phone}</a><a href={`https://wa.me/${siteData.contact.whatsapp.replace(/\D/g, "")}`} target="_blank" rel="noreferrer"><span>WhatsApp</span>{siteData.contact.whatsapp}</a><a href={siteData.contact.website} target="_blank" rel="noreferrer"><span>Website</span>futurestepsedu.in</a><a href="/contact-us"><span>Office Address</span>{siteData.contact.address}</a></div></div><div className="contact-form-panel"><p className="eyebrow">Send an enquiry</p><EnquiryForm /></div></div></section>
+    <section className="home-contact home-section" id="enquiry"><div className="container contact-grid"><div className="contact-copy"><SectionHeader number="08" label="Contact / Enquiry" before="Begin your" accent="Future Step" /><p>Tell us what you are considering. A counsellor can help you understand what to explore next.</p><div className="contact-details"><a href={`tel:${siteData.contact.phone.replace(/\s+/g, "")}`}><span>Phone</span>{siteData.contact.phone}</a><a href={`https://wa.me/${siteData.contact.whatsapp.replace(/\D/g, "")}`} target="_blank" rel="noreferrer"><span>WhatsApp</span>{siteData.contact.whatsapp}</a><a href={siteData.contact.website} target="_blank" rel="noreferrer"><span>Website</span>futurestepsedu.in</a><a href="/contact-us"><span>Office Address</span>{siteData.contact.address}</a></div><BranchesSlider branches={siteSettings.branches ?? siteData.branches} /></div><div className="contact-form-panel"><p className="eyebrow">Send an enquiry</p><EnquiryForm /></div></div></section>
   </>;
 }

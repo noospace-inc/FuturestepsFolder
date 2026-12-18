@@ -143,10 +143,15 @@ export async function getAdminSession(): Promise<AdminSession | null> {
     };
   }
 
-  const row = await db
-    .prepare("SELECT id, username, name, role, active FROM admins WHERE id = ?")
-    .bind(verified.id)
-    .first<{ id: string; username: string; name: string; role: AdminRole; active: number }>();
+  let row: { id: string; username: string; name: string; role: AdminRole; active: number } | null = null;
+  try {
+    row = await db
+      .prepare("SELECT id, username, name, role, active FROM admins WHERE id = ?")
+      .bind(verified.id)
+      .first<{ id: string; username: string; name: string; role: AdminRole; active: number }>();
+  } catch {
+    return null;
+  }
 
   if (!row || row.active !== 1) return null;
 

@@ -3,6 +3,9 @@ export type AbroadDestination = {
   name: string;
   code: string;
   eyebrow: string;
+  heroImage: string;
+  heroAlt: string;
+  mbbsSeats: string;
   overview: string;
   quickFacts: string;
   facts: { label: string; value: string }[];
@@ -15,6 +18,9 @@ export const abroadDestinations: AbroadDestination[] = [
     name: "Russia",
     code: "RU",
     eyebrow: "MBBS in Russia · Top Destination",
+    heroImage: "/abroad/russia.jpg",
+    heroAlt: "Moscow Kremlin Senate at night, Russia",
+    mbbsSeats: "NMC-approved English-medium MBBS seats across 25+ Russian State Medical Universities",
     overview:
       "Russia is one of the most established destinations for Indian students pursuing MBBS abroad, offering globally recognised medical degrees, English-medium programmes, and modern clinical training across leading state medical universities.",
     quickFacts:
@@ -38,6 +44,9 @@ export const abroadDestinations: AbroadDestination[] = [
     name: "Georgia",
     code: "GE",
     eyebrow: "MBBS in Georgia · Top Destination",
+    heroImage: "/abroad/georgia.jpg",
+    heroAlt: "Old Tbilisi, Narikala Fortress and the Bridge of Peace, Georgia",
+    mbbsSeats: "Limited English-medium MBBS (MD) seats across NMC/WFME-listed universities in Tbilisi & Batumi",
     overview:
       "Georgia offers European-standard medical education with modern campuses, English-medium MD (equivalent to MBBS) programmes, and a safe, student-friendly environment in Tbilisi and Batumi.",
     quickFacts:
@@ -61,6 +70,9 @@ export const abroadDestinations: AbroadDestination[] = [
     name: "Uzbekistan",
     code: "UZ",
     eyebrow: "MBBS in Uzbekistan · Top Destination",
+    heroImage: "/abroad/uzbekistan.jpg",
+    heroAlt: "Registan Square in Samarkand, Uzbekistan",
+    mbbsSeats: "Government medical university MBBS seats available for Indian NEET-qualified students",
     overview:
       "Uzbekistan has emerged as a popular choice for affordable MBBS studies abroad, featuring government medical institutes with English-medium curricula and close cultural proximity to India.",
     quickFacts:
@@ -84,6 +96,9 @@ export const abroadDestinations: AbroadDestination[] = [
     name: "Kazakhstan",
     code: "KZ",
     eyebrow: "MBBS in Kazakhstan · Top Destination",
+    heroImage: "/abroad/kazakhstan.jpg",
+    heroAlt: "Shymbulak mountains near Almaty, Kazakhstan",
+    mbbsSeats: "English-medium MBBS seats at National & State Medical Universities in Almaty, Astana & Shymkent",
     overview:
       "Kazakhstan is known for its national and state medical universities offering 5 to 6-year MBBS programmes tailored to international students, with strong clinical infrastructure in Almaty, Astana, and Shymkent.",
     quickFacts:
@@ -107,6 +122,9 @@ export const abroadDestinations: AbroadDestination[] = [
     name: "Kyrgyzstan",
     code: "KG",
     eyebrow: "MBBS in Kyrgyzstan · Top Destination",
+    heroImage: "/abroad/kyrgyzstan.jpg",
+    heroAlt: "Ala-Too Square and Tian Shan Mountains in Bishkek, Kyrgyzstan",
+    mbbsSeats: "Direct MBBS seats across NMC-listed medical universities in Bishkek & Osh",
     overview:
       "Kyrgyzstan is one of the most cost-effective destinations for MBBS abroad, hosting thousands of Indian medical students across recognised universities in Bishkek and Osh.",
     quickFacts:
@@ -130,6 +148,9 @@ export const abroadDestinations: AbroadDestination[] = [
     name: "Tajikistan",
     code: "TJ",
     eyebrow: "MBBS in Tajikistan · Top Destination",
+    heroImage: "/abroad/tajikistan.jpg",
+    heroAlt: "Ismail Somoni Monument and Rudaki Park in Dushanbe, Tajikistan",
+    mbbsSeats: "Government-backed MBBS seats in Dushanbe with dedicated international student quota",
     overview:
       "Tajikistan offers government-backed medical education in Dushanbe with English-medium instruction, affordable fee structures, and practical clinical training in state hospitals.",
     quickFacts:
@@ -152,7 +173,10 @@ export const abroadDestinations: AbroadDestination[] = [
     slug: "philippines",
     name: "Philippines",
     code: "PH",
-    eyebrow: "MBBS / MD in Philippines · Top Destination",
+    eyebrow: "MBBS in Philippines · Top Destination",
+    heroImage: "/abroad/philippines.jpg",
+    heroAlt: "Chocolate Hills in Bohol, Philippines",
+    mbbsSeats: "English-medium MBBS / MD seats in CHED & WDOMS-listed medical colleges",
     overview:
       "The Philippines follows the US-based MD medical education system with 100% English instruction, high USMLE/NExT readiness, and a tropical climate similar to South India.",
     quickFacts:

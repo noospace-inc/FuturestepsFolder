@@ -33,9 +33,16 @@ export async function GET(request: Request) {
     where.push("LOWER(sector) NOT LIKE '%government%' AND LOWER(sector) NOT LIKE '%central%' AND LOWER(sector) NOT LIKE '%aided%' AND LOWER(sector) NOT LIKE '%deemed%'");
   }
   if (q) {
-    where.push("(LOWER(name) LIKE ? OR LOWER(city) LIKE ? OR LOWER(state) LIKE ? OR LOWER(subprogrammes) LIKE ?)");
-    const like = `%${q}%`;
-    params.push(like, like, like, like);
+    const cleanNum = q.replace(/^#/, "");
+    if (/^\d+$/.test(cleanNum)) {
+      where.push("(rowid = ? OR LOWER(name) LIKE ? OR LOWER(city) LIKE ? OR LOWER(state) LIKE ? OR LOWER(subprogrammes) LIKE ?)");
+      const like = `%${q}%`;
+      params.push(Number(cleanNum), like, like, like, like);
+    } else {
+      where.push("(LOWER(name) LIKE ? OR LOWER(city) LIKE ? OR LOWER(state) LIKE ? OR LOWER(subprogrammes) LIKE ?)");
+      const like = `%${q}%`;
+      params.push(like, like, like, like);
+    }
   }
 
   const whereSql = where.length ? `WHERE ${where.join(" AND ")}` : "";
@@ -45,15 +52,15 @@ export async function GET(request: Request) {
     .first<{ total: number }>();
 
   const rows = await db
-    .prepare(`SELECT * FROM colleges ${whereSql} ORDER BY updated_at DESC, name ASC LIMIT ? OFFSET ?`)
+    .prepare(`SELECT rowid AS numericId, * FROM colleges ${whereSql} ORDER BY updated_at DESC, name ASC LIMIT ? OFFSET ?`)
     .bind(...params, pageSize, (page - 1) * pageSize)
-    .all<Parameters<typeof mapCollegeRow>[0]>();
+    .all<Parameters<typeof mapCollegeRow>[0] & { numericId: number }>();
 
   return Response.json({
     total: countRow?.total ?? 0,
     page,
     pageSize,
-    items: (rows.results ?? []).map((r) => ({ ...mapCollegeRow(r), bucketKey: r.course_slug })),
+    items: (rows.results ?? []).map((r) => ({ ...mapCollegeRow(r), bucketKey: r.course_slug, numericId: r.numericId })),
   });
 }
 
@@ -88,6 +95,7 @@ export async function POST(request: Request) {
     counselling: d.counselling || "Merit & Counselling",
     info: [],
     note: d.note || "",
+    feePdfUrl: d.feePdfUrl || "",
   };
 
   await db
@@ -152,6 +160,7 @@ export async function PATCH(request: Request) {
     category: d.category !== undefined ? d.category : currentDetails.category,
     counselling: d.counselling !== undefined ? d.counselling : currentDetails.counselling,
     note: d.note !== undefined ? d.note : currentDetails.note,
+    feePdfUrl: d.feePdfUrl !== undefined ? d.feePdfUrl : currentDetails.feePdfUrl,
   };
 
   await db

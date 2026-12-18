@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState, type FormEvent } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import Link from "next/link";
 import { AdminSkeleton } from "@/components/skeletons";
 import type {
@@ -10,6 +10,7 @@ import type {
   AdminCourse,
   AdminLead,
   AdminSiteSettings,
+  BranchItem,
   LeadFollowup,
   LeadNote,
   LeadPriority,
@@ -20,11 +21,12 @@ import "./admin.css";
 type AdminTab =
   | "dashboard"
   | "leads"
-  | "followups"
   | "colleges"
   | "courses"
-  | "blog"
   | "media"
+  | "video"
+  | "banners"
+  | "branches"
   | "settings";
 
 type OverviewPayload = {
@@ -241,13 +243,25 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
   const [collegeQuery, setCollegeQuery] = useState("");
   const [collegeSector, setCollegeSector] = useState("All");
   const [collegePage, setCollegePage] = useState(1);
-  const [collegeItems, setCollegeItems] = useState<(AdminCollegeItem & { bucketKey: string })[]>([]);
+  const [collegeItems, setCollegeItems] = useState<(AdminCollegeItem & { bucketKey: string; numericId?: number })[]>([]);
   const [collegeTotal, setCollegeTotal] = useState(0);
   const [showAddCollege, setShowAddCollege] = useState(false);
-  const [editingCollege, setEditingCollege] = useState<(AdminCollegeItem & { bucketKey: string }) | null>(null);
+  const [editingCollege, setEditingCollege] = useState<(AdminCollegeItem & { bucketKey: string; numericId?: number }) | null>(null);
+  const [collegeBucketDraft, setCollegeBucketDraft] = useState("engineering");
+  const [collegeProgsDraft, setCollegeProgsDraft] = useState("");
+  const [feePdfDraft, setFeePdfDraft] = useState("");
+  const [feePdfUploading, setFeePdfUploading] = useState(false);
 
   // Courses, Blog, Media, Users, Audit, Settings
   const [editingCourse, setEditingCourse] = useState<AdminCourse | null>(null);
+  const [showAddCourse, setShowAddCourse] = useState(false);
+  const [allocCourse, setAllocCourse] = useState<AdminCourse | null>(null);
+  const [allocColleges, setAllocColleges] = useState<Array<{ id: string; name: string; city: string; state: string; sector: string; course_slug: string }>>([]);
+  const [allocPrimaryIds, setAllocPrimaryIds] = useState<string[]>([]);
+  const [allocSelectedIds, setAllocSelectedIds] = useState<string[]>([]);
+  const [allocSearch, setAllocSearch] = useState("");
+  const [allocFilter, setAllocFilter] = useState<"all" | "assigned" | "unassigned">("all");
+  const [allocSaving, setAllocSaving] = useState(false);
   const [showAddBlog, setShowAddBlog] = useState(false);
   const [editingBlog, setEditingBlog] = useState<AdminBlogPost | null>(null);
   const [blogBodyDraft, setBlogBodyDraft] = useState("");
@@ -255,6 +269,51 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
   const [showChangePassword, setShowChangePassword] = useState(false);
   const [logoDraft, setLogoDraft] = useState("/images/Logo copy.png");
   const [emblemDraft, setEmblemDraft] = useState("/images/logo-emblem.png");
+  const [videoDraft, setVideoDraft] = useState("/images/StoryExport.mp4");
+  const [videoUploading, setVideoUploading] = useState(false);
+  const [bannersDraft, setBannersDraft] = useState<Array<{ id: string; title: string; subtitle?: string; imageUrl: string; href?: string }>>([]);
+  const [branchesDraft, setBranchesDraft] = useState<BranchItem[]>([]);
+  const [branchesSaveStatus, setBranchesSaveStatus] = useState<"idle" | "saving" | "saved" | "error">("idle");
+  const branchesSaveTimerRef = useRef<number | null>(null);
+
+  const persistBranches = useCallback(async (nextList: BranchItem[]) => {
+    setBranchesSaveStatus("saving");
+    const valid = nextList.filter((b) => b.city.trim() && b.address.trim());
+    try {
+      const res = await adminFetch("/api/admin/settings", {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ branches: valid }),
+      });
+      if (res.ok) {
+        setBranchesSaveStatus("saved");
+      } else {
+        setBranchesSaveStatus("error");
+      }
+    } catch {
+      setBranchesSaveStatus("error");
+    }
+  }, []);
+
+  const scheduleBranchesSave = useCallback(
+    (nextList: BranchItem[], immediate = false) => {
+      if (branchesSaveTimerRef.current) {
+        window.clearTimeout(branchesSaveTimerRef.current);
+      }
+      if (immediate) {
+        void persistBranches(nextList);
+        return;
+      }
+      setBranchesSaveStatus("saving");
+      branchesSaveTimerRef.current = window.setTimeout(() => {
+        void persistBranches(nextList);
+      }, 600);
+    },
+    [persistBranches],
+  );
+  const [abroadCommonPdfDraft, setAbroadCommonPdfDraft] = useState("");
+  const [courseFeePdfsDraft, setCourseFeePdfsDraft] = useState<Record<string, string>>({});
+  const [editingCoursePdfDraft, setEditingCoursePdfDraft] = useState("");
 
   const notify = (msg: string, kind: "ok" | "err" = "ok") => {
     setToast({ msg, kind });
@@ -276,8 +335,39 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
       if (json.settings) {
         setLogoDraft(json.settings.logoUrl || "/images/Logo copy.png");
         setEmblemDraft(json.settings.emblemUrl || "/images/logo-emblem.png");
+        setVideoDraft(json.settings.aboutVideoUrl || "/images/StoryExport.mp4");
+        setBannersDraft(
+          json.settings.homeBanners && json.settings.homeBanners.length > 0
+            ? json.settings.homeBanners
+            : [
+                {
+                  id: "banner-mbbs",
+                  title: "MBBS Admissions 2026–27",
+                  subtitle: "Government, Private & Deemed Medical Colleges across South India & Abroad.",
+                  imageUrl: "/course_photos/medical.jpg",
+                  href: "/courses/medical",
+                },
+                {
+                  id: "banner-eng",
+                  title: "Top Engineering Colleges by Zone",
+                  subtitle: "Chennai, Coimbatore, Salem–Namakkal–Erode, Trichy & Bengaluru.",
+                  imageUrl: "/course_photos/engineering.jpg",
+                  href: "/courses/engineering",
+                },
+                {
+                  id: "banner-bds",
+                  title: "BDS & Healthcare Guidance",
+                  subtitle: "Transparent fee comparison, counselling support & direct admission assistance.",
+                  imageUrl: "/course_photos/dental.jpg",
+                  href: "/courses/dental",
+                },
+              ],
+        );
+        setAbroadCommonPdfDraft(json.settings.abroadCommonFeePdfUrl || "");
+        setCourseFeePdfsDraft(json.settings.courseFeePdfs || {});
+        setBranchesDraft(Array.isArray(json.settings.branches) ? json.settings.branches : []);
       }
-      if (json.role === "content_editor" && (activeTab === "leads" || activeTab === "followups")) {
+      if (json.role === "content_editor" && activeTab === "leads") {
         setActiveTab("colleges");
       }
       setAuthenticated(true);
@@ -507,12 +597,13 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
 
   const tabTitles: Record<AdminTab, string> = {
     dashboard: "Dashboard & Analytics",
-    leads: "Leads & CRM Pipeline",
-    followups: "Follow-up Reminders",
+    leads: "Leads",
     colleges: "Colleges Directory",
     courses: "Courses & Sub-programmes",
-    blog: "Blog & Admissions Guides",
     media: "Media Library (R2)",
+    video: "About Video",
+    banners: "Home Rotating Banners",
+    branches: "Branches",
     settings: "Site & Contact Settings",
   };
 
@@ -525,7 +616,6 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
             <img src={data.settings?.emblemUrl || "/images/logo-emblem.png"} alt="Future Step" />
             <div>
               <strong>Future Step Admin</strong>
-              <span>{data.name} ({data.role})</span>
             </div>
           </div>
 
@@ -534,16 +624,10 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
               <span>Dashboard</span>
             </button>
             {canLeads && (
-              <>
-                <button type="button" className={activeTab === "leads" ? "is-active" : ""} onClick={() => { setActiveTab("leads"); setMobileNavOpen(false); }}>
-                  <span>Leads / CRM</span>
-                  <span className="admin-nav-badge">{analytics?.kpis.totalLeads ?? data.enquiries.length + data.partners.length}</span>
-                </button>
-                <button type="button" className={activeTab === "followups" ? "is-active" : ""} onClick={() => { setActiveTab("followups"); setMobileNavOpen(false); }}>
-                  <span>Follow-ups</span>
-                  <span className="admin-nav-badge">{dueFollowups.length}</span>
-                </button>
-              </>
+              <button type="button" className={activeTab === "leads" ? "is-active" : ""} onClick={() => { setActiveTab("leads"); setMobileNavOpen(false); }}>
+                <span>Leads</span>
+                <span className="admin-nav-badge">{analytics?.kpis.totalLeads ?? data.enquiries.length + data.partners.length}</span>
+              </button>
             )}
             {canContent && (
               <>
@@ -555,19 +639,28 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                   <span>Courses</span>
                   <span className="admin-nav-badge">{data.courses.length}</span>
                 </button>
-                <button type="button" className={activeTab === "blog" ? "is-active" : ""} onClick={() => { setActiveTab("blog"); setMobileNavOpen(false); }}>
-                  <span>Blog Posts</span>
-                  <span className="admin-nav-badge">{data.blogPosts.length}</span>
-                </button>
                 <button type="button" className={activeTab === "media" ? "is-active" : ""} onClick={() => { setActiveTab("media"); setMobileNavOpen(false); }}>
                   <span>Media Library</span>
                 </button>
               </>
             )}
             {isSuper && (
-              <button type="button" className={activeTab === "settings" ? "is-active" : ""} onClick={() => { setActiveTab("settings"); setMobileNavOpen(false); }}>
-                <span>Site Settings</span>
-              </button>
+              <>
+                <button type="button" className={activeTab === "video" ? "is-active" : ""} onClick={() => { setActiveTab("video"); setMobileNavOpen(false); }}>
+                  <span>Video</span>
+                </button>
+                <button type="button" className={activeTab === "banners" ? "is-active" : ""} onClick={() => { setActiveTab("banners"); setMobileNavOpen(false); }}>
+                  <span>Banners</span>
+                  <span className="admin-nav-badge">{bannersDraft.length}</span>
+                </button>
+                <button type="button" className={activeTab === "branches" ? "is-active" : ""} onClick={() => { setActiveTab("branches"); setMobileNavOpen(false); }}>
+                  <span>Branches</span>
+                  <span className="admin-nav-badge">{branchesDraft.length}</span>
+                </button>
+                <button type="button" className={activeTab === "settings" ? "is-active" : ""} onClick={() => { setActiveTab("settings"); setMobileNavOpen(false); }}>
+                  <span>Site Settings</span>
+                </button>
+              </>
             )}
           </nav>
         </div>
@@ -637,19 +730,7 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                       <strong>College:</strong> {c.name} ({c.city})
                     </button>
                   ))}
-                  {globalResults.blogPosts.map((b) => (
-                    <button
-                      key={b.slug}
-                      type="button"
-                      onClick={() => {
-                        setActiveTab("blog");
-                        setGlobalQuery("");
-                      }}
-                    >
-                      <strong>Blog:</strong> {b.title}
-                    </button>
-                  ))}
-                  {!globalResults.leads.length && !globalResults.colleges.length && !globalResults.blogPosts.length && (
+                  {!globalResults.leads.length && !globalResults.colleges.length && (
                     <div style={{ padding: 10, fontSize: 12, color: "#64748b" }}>No matches found.</div>
                   )}
                 </div>
@@ -682,52 +763,21 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
           {/* ==================== DASHBOARD & ANALYTICS ==================== */}
           {activeTab === "dashboard" && (
             <>
-              <div className="admin-panel" style={{ padding: "14px 20px" }}>
-                <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
-                  <strong style={{ fontSize: 13.5, color: "#0b1f4b" }}>Analytics Date Range</strong>
-                  <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 10 }}>
-                    <label style={{ fontSize: 12 }}>
-                      From{" "}
-                      <input
-                        type="date"
-                        value={dateFrom}
-                        onChange={(e) => setDateFrom(e.target.value)}
-                        style={{ padding: "6px 10px", borderRadius: 8, border: "1px solid #d5deea" }}
-                      />
-                    </label>
-                    <label style={{ fontSize: 12 }}>
-                      To{" "}
-                      <input
-                        type="date"
-                        value={dateTo}
-                        onChange={(e) => setDateTo(e.target.value)}
-                        style={{ padding: "6px 10px", borderRadius: 8, border: "1px solid #d5deea" }}
-                      />
-                    </label>
-                    {(dateFrom || dateTo) && (
-                      <button type="button" className="admin-btn" onClick={() => { setDateFrom(""); setDateTo(""); }}>
-                        Clear
-                      </button>
-                    )}
-                  </div>
-                </div>
-              </div>
-
               <div className="admin-kpi-grid">
                 <div className="admin-kpi-card">
-                  <span>New Leads (Today / Week / Month)</span>
-                  <strong>{analytics ? `${analytics.kpis.newToday} / ${analytics.kpis.newWeek} / ${analytics.kpis.newMonth}` : "—"}</strong>
-                  <small>{analytics?.kpis.totalLeads ?? 0} total in selected range</small>
+                  <span>New Leads (Today)</span>
+                  <strong>{analytics ? analytics.kpis.newToday : "—"}</strong>
+                  <small>Submitted today</small>
                 </div>
                 <div className="admin-kpi-card">
-                  <span>Conversion Rate</span>
-                  <strong>{analytics ? `${analytics.kpis.conversionRate}%` : "0%"}</strong>
-                  <small>{analytics?.kpis.enrolledLeads ?? 0} enrolled</small>
+                  <span>New Leads (This Week)</span>
+                  <strong>{analytics ? analytics.kpis.newWeek : "—"}</strong>
+                  <small>Last 7 days</small>
                 </div>
                 <div className="admin-kpi-card">
-                  <span>Overdue Follow-ups</span>
-                  <strong>{analytics?.kpis.overdueFollowups ?? 0}</strong>
-                  <small>Scheduled callbacks due</small>
+                  <span>New Leads (This Month)</span>
+                  <strong>{analytics ? analytics.kpis.newMonth : "—"}</strong>
+                  <small>{analytics?.kpis.totalLeads ?? 0} total leads</small>
                 </div>
                 <div className="admin-kpi-card">
                   <span>Active Colleges</span>
@@ -866,50 +916,6 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                   </div>
                 </div>
               </div>
-
-              {canLeads && (
-                <div className="admin-panel">
-                  <div className="admin-panel-head">
-                    <h3>Today &amp; Overdue Follow-ups ({dueFollowups.length})</h3>
-                    <button type="button" className="admin-btn" onClick={() => setActiveTab("followups")}>Manage Follow-ups</button>
-                  </div>
-                  {dueFollowups.length ? (
-                    <div className="admin-table-wrap">
-                      <table className="admin-table">
-                        <thead><tr><th>Lead</th><th>Due</th><th>Note</th><th>Action</th></tr></thead>
-                        <tbody>
-                          {dueFollowups.slice(0, 6).map((f) => (
-                            <tr key={f.id}>
-                              <td><strong>{f.leadName}</strong> · {f.leadPhone}</td>
-                              <td>{new Date(f.dueAt).toLocaleString()}</td>
-                              <td>{f.note || "Callback scheduled"}</td>
-                              <td>
-                                <button
-                                  type="button"
-                                  className="admin-btn"
-                                  onClick={async () => {
-                                    await adminFetch("/api/admin/leads/followups", {
-                                      method: "PATCH",
-                                      headers: { "Content-Type": "application/json" },
-                                      body: JSON.stringify({ id: f.id, done: true }),
-                                    });
-                                    await loadDueFollowups();
-                                    notify("Follow-up marked done");
-                                  }}
-                                >
-                                  Mark Done
-                                </button>
-                              </td>
-                            </tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
-                  ) : (
-                    <p style={{ margin: 0, fontSize: 13, color: "#64748b" }}>No overdue follow-ups for today.</p>
-                  )}
-                </div>
-              )}
             </>
           )}
 
@@ -975,14 +981,7 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                 <table className="admin-table">
                   <thead>
                     <tr>
-                      <th>
-                        <input
-                          type="checkbox"
-                          aria-label="Select all"
-                          checked={leads.length > 0 && selectedLeadIds.length === leads.length}
-                          onChange={(e) => setSelectedLeadIds(e.target.checked ? leads.map((l) => l.id) : [])}
-                        />
-                      </th>
+                      <th>S.No</th>
                       <th>Name</th>
                       <th>Phone</th>
                       <th>Email</th>
@@ -1000,19 +999,9 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                         </td>
                       </tr>
                     ) : (
-                      leads.map((item) => (
+                      leads.map((item, idx) => (
                         <tr key={item.id}>
-                          <td>
-                            <input
-                              type="checkbox"
-                              checked={selectedLeadIds.includes(item.id)}
-                              onChange={(e) =>
-                                setSelectedLeadIds((prev) =>
-                                  e.target.checked ? [...prev, item.id] : prev.filter((x) => x !== item.id),
-                                )
-                              }
-                            />
-                          </td>
+                          <td style={{ color: "#64748b", fontWeight: 600 }}>{(leadPage - 1) * 25 + idx + 1}</td>
                           <td><strong>{item.name}</strong></td>
                           <td>{item.phone}</td>
                           <td>{item.email || "—"}</td>
@@ -1028,29 +1017,102 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                             {new Date(item.createdAt).toLocaleDateString()}
                           </td>
                           <td>
-                            <button
-                              type="button"
-                              className="admin-btn admin-btn-danger"
-                              onClick={() =>
-                                setConfirmState({
-                                  message: `Delete lead "${item.name}" permanently?`,
-                                  onConfirm: async () => {
-                                    const res = await adminFetch(`/api/admin/leads?id=${encodeURIComponent(item.id)}`, {
-                                      method: "DELETE",
-                                    });
-                                    if (res.ok) {
-                                      await loadLeads();
-                                      await loadOverview();
-                                      notify("Lead deleted");
-                                    } else {
-                                      notify("Failed to delete lead", "err");
-                                    }
-                                  },
-                                })
-                              }
-                            >
-                              Delete
-                            </button>
+                            <div style={{ display: "flex", flexWrap: "nowrap", gap: 6 }}>
+                              <button
+                                type="button"
+                                className="admin-btn"
+                                title={item.status === "Contacted" ? "Marked (Contacted)" : "Mark as Contacted"}
+                                aria-label="Mark as Contacted"
+                                style={{
+                                  padding: "6px 9px",
+                                  display: "inline-flex",
+                                  alignItems: "center",
+                                  justifyContent: "center",
+                                  ...(item.status === "Contacted"
+                                    ? { background: "#dbeafe", borderColor: "#93c5fd", color: "#1e40af" }
+                                    : {}),
+                                }}
+                                onClick={() => void updateLeadField(item.id, { status: "Contacted" })}
+                              >
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill={item.status === "Contacted" ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                                  <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+                                </svg>
+                              </button>
+                              <button
+                                type="button"
+                                className="admin-btn"
+                                title={item.status === "Counselling" ? "Waiting (Counselling)" : "Set to Wait"}
+                                aria-label="Set to Wait"
+                                style={{
+                                  padding: "6px 9px",
+                                  display: "inline-flex",
+                                  alignItems: "center",
+                                  justifyContent: "center",
+                                  ...(item.status === "Counselling"
+                                    ? { background: "#fef3c7", borderColor: "#fcd34d", color: "#92400e" }
+                                    : {}),
+                                }}
+                                onClick={() => void updateLeadField(item.id, { status: "Counselling" })}
+                              >
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                                  <circle cx="12" cy="12" r="10" />
+                                  <polyline points="12 6 12 12 16 14" />
+                                </svg>
+                              </button>
+                              <button
+                                type="button"
+                                className="admin-btn"
+                                title={item.status === "Enrolled" ? "Confirmed (Enrolled)" : "Confirm"}
+                                aria-label="Confirm Lead"
+                                style={{
+                                  padding: "6px 9px",
+                                  display: "inline-flex",
+                                  alignItems: "center",
+                                  justifyContent: "center",
+                                  ...(item.status === "Enrolled"
+                                    ? { background: "#dcfce7", borderColor: "#86efac", color: "#166534" }
+                                    : {}),
+                                }}
+                                onClick={() => void updateLeadField(item.id, { status: "Enrolled" })}
+                              >
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                  <polyline points="22 4 12 14.01 9 11.01" />
+                                </svg>
+                              </button>
+                              <button
+                                type="button"
+                                className="admin-btn admin-btn-danger"
+                                title="Delete Lead"
+                                aria-label={`Delete ${item.name}`}
+                                style={{ padding: "6px 9px", display: "inline-flex", alignItems: "center", justifyContent: "center" }}
+                                onClick={() =>
+                                  setConfirmState({
+                                    message: `Delete lead "${item.name}" permanently?`,
+                                    onConfirm: async () => {
+                                      const res = await adminFetch(`/api/admin/leads?id=${encodeURIComponent(item.id)}`, {
+                                        method: "DELETE",
+                                      });
+                                      if (res.ok) {
+                                        await loadLeads();
+                                        await loadOverview();
+                                        notify("Lead deleted");
+                                      } else {
+                                        notify("Failed to delete lead", "err");
+                                      }
+                                    },
+                                  })
+                                }
+                              >
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                                  <polyline points="3 6 5 6 21 6" />
+                                  <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" />
+                                  <path d="M10 11v6" />
+                                  <path d="M14 11v6" />
+                                  <path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2" />
+                                </svg>
+                              </button>
+                            </div>
                           </td>
                         </tr>
                       ))
@@ -1071,51 +1133,6 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
             </div>
           )}
 
-          {/* ==================== FOLLOW-UPS ==================== */}
-          {activeTab === "followups" && canLeads && (
-            <div className="admin-panel">
-              <div className="admin-panel-head">
-                <h3>Today &amp; Overdue Follow-ups ({dueFollowups.length})</h3>
-              </div>
-              {dueFollowups.length ? (
-                <div className="admin-table-wrap">
-                  <table className="admin-table">
-                    <thead><tr><th>Lead</th><th>Phone</th><th>Due At</th><th>Note</th><th>Action</th></tr></thead>
-                    <tbody>
-                      {dueFollowups.map((f) => (
-                        <tr key={f.id}>
-                          <td><strong>{f.leadName}</strong></td>
-                          <td>{f.leadPhone}</td>
-                          <td>{new Date(f.dueAt).toLocaleString()}</td>
-                          <td>{f.note}</td>
-                          <td>
-                            <button
-                              type="button"
-                              className="admin-btn admin-btn-primary"
-                              onClick={async () => {
-                                await adminFetch("/api/admin/leads/followups", {
-                                  method: "PATCH",
-                                  headers: { "Content-Type": "application/json" },
-                                  body: JSON.stringify({ id: f.id, done: true }),
-                                });
-                                await loadDueFollowups();
-                                notify("Follow-up completed");
-                              }}
-                            >
-                              Mark Done
-                            </button>
-                          </td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              ) : (
-                <p style={{ color: "#64748b", fontSize: 13 }}>All caught up! No overdue follow-ups.</p>
-              )}
-            </div>
-          )}
-
           {/* ==================== COLLEGES ==================== */}
           {activeTab === "colleges" && canContent && (
             <div className="admin-panel">
@@ -1125,7 +1142,18 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                   <button type="button" className="admin-btn" onClick={() => downloadFile("colleges.json", JSON.stringify(data.colleges, null, 2))}>
                     Export JSON
                   </button>
-                  <button type="button" className="admin-btn admin-btn-primary" onClick={() => setShowAddCollege(true)}>+ Add College</button>
+                  <button
+                    type="button"
+                    className="admin-btn admin-btn-primary"
+                    onClick={() => {
+                      setCollegeBucketDraft(collegeBucketKey === "all" ? (data.courses[0]?.slug || "engineering") : collegeBucketKey);
+                      setCollegeProgsDraft("");
+                      setFeePdfDraft("");
+                      setShowAddCollege(true);
+                    }}
+                  >
+                    + Add College
+                  </button>
                 </div>
               </div>
 
@@ -1144,7 +1172,7 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                 </select>
                 <input
                   type="search"
-                  placeholder="Search college, city, or sub-programme…"
+                  placeholder="Search ID, college, city, or sub-programme…"
                   value={collegeQuery}
                   onChange={(e) => { setCollegeQuery(e.target.value); setCollegePage(1); }}
                 />
@@ -1152,17 +1180,23 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
 
               <div className="admin-table-wrap">
                 <table className="admin-table">
-                  <thead><tr><th>College</th><th>Location</th><th>Sector</th><th>Courses</th><th>Status</th><th>Actions</th></tr></thead>
+                  <thead><tr><th>ID</th><th>College</th><th>Location</th><th>Sector</th><th>Courses</th><th>Status</th><th>Actions</th></tr></thead>
                   <tbody>
                     {collegeItems.map((c) => (
                       <tr key={c.id}>
+                        <td><span className="admin-pill" style={{ fontWeight: 700 }}>#{c.numericId ?? "—"}</span></td>
                         <td>
                           <strong>{c.name}</strong>
                           <div style={{ fontSize: 11.5, color: "#64748b" }}>{c.counselling}</div>
                         </td>
                         <td>{c.city}, {c.state}</td>
                         <td>{c.type}</td>
-                        <td><span className="admin-pill">{(c.programmes ?? []).length} courses</span></td>
+                        <td>
+                          <span className="admin-pill">{(c.programmes ?? []).length} courses</span>
+                          {c.feePdfUrl && (
+                            <span className="admin-pill" style={{ marginLeft: 4, background: "#fee2e2", color: "#b91c1c" }}>PDF</span>
+                          )}
+                        </td>
                         <td>
                           <span className={`admin-pill ${c.active !== false ? "is-active" : "is-archived"}`}>
                             {c.active !== false ? "Active" : "Inactive"}
@@ -1170,7 +1204,18 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                         </td>
                         <td>
                           <div style={{ display: "flex", gap: 6 }}>
-                            <button type="button" className="admin-btn" onClick={() => setEditingCollege(c)}>Edit</button>
+                            <button
+                              type="button"
+                              className="admin-btn"
+                              onClick={() => {
+                                setCollegeBucketDraft(c.bucketKey || "engineering");
+                                setCollegeProgsDraft((c.programmes ?? []).join(", "));
+                                setFeePdfDraft(c.feePdfUrl || "");
+                                setEditingCollege(c);
+                              }}
+                            >
+                              Edit
+                            </button>
                             <button
                               type="button"
                               className="admin-btn admin-btn-danger"
@@ -1213,9 +1258,14 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
             <div className="admin-panel">
               <div className="admin-panel-head">
                 <h3>Courses ({data.courses.length})</h3>
-                <button type="button" className="admin-btn" onClick={() => downloadFile("courses.json", JSON.stringify(data.courses, null, 2))}>
-                  Export courses.json
-                </button>
+                <div style={{ display: "flex", gap: 8 }}>
+                  <button type="button" className="admin-btn" onClick={() => downloadFile("courses.json", JSON.stringify(data.courses, null, 2))}>
+                    Export courses.json
+                  </button>
+                  <button type="button" className="admin-btn admin-btn-primary" onClick={() => setShowAddCourse(true)}>
+                    + Add Course
+                  </button>
+                </div>
               </div>
               <div className="admin-table-wrap">
                 <table className="admin-table">
@@ -1226,52 +1276,60 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                         <td><strong>{course.name}</strong><div style={{ fontSize: 12, color: "#64748b" }}>{course.category}</div></td>
                         <td>{course.duration}</td>
                         <td>{course.entrance}</td>
-                        <td>{course["sub-programmes"].length} items</td>
-                        <td><button type="button" className="admin-btn" onClick={() => setEditingCourse(course)}>Edit</button></td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          )}
-
-          {/* ==================== BLOG ==================== */}
-          {activeTab === "blog" && canContent && (
-            <div className="admin-panel">
-              <div className="admin-panel-head">
-                <h3>Blog Posts ({data.blogPosts.length})</h3>
-                <button
-                  type="button"
-                  className="admin-btn admin-btn-primary"
-                  onClick={() => { setBlogBodyDraft(""); setShowAddBlog(true); }}
-                >
-                  + New Article
-                </button>
-              </div>
-              <div className="admin-table-wrap">
-                <table className="admin-table">
-                  <thead><tr><th>Title</th><th>Category</th><th>Status</th><th>Date</th><th>Actions</th></tr></thead>
-                  <tbody>
-                    {data.blogPosts.map((post) => (
-                      <tr key={post.slug}>
-                        <td><strong>{post.title}</strong><div style={{ fontSize: 12, color: "#64748b" }}>{post.excerpt}</div></td>
-                        <td><span className="admin-pill">{post.category}</span></td>
-                        <td><span className={`admin-pill ${post.status === "draft" ? "is-pending" : "is-approved"}`}>{post.status || "published"}</span></td>
-                        <td>{post.date}</td>
+                        <td>
+                          {course["sub-programmes"].length} items
+                          {courseFeePdfsDraft[course.slug] && (
+                            <span className="admin-pill" style={{ marginLeft: 6, background: "#fee2e2", color: "#b91c1c" }}>PDF</span>
+                          )}
+                        </td>
                         <td>
                           <div style={{ display: "flex", gap: 6 }}>
-                            <button type="button" className="admin-btn" onClick={() => { setBlogBodyDraft(post.body); setEditingBlog(post); }}>Edit</button>
+                            <button
+                              type="button"
+                              className="admin-btn admin-btn-primary"
+                              onClick={async () => {
+                                setAllocCourse(course);
+                                setAllocSearch("");
+                                setAllocFilter("all");
+                                const res = await adminFetch(`/api/admin/courses/allocate?courseSlug=${encodeURIComponent(course.slug)}`, { cache: "no-store" });
+                                if (res.ok) {
+                                  const j = (await res.json()) as {
+                                    primaryIds: string[];
+                                    allocatedIds: string[];
+                                    colleges: Array<{ id: string; name: string; city: string; state: string; sector: string; course_slug: string }>;
+                                  };
+                                  setAllocPrimaryIds(j.primaryIds);
+                                  setAllocSelectedIds(j.allocatedIds);
+                                  setAllocColleges(j.colleges);
+                                }
+                              }}
+                            >
+                              Allocate Colleges
+                            </button>
+                            <button
+                              type="button"
+                              className="admin-btn"
+                              onClick={() => {
+                                setEditingCoursePdfDraft(courseFeePdfsDraft[course.slug] || "");
+                                setEditingCourse(course);
+                              }}
+                            >
+                              Edit
+                            </button>
                             <button
                               type="button"
                               className="admin-btn admin-btn-danger"
                               onClick={() =>
                                 setConfirmState({
-                                  message: `Delete article "${post.title}"?`,
+                                  message: `Delete course "${course.name}" from the website?`,
                                   onConfirm: async () => {
-                                    await adminFetch(`/api/admin/blog?slug=${encodeURIComponent(post.slug)}`, { method: "DELETE" });
-                                    await loadOverview();
-                                    notify("Article deleted");
+                                    const res = await adminFetch(`/api/admin/courses?slug=${encodeURIComponent(course.slug)}`, { method: "DELETE" });
+                                    if (res.ok) {
+                                      await loadOverview();
+                                      notify("Course deleted");
+                                    } else {
+                                      notify("Failed to delete course", "err");
+                                    }
                                   },
                                 })
                               }
@@ -1294,10 +1352,10 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
               <div className="admin-panel-head">
                 <h3>Cloudflare R2 Media Library</h3>
                 <label className="admin-btn admin-btn-primary" style={{ cursor: "pointer" }}>
-                  Upload Image (JPG/PNG/WEBP ≤ 2MB)
+                  Upload Media (Image / PDF)
                   <input
                     type="file"
-                    accept="image/jpeg,image/png,image/webp"
+                    accept="image/jpeg,image/png,image/webp,application/pdf"
                     style={{ display: "none" }}
                     onChange={async (e) => {
                       const file = e.target.files?.[0];
@@ -1318,10 +1376,49 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
               </div>
               {mediaAssets.length ? (
                 <div className="admin-media-grid">
-                  {mediaAssets.map((m) => (
+                  {mediaAssets.map((m) => {
+                    const isVideo = /\.(mp4|mov|webm)$/i.test(m.filename) || m.content_type?.startsWith("video/");
+                    const isPdf = /\.pdf$/i.test(m.filename) || m.content_type === "application/pdf";
+                    return (
                     <div className="admin-media-card" key={m.id}>
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={m.url} alt={m.filename} />
+                      {isVideo || isPdf ? (
+                        <div
+                          style={{
+                            height: 120,
+                            background: isPdf
+                              ? "linear-gradient(135deg, #fef2f2, #fee2e2)"
+                              : "linear-gradient(135deg, #eef6ff, #dbeafe)",
+                            display: "flex",
+                            flexDirection: "column",
+                            alignItems: "center",
+                            justifyContent: "center",
+                            gap: 6,
+                            color: isPdf ? "#dc2626" : "#1e6fd9",
+                          }}
+                        >
+                          {isPdf ? (
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                              <polyline points="14 2 14 8 20 8" />
+                              <path d="M9 15h6" />
+                              <path d="M9 11h3" />
+                            </svg>
+                          ) : (
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                              <rect x="2" y="4" width="20" height="16" rx="3" />
+                              <polygon points="10 9 16 12 10 15 10 9" fill="currentColor" stroke="none" />
+                            </svg>
+                          )}
+                          <span style={{ fontSize: 10.5, fontWeight: 700, letterSpacing: "0.06em" }}>
+                            {isPdf ? "PDF" : "VIDEO"}
+                          </span>
+                        </div>
+                      ) : (
+                        <>
+                          {/* eslint-disable-next-line @next/next/no-img-element */}
+                          <img src={m.url} alt={m.filename} />
+                        </>
+                      )}
                       <div style={{ padding: 10, display: "grid", gap: 6 }}>
                         <strong style={{ fontSize: 12, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{m.filename}</strong>
                         <small style={{ color: "#64748b", fontSize: 11 }}>{Math.round(m.size / 1024)} KB</small>
@@ -1329,18 +1426,25 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                           <button
                             type="button"
                             className="admin-btn"
-                            style={{ flex: 1, padding: "5px 8px", fontSize: 11.5 }}
+                            title="Copy URL"
+                            aria-label={`Copy URL for ${m.filename}`}
+                            style={{ flex: 1, padding: "6px 8px", display: "inline-flex", alignItems: "center", justifyContent: "center" }}
                             onClick={() => {
                               void navigator.clipboard.writeText(m.url);
                               notify("URL copied");
                             }}
                           >
-                            Copy URL
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                              <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                            </svg>
                           </button>
                           <button
                             type="button"
                             className="admin-btn admin-btn-danger"
-                            style={{ padding: "5px 8px", fontSize: 11.5 }}
+                            title="Delete"
+                            aria-label={`Delete ${m.filename}`}
+                            style={{ padding: "6px 10px", display: "inline-flex", alignItems: "center", justifyContent: "center" }}
                             onClick={() =>
                               setConfirmState({
                                 message: `Delete ${m.filename} from R2?`,
@@ -1352,12 +1456,19 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                               })
                             }
                           >
-                            Del
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                              <polyline points="3 6 5 6 21 6" />
+                              <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6" />
+                              <path d="M10 11v6" />
+                              <path d="M14 11v6" />
+                              <path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2" />
+                            </svg>
                           </button>
                         </div>
                       </div>
                     </div>
-                  ))}
+                    );
+                  })}
                 </div>
               ) : (
                 <p style={{ color: "#64748b", fontSize: 13 }}>No uploaded R2 media yet. Upload JPG, PNG, or WEBP images above.</p>
@@ -1424,6 +1535,590 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                 <div className="admin-field"><label>Office Address</label><textarea name="address" rows={2} defaultValue={data.settings.contact.address} /></div>
                 <button type="submit" className="admin-btn admin-btn-primary">Save Settings</button>
               </form>
+
+              <hr style={{ margin: "24px 0", border: "none", borderTop: "1px solid #e2e8f0" }} />
+              <div className="admin-panel-head">
+                <h3>Fee Structure PDFs (Study in Abroad &amp; Study in India)</h3>
+              </div>
+              <form
+                onSubmit={async (e) => {
+                  e.preventDefault();
+                  const res = await adminFetch("/api/admin/settings", {
+                    method: "PATCH",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({
+                      abroadCommonFeePdfUrl: abroadCommonPdfDraft.trim(),
+                      courseFeePdfs: {
+                        medical: courseFeePdfsDraft.medical || "",
+                        dental: courseFeePdfsDraft.dental || "",
+                        engineering: courseFeePdfsDraft.engineering || "",
+                      },
+                    }),
+                  });
+                  if (res.ok) {
+                    await loadOverview();
+                    notify("Fee structure PDFs saved");
+                  } else {
+                    notify("Failed to save fee structure PDFs", "err");
+                  }
+                }}
+                style={{ display: "grid", gap: 14 }}
+              >
+                <div className="admin-field" style={{ border: "1px solid #dbeafe", background: "#f8fbff", borderRadius: 12, padding: 14 }}>
+                  <label>Study in Abroad — Common Fee Structure PDF (All Countries)</label>
+                  <input
+                    type="file"
+                    accept="application/pdf"
+                    style={{ marginBottom: 6 }}
+                    onChange={async (e) => {
+                      const file = e.target.files?.[0];
+                      if (!file) return;
+                      const fd = new FormData();
+                      fd.append("file", file);
+                      const res = await adminFetch("/api/admin/media", { method: "POST", body: fd });
+                      const j = (await res.json().catch(() => ({}))) as { url?: string; error?: string };
+                      if (res.ok && j.url) {
+                        setAbroadCommonPdfDraft(j.url);
+                        notify("Study Abroad PDF uploaded — click Save Fee Structure PDFs");
+                      } else {
+                        notify(j.error || "PDF upload failed", "err");
+                      }
+                    }}
+                  />
+                  <input
+                    value={abroadCommonPdfDraft}
+                    onChange={(e) => setAbroadCommonPdfDraft(e.target.value)}
+                    placeholder="/api/media/... or https://..."
+                  />
+                </div>
+
+                <div className="admin-grid-2">
+                  {[
+                    { slug: "medical", label: "Study in India — MBBS Fee PDF" },
+                    { slug: "dental", label: "Study in India — BDS Fee PDF" },
+                    { slug: "engineering", label: "Study in India — Engineering Fee PDF" },
+                  ].map((item) => (
+                    <div key={item.slug} className="admin-field" style={{ border: "1px solid #e2e8f0", borderRadius: 12, padding: 12 }}>
+                      <label>{item.label}</label>
+                      <input
+                        type="file"
+                        accept="application/pdf"
+                        style={{ marginBottom: 6 }}
+                        onChange={async (e) => {
+                          const file = e.target.files?.[0];
+                          if (!file) return;
+                          const fd = new FormData();
+                          fd.append("file", file);
+                          const res = await adminFetch("/api/admin/media", { method: "POST", body: fd });
+                          const j = (await res.json().catch(() => ({}))) as { url?: string; error?: string };
+                          if (res.ok && j.url) {
+                            setCourseFeePdfsDraft((prev) => ({ ...prev, [item.slug]: j.url! }));
+                            notify(`${item.label} uploaded — click Save Fee Structure PDFs`);
+                          } else {
+                            notify(j.error || "PDF upload failed", "err");
+                          }
+                        }}
+                      />
+                      <input
+                        value={courseFeePdfsDraft[item.slug] || ""}
+                        onChange={(e) =>
+                          setCourseFeePdfsDraft((prev) => ({ ...prev, [item.slug]: e.target.value }))
+                        }
+                        placeholder="/api/media/... or https://..."
+                      />
+                    </div>
+                  ))}
+                </div>
+                <div>
+                  <button type="submit" className="admin-btn admin-btn-primary">Save Fee Structure PDFs</button>
+                </div>
+              </form>
+            </div>
+          )}
+
+          {/* ==================== HOME ROTATING BANNERS ==================== */}
+          {activeTab === "banners" && isSuper && (
+            <div className="admin-panel">
+              <div className="admin-panel-head">
+                <h3>Home Rotating Banners ({bannersDraft.length})</h3>
+                <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+                  <label className="admin-btn admin-btn-primary" style={{ cursor: "pointer" }}>
+                    Upload Banner Image
+                    <input
+                      type="file"
+                      accept="image/jpeg,image/png,image/webp"
+                      multiple
+                      style={{ display: "none" }}
+                      onChange={async (e) => {
+                        const files = Array.from(e.target.files ?? []);
+                        if (!files.length) return;
+                        let added = 0;
+                        const uploaded: Array<{ id: string; title: string; subtitle: string; imageUrl: string; href: string }> = [];
+                        for (const file of files) {
+                          const fd = new FormData();
+                          fd.append("file", file);
+                          const res = await adminFetch("/api/admin/media", { method: "POST", body: fd });
+                          const j = (await res.json().catch(() => ({}))) as { url?: string; error?: string };
+                          if (res.ok && j.url) {
+                            uploaded.push({
+                              id: `banner-${Date.now()}-${added}`,
+                              title: "",
+                              subtitle: "",
+                              imageUrl: j.url,
+                              href: "",
+                            });
+                            added += 1;
+                          } else {
+                            notify(j.error || `Failed to upload ${file.name}`, "err");
+                          }
+                        }
+                        if (uploaded.length) {
+                          setBannersDraft((prev) => [...prev, ...uploaded]);
+                          notify(`Uploaded ${uploaded.length} banner(s) — click Save Banners to publish`);
+                        }
+                        e.target.value = "";
+                      }}
+                    />
+                  </label>
+                  <button
+                    type="button"
+                    className="admin-btn"
+                    onClick={() =>
+                      setBannersDraft((prev) => [
+                        ...prev,
+                        {
+                          id: `banner-${Date.now()}`,
+                          title: "",
+                          subtitle: "",
+                          imageUrl: "/course_photos/engineering.jpg",
+                          href: "/courses",
+                        },
+                      ])
+                    }
+                  >
+                    + Add Empty
+                  </button>
+                  <button
+                    type="button"
+                    className="admin-btn admin-btn-primary"
+                    onClick={async () => {
+                      const res = await adminFetch("/api/admin/settings", {
+                        method: "PATCH",
+                        headers: { "Content-Type": "application/json" },
+                        body: JSON.stringify({ homeBanners: bannersDraft }),
+                      });
+                      if (res.ok) {
+                        await loadOverview();
+                        notify("Home banners saved & published");
+                      } else {
+                        notify("Failed to save banners", "err");
+                      }
+                    }}
+                  >
+                    Save Banners
+                  </button>
+                </div>
+              </div>
+
+              <div style={{ display: "grid", gap: 16 }}>
+                {bannersDraft.map((slide, idx) => (
+                  <div
+                    key={slide.id}
+                    style={{
+                      border: "1px solid #dbeafe",
+                      background: "#f8fbff",
+                      borderRadius: 14,
+                      padding: 16,
+                      display: "grid",
+                      gap: 12,
+                    }}
+                  >
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
+                      <strong style={{ fontSize: 13.5, color: "#0b1f4b" }}>Banner #{idx + 1}</strong>
+                      <div style={{ display: "flex", gap: 6 }}>
+                        <button
+                          type="button"
+                          className="admin-btn"
+                          disabled={idx === 0}
+                          onClick={() =>
+                            setBannersDraft((prev) => {
+                              const next = [...prev];
+                              [next[idx - 1], next[idx]] = [next[idx], next[idx - 1]];
+                              return next;
+                            })
+                          }
+                        >
+                          ↑
+                        </button>
+                        <button
+                          type="button"
+                          className="admin-btn"
+                          disabled={idx === bannersDraft.length - 1}
+                          onClick={() =>
+                            setBannersDraft((prev) => {
+                              const next = [...prev];
+                              [next[idx + 1], next[idx]] = [next[idx], next[idx + 1]];
+                              return next;
+                            })
+                          }
+                        >
+                          ↓
+                        </button>
+                        <button
+                          type="button"
+                          className="admin-btn admin-btn-danger"
+                          onClick={() =>
+                            setBannersDraft((prev) => prev.filter((item) => item.id !== slide.id))
+                          }
+                        >
+                          Delete
+                        </button>
+                      </div>
+                    </div>
+
+                    {slide.imageUrl && (
+                      <div style={{ position: "relative", borderRadius: 10, overflow: "hidden", maxHeight: 160, background: "#0b1f4b" }}>
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          src={slide.imageUrl}
+                          alt={slide.title}
+                          style={{ width: "100%", height: 150, objectFit: "cover", display: "block" }}
+                        />
+                      </div>
+                    )}
+
+                    <div className="admin-grid-2">
+                      <div className="admin-field">
+                        <label>Image URL</label>
+                        <input
+                          value={slide.imageUrl}
+                          onChange={(e) =>
+                            setBannersDraft((prev) =>
+                              prev.map((item) => (item.id === slide.id ? { ...item, imageUrl: e.target.value } : item)),
+                            )
+                          }
+                          placeholder="/course_photos/medical.jpg or /api/media/..."
+                        />
+                      </div>
+                      <div className="admin-field">
+                        <label>Link URL (optional)</label>
+                        <input
+                          value={slide.href || ""}
+                          onChange={(e) =>
+                            setBannersDraft((prev) =>
+                              prev.map((item) => (item.id === slide.id ? { ...item, href: e.target.value } : item)),
+                            )
+                          }
+                          placeholder="/courses/medical"
+                        />
+                      </div>
+                    </div>
+
+                    <div className="admin-field">
+                      <label>Upload Banner Image (JPG/PNG/WEBP ≤ 2 MB)</label>
+                      <input
+                        type="file"
+                        accept="image/jpeg,image/png,image/webp"
+                        onChange={async (e) => {
+                          const file = e.target.files?.[0];
+                          if (!file) return;
+                          const fd = new FormData();
+                          fd.append("file", file);
+                          const res = await adminFetch("/api/admin/media", { method: "POST", body: fd });
+                          const j = (await res.json().catch(() => ({}))) as { url?: string; error?: string };
+                          if (res.ok && j.url) {
+                            setBannersDraft((prev) =>
+                              prev.map((item) => (item.id === slide.id ? { ...item, imageUrl: j.url! } : item)),
+                            );
+                            notify("Banner image uploaded — click Save Banners");
+                          } else {
+                            notify(j.error || "Upload failed", "err");
+                          }
+                        }}
+                      />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {/* ==================== BRANCHES ==================== */}
+          {activeTab === "branches" && isSuper && (
+            <div className="admin-panel">
+              <div className="admin-panel-head">
+                <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
+                  <h3>Our Branches ({branchesDraft.length})</h3>
+                  {branchesSaveStatus === "saving" && (
+                    <span style={{ fontSize: 12, color: "#64748b", fontWeight: 500 }}>Saving…</span>
+                  )}
+                  {branchesSaveStatus === "saved" && (
+                    <span style={{ fontSize: 12, color: "#16a34a", fontWeight: 600 }}>Auto-saved</span>
+                  )}
+                  {branchesSaveStatus === "error" && (
+                    <span style={{ fontSize: 12, color: "#dc2626", fontWeight: 600 }}>Save failed</span>
+                  )}
+                </div>
+                <button
+                  type="button"
+                  className="admin-btn admin-btn-primary"
+                  onClick={() =>
+                    setBranchesDraft((prev) => [
+                      ...prev,
+                      {
+                        id: `branch-${Date.now()}`,
+                        city: "",
+                        label: "Branch",
+                        address: "",
+                        phone: data.settings?.contact.phone || "",
+                      },
+                    ])
+                  }
+                >
+                  + Add Branch
+                </button>
+              </div>
+
+              {branchesDraft.length === 0 && (
+                <p style={{ margin: 0, fontSize: 13, color: "#64748b" }}>
+                  No branches added yet. Click <strong>+ Add Branch</strong> to add one — changes save automatically as you type.
+                </p>
+              )}
+
+              <div style={{ display: "grid", gap: 14 }}>
+                {branchesDraft.map((branch, idx) => (
+                  <div
+                    key={branch.id || `branch-${idx}`}
+                    style={{
+                      border: "1px solid var(--admin-border)",
+                      borderRadius: 12,
+                      padding: 16,
+                      background: "#fff",
+                      display: "grid",
+                      gap: 12,
+                    }}
+                  >
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
+                      <strong style={{ fontSize: 14 }}>
+                        Branch #{idx + 1}{branch.city ? ` — ${branch.city}` : ""}
+                      </strong>
+                      <div style={{ display: "flex", gap: 6 }}>
+                        <button
+                          type="button"
+                          className="admin-btn admin-btn-sm"
+                          disabled={idx === 0}
+                          onClick={() =>
+                            setBranchesDraft((prev) => {
+                              const next = [...prev];
+                              [next[idx - 1], next[idx]] = [next[idx], next[idx - 1]];
+                              scheduleBranchesSave(next, true);
+                              return next;
+                            })
+                          }
+                        >
+                          ↑
+                        </button>
+                        <button
+                          type="button"
+                          className="admin-btn admin-btn-sm"
+                          disabled={idx === branchesDraft.length - 1}
+                          onClick={() =>
+                            setBranchesDraft((prev) => {
+                              const next = [...prev];
+                              [next[idx], next[idx + 1]] = [next[idx + 1], next[idx]];
+                              scheduleBranchesSave(next, true);
+                              return next;
+                            })
+                          }
+                        >
+                          ↓
+                        </button>
+                        <button
+                          type="button"
+                          className="admin-btn admin-btn-sm admin-btn-danger"
+                          onClick={() =>
+                            setBranchesDraft((prev) => {
+                              const next = prev.filter((_, i) => i !== idx);
+                              scheduleBranchesSave(next, true);
+                              return next;
+                            })
+                          }
+                        >
+                          Delete
+                        </button>
+                      </div>
+                    </div>
+
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: 10 }}>
+                      <div className="admin-field" style={{ margin: 0 }}>
+                        <label>City *</label>
+                        <input
+                          value={branch.city}
+                          placeholder="e.g. Chennai"
+                          onChange={(e) => {
+                            const val = e.target.value;
+                            setBranchesDraft((prev) => {
+                              const next = prev.map((item, i) => (i === idx ? { ...item, city: val } : item));
+                              scheduleBranchesSave(next);
+                              return next;
+                            });
+                          }}
+                        />
+                      </div>
+                      <div className="admin-field" style={{ margin: 0 }}>
+                        <label>Label</label>
+                        <input
+                          value={branch.label || ""}
+                          placeholder="Head Office / Branch"
+                          onChange={(e) => {
+                            const val = e.target.value;
+                            setBranchesDraft((prev) => {
+                              const next = prev.map((item, i) => (i === idx ? { ...item, label: val } : item));
+                              scheduleBranchesSave(next);
+                              return next;
+                            });
+                          }}
+                        />
+                      </div>
+                      <div className="admin-field" style={{ margin: 0 }}>
+                        <label>Phone</label>
+                        <input
+                          value={branch.phone || ""}
+                          placeholder="+91 ..."
+                          onChange={(e) => {
+                            const val = e.target.value;
+                            setBranchesDraft((prev) => {
+                              const next = prev.map((item, i) => (i === idx ? { ...item, phone: val } : item));
+                              scheduleBranchesSave(next);
+                              return next;
+                            });
+                          }}
+                        />
+                      </div>
+                    </div>
+
+                    <div className="admin-field" style={{ margin: 0 }}>
+                      <label>Address *</label>
+                      <input
+                        value={branch.address}
+                        placeholder="Full branch address"
+                        onChange={(e) => {
+                          const val = e.target.value;
+                          setBranchesDraft((prev) => {
+                            const next = prev.map((item, i) => (i === idx ? { ...item, address: val } : item));
+                            scheduleBranchesSave(next);
+                            return next;
+                          });
+                        }}
+                      />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {/* ==================== ABOUT VIDEO ==================== */}
+          {activeTab === "video" && isSuper && data.settings && (
+            <div className="admin-panel">
+              <div className="admin-panel-head">
+                <h3>Home About Section Video</h3>
+                <button
+                  type="button"
+                  className="admin-btn"
+                  onClick={async () => {
+                    const def = "/images/StoryExport.mp4";
+                    setVideoDraft(def);
+                    const res = await adminFetch("/api/admin/settings", {
+                      method: "PATCH",
+                      headers: { "Content-Type": "application/json" },
+                      body: JSON.stringify({ aboutVideoUrl: def }),
+                    });
+                    if (res.ok) {
+                      await loadOverview();
+                      notify("Reset to default video");
+                    }
+                  }}
+                >
+                  Reset to Default
+                </button>
+              </div>
+
+              <div style={{ display: "grid", gap: 16 }}>
+                <div style={{ background: "#0b1f4b", borderRadius: 14, padding: 12, maxWidth: 560 }}>
+                  <video
+                    key={videoDraft}
+                    src={videoDraft || "/images/StoryExport.mp4"}
+                    controls
+                    autoPlay
+                    loop
+                    muted
+                    playsInline
+                    style={{ width: "100%", borderRadius: 10, maxHeight: 340, display: "block" }}
+                  />
+                </div>
+
+                <form
+                  onSubmit={async (e) => {
+                    e.preventDefault();
+                    const res = await adminFetch("/api/admin/settings", {
+                      method: "PATCH",
+                      headers: { "Content-Type": "application/json" },
+                      body: JSON.stringify({ aboutVideoUrl: videoDraft.trim() || "/images/StoryExport.mp4" }),
+                    });
+                    if (res.ok) {
+                      await loadOverview();
+                      notify("Video updated on live site");
+                    } else {
+                      notify("Failed to save video", "err");
+                    }
+                  }}
+                  style={{ display: "grid", gap: 14, maxWidth: 560 }}
+                >
+                  <div className="admin-field">
+                    <label>Upload New Video (MP4, WEBM, or MOV up to 25 MB)</label>
+                    <input
+                      type="file"
+                      accept="video/mp4,video/webm,video/quicktime"
+                      disabled={videoUploading}
+                      onChange={async (e) => {
+                        const file = e.target.files?.[0];
+                        if (!file) return;
+                        setVideoUploading(true);
+                        try {
+                          const fd = new FormData();
+                          fd.append("file", file);
+                          const res = await adminFetch("/api/admin/media", { method: "POST", body: fd });
+                          const j = (await res.json().catch(() => ({}))) as { url?: string; error?: string };
+                          if (res.ok && j.url) {
+                            setVideoDraft(j.url);
+                            notify("Video uploaded — click Save Video to publish");
+                          } else {
+                            notify(j.error || "Video upload failed", "err");
+                          }
+                        } finally {
+                          setVideoUploading(false);
+                        }
+                      }}
+                    />
+                  </div>
+
+                  <div className="admin-field">
+                    <label>Video URL</label>
+                    <input
+                      value={videoDraft}
+                      onChange={(e) => setVideoDraft(e.target.value)}
+                      placeholder="/images/StoryExport.mp4 or /api/media/..."
+                    />
+                  </div>
+
+                  <div>
+                    <button type="submit" className="admin-btn admin-btn-primary" disabled={videoUploading}>
+                      {videoUploading ? "Uploading..." : "Save Video"}
+                    </button>
+                  </div>
+                </form>
+              </div>
             </div>
           )}
         </div>
@@ -1730,14 +2425,14 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
             onSubmit={async (e) => {
               e.preventDefault();
               const fd = new FormData(e.currentTarget);
-              const progs = String(fd.get("programmes") ?? "").split(",").map((s) => s.trim()).filter(Boolean);
+              const progs = collegeProgsDraft.split(",").map((s) => s.trim()).filter(Boolean);
               const isEdit = Boolean(editingCollege);
               const res = await adminFetch("/api/admin/colleges", {
                 method: isEdit ? "PATCH" : "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({
                   id: editingCollege?.id,
-                  bucketKey: editingCollege?.bucketKey || (collegeBucketKey === "all" ? "engineering" : collegeBucketKey),
+                  bucketKey: collegeBucketDraft || "engineering",
                   name: fd.get("name"),
                   city: fd.get("city"),
                   state: fd.get("state"),
@@ -1745,6 +2440,7 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                   category: fd.get("category"),
                   counselling: fd.get("counselling"),
                   fees: fd.get("fees"),
+                  feePdfUrl: feePdfDraft.trim(),
                   logo: fd.get("logo"),
                   photo: fd.get("photo"),
                   note: fd.get("note"),
@@ -1764,9 +2460,17 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
               }
             }}
           >
-            <h3 style={{ marginTop: 0 }}>{editingCollege ? "Edit College" : "Add College"}</h3>
+            <h3 style={{ marginTop: 0 }}>{editingCollege ? `Edit College${editingCollege.numericId ? ` (#${editingCollege.numericId})` : ""}` : "Add College"}</h3>
             <div className="admin-grid-2">
               <div className="admin-field"><label>Name *</label><input name="name" defaultValue={editingCollege?.name} required /></div>
+              <div className="admin-field">
+                <label>Primary Course Category *</label>
+                <select value={collegeBucketDraft} onChange={(e) => setCollegeBucketDraft(e.target.value)} disabled={Boolean(editingCollege)}>
+                  {data.courses.map((cr) => (
+                    <option key={cr.slug} value={cr.slug}>{cr.name}</option>
+                  ))}
+                </select>
+              </div>
               <div className="admin-field"><label>City *</label><input name="city" defaultValue={editingCollege?.city} required /></div>
               <div className="admin-field"><label>State</label><input name="state" defaultValue={editingCollege?.state ?? "Tamil Nadu"} /></div>
               <div className="admin-field">
@@ -1780,10 +2484,96 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
               <div className="admin-field"><label>Category</label><input name="category" defaultValue={editingCollege?.category} /></div>
               <div className="admin-field"><label>Counselling Body</label><input name="counselling" defaultValue={editingCollege?.counselling} /></div>
               <div className="admin-field"><label>Fees</label><input name="fees" defaultValue={editingCollege?.fees} placeholder="e.g., ₹1.5L / yr" /></div>
-              <div className="admin-field"><label>Logo URL</label><input name="logo" defaultValue={editingCollege?.logo} /></div>
             </div>
-            <div className="admin-field"><label>Campus Photo URL</label><input name="photo" defaultValue={editingCollege?.photo} /></div>
-            <div className="admin-field"><label>Sub-programmes (comma-separated)</label><textarea name="programmes" rows={2} defaultValue={(editingCollege?.programmes ?? []).join(", ")} /></div>
+            {(() => {
+              const bucketCourse = data.courses.find((cr) => cr.slug === collegeBucketDraft);
+              const presets = bucketCourse?.["sub-programmes"] ?? [];
+              const selectedList = collegeProgsDraft.split(",").map((s) => s.trim()).filter(Boolean);
+              if (!presets.length) return null;
+              return (
+                <div className="admin-field" style={{ marginBottom: 10 }}>
+                  <label>Quick-pick Courses Provided ({bucketCourse?.name})</label>
+                  <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 4 }}>
+                    {presets.map((sub) => {
+                      const checked = selectedList.includes(sub);
+                      return (
+                        <button
+                          key={sub}
+                          type="button"
+                          onClick={() => {
+                            const next = checked
+                              ? selectedList.filter((x) => x !== sub)
+                              : [...selectedList, sub];
+                            setCollegeProgsDraft(next.join(", "));
+                          }}
+                          style={{
+                            padding: "5px 10px",
+                            borderRadius: 999,
+                            border: checked ? "1px solid #1e6fd9" : "1px solid #cbd5e1",
+                            background: checked ? "#dbeafe" : "#f8fafc",
+                            color: checked ? "#1e40af" : "#334155",
+                            fontSize: 12,
+                            fontWeight: checked ? 600 : 500,
+                            cursor: "pointer",
+                          }}
+                        >
+                          {checked ? "✓ " : "+ "}{sub}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              );
+            })()}
+            <div className="admin-field">
+              <label>Courses Provided by College (comma-separated)</label>
+              <textarea
+                name="programmes"
+                rows={2}
+                value={collegeProgsDraft}
+                onChange={(e) => setCollegeProgsDraft(e.target.value)}
+                placeholder="e.g., B.E. CSE, B.E. ECE, B.Tech AI & DS"
+              />
+            </div>
+            <div className="admin-grid-2">
+              <div className="admin-field"><label>Logo URL</label><input name="logo" defaultValue={editingCollege?.logo} /></div>
+              <div className="admin-field"><label>Campus Photo URL</label><input name="photo" defaultValue={editingCollege?.photo} /></div>
+              <div className="admin-field">
+                <label>Upload Fee Structure PDF (≤ 10 MB)</label>
+                <input
+                  type="file"
+                  accept="application/pdf"
+                  disabled={feePdfUploading}
+                  onChange={async (e) => {
+                    const file = e.target.files?.[0];
+                    if (!file) return;
+                    setFeePdfUploading(true);
+                    try {
+                      const fd = new FormData();
+                      fd.append("file", file);
+                      const res = await adminFetch("/api/admin/media", { method: "POST", body: fd });
+                      const j = (await res.json().catch(() => ({}))) as { url?: string; error?: string };
+                      if (res.ok && j.url) {
+                        setFeePdfDraft(j.url);
+                        notify("PDF uploaded — click Save College to apply");
+                      } else {
+                        notify(j.error || "PDF upload failed", "err");
+                      }
+                    } finally {
+                      setFeePdfUploading(false);
+                    }
+                  }}
+                />
+              </div>
+              <div className="admin-field">
+                <label>Fee Structure PDF URL</label>
+                <input
+                  value={feePdfDraft}
+                  onChange={(e) => setFeePdfDraft(e.target.value)}
+                  placeholder="/api/media/... or https://..."
+                />
+              </div>
+            </div>
             <div className="admin-field"><label>Description / Notes</label><textarea name="note" rows={2} defaultValue={editingCollege?.note} /></div>
             <label style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 13, marginBottom: 14 }}>
               <input type="checkbox" name="active" defaultChecked={editingCollege ? editingCollege.active !== false : true} />
@@ -1792,6 +2582,173 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
             <div style={{ display: "flex", justifyContent: "flex-end", gap: 8 }}>
               <button type="button" className="admin-btn" onClick={() => { setShowAddCollege(false); setEditingCollege(null); }}>Cancel</button>
               <button type="submit" className="admin-btn admin-btn-primary">Save College</button>
+            </div>
+          </form>
+        </div>
+      )}
+
+      {/* ==================== COURSE -> COLLEGE ALLOCATION MODAL ==================== */}
+      {allocCourse && (
+        <div className="admin-modal-backdrop" onMouseDown={(e) => { if (e.target === e.currentTarget && !allocSaving) setAllocCourse(null); }}>
+          <div className="admin-modal" style={{ display: "grid", gap: 12 }}>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12 }}>
+              <div>
+                <h3 style={{ margin: 0 }}>Allocate Colleges — {allocCourse.name}</h3>
+                <p style={{ margin: "2px 0 0", fontSize: 12.5, color: "#64748b" }}>
+                  {allocSelectedIds.length} college(s) assigned to <strong>/courses/{allocCourse.slug}</strong>
+                </p>
+              </div>
+              <button type="button" className="admin-btn" onClick={() => setAllocCourse(null)}>Close</button>
+            </div>
+
+            <div className="admin-toolbar" style={{ marginBottom: 0 }}>
+              <input
+                type="search"
+                placeholder="Search college, city, or state…"
+                value={allocSearch}
+                onChange={(e) => setAllocSearch(e.target.value)}
+              />
+              <select value={allocFilter} onChange={(e) => setAllocFilter(e.target.value as "all" | "assigned" | "unassigned")}>
+                <option value="all">All Colleges ({allocColleges.length})</option>
+                <option value="assigned">Assigned ({allocSelectedIds.length})</option>
+                <option value="unassigned">Unassigned ({Math.max(0, allocColleges.length - allocSelectedIds.length)})</option>
+              </select>
+            </div>
+
+            <div style={{ maxHeight: "52vh", overflowY: "auto", border: "1px solid #e2e8f0", borderRadius: 10 }}>
+              {allocColleges
+                .filter((col) => {
+                  const q = allocSearch.trim().toLowerCase();
+                  if (q && !`${col.name} ${col.city} ${col.state}`.toLowerCase().includes(q)) return false;
+                  const isAssigned = allocSelectedIds.includes(col.id);
+                  if (allocFilter === "assigned") return isAssigned;
+                  if (allocFilter === "unassigned") return !isAssigned;
+                  return true;
+                })
+                .map((col) => {
+                  const isPrimary = allocPrimaryIds.includes(col.id);
+                  const checked = allocSelectedIds.includes(col.id);
+                  return (
+                    <label
+                      key={col.id}
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        justifyContent: "space-between",
+                        gap: 10,
+                        padding: "9px 12px",
+                        borderBottom: "1px solid #f1f5f9",
+                        cursor: isPrimary ? "default" : "pointer",
+                        background: checked ? "#f0f7ff" : "#ffffff",
+                      }}
+                    >
+                      <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
+                        <input
+                          type="checkbox"
+                          checked={checked}
+                          disabled={isPrimary}
+                          onChange={(e) => {
+                            setAllocSelectedIds((prev) =>
+                              e.target.checked ? [...prev, col.id] : prev.filter((x) => x !== col.id),
+                            );
+                          }}
+                        />
+                        <span>
+                          <strong style={{ fontSize: 13, color: "#0f172a" }}>{col.name}</strong>
+                          <div style={{ fontSize: 11.5, color: "#64748b" }}>
+                            {col.city}, {col.state} · {col.sector}
+                          </div>
+                        </span>
+                      </span>
+                      <span className="admin-pill">
+                        {isPrimary ? "Primary" : checked ? "Allocated" : col.course_slug}
+                      </span>
+                    </label>
+                  );
+                })}
+            </div>
+
+            <div style={{ display: "flex", justifyContent: "flex-end", gap: 8 }}>
+              <button type="button" className="admin-btn" disabled={allocSaving} onClick={() => setAllocCourse(null)}>Cancel</button>
+              <button
+                type="button"
+                className="admin-btn admin-btn-primary"
+                disabled={allocSaving}
+                onClick={async () => {
+                  setAllocSaving(true);
+                  try {
+                    const res = await adminFetch("/api/admin/courses/allocate", {
+                      method: "POST",
+                      headers: { "Content-Type": "application/json" },
+                      body: JSON.stringify({
+                        courseSlug: allocCourse.slug,
+                        collegeIds: allocSelectedIds,
+                      }),
+                    });
+                    if (res.ok) {
+                      setAllocCourse(null);
+                      await loadOverview();
+                      notify(`Updated college allocation for ${allocCourse.name}`);
+                    } else {
+                      notify("Failed to save allocation", "err");
+                    }
+                  } finally {
+                    setAllocSaving(false);
+                  }
+                }}
+              >
+                {allocSaving ? "Saving..." : "Save Allocation"}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* ==================== ADD COURSE MODAL ==================== */}
+      {showAddCourse && (
+        <div className="admin-modal-backdrop" onMouseDown={(e) => { if (e.target === e.currentTarget) setShowAddCourse(false); }}>
+          <form
+            className="admin-modal"
+            onSubmit={async (e) => {
+              e.preventDefault();
+              const fd = new FormData(e.currentTarget);
+              const subs = String(fd.get("subProgrammes") ?? "").split("\n").map((s) => s.trim()).filter(Boolean);
+              const res = await adminFetch("/api/admin/courses", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                  name: fd.get("name"),
+                  category: fd.get("category"),
+                  duration: fd.get("duration"),
+                  eligibility: fd.get("eligibility"),
+                  entrance: fd.get("entrance"),
+                  summary: fd.get("summary"),
+                  "sub-programmes": subs,
+                }),
+              });
+              const j = (await res.json().catch(() => ({}))) as { error?: string };
+              if (res.ok) {
+                setShowAddCourse(false);
+                await loadOverview();
+                notify("Course added to website");
+              } else {
+                notify(j.error || "Failed to add course", "err");
+              }
+            }}
+          >
+            <h3 style={{ marginTop: 0 }}>Add New Course</h3>
+            <div className="admin-grid-2">
+              <div className="admin-field"><label>Course Name *</label><input name="name" placeholder="e.g. Physiotherapy" required /></div>
+              <div className="admin-field"><label>Category *</label><input name="category" placeholder="e.g. Allied Health" required /></div>
+              <div className="admin-field"><label>Duration</label><input name="duration" defaultValue="4 Years" /></div>
+              <div className="admin-field"><label>Entrance</label><input name="entrance" defaultValue="Merit / Entrance Counselling" /></div>
+            </div>
+            <div className="admin-field"><label>Eligibility</label><input name="eligibility" defaultValue="10+2 with Physics, Chemistry & Biology / Mathematics" /></div>
+            <div className="admin-field"><label>Summary</label><textarea name="summary" rows={2} placeholder="Short overview shown on the website..." /></div>
+            <div className="admin-field"><label>Sub-programmes (one per line)</label><textarea name="subProgrammes" rows={4} placeholder="BPT (Bachelor of Physiotherapy)&#10;MPT Orthopaedics" /></div>
+            <div style={{ display: "flex", justifyContent: "flex-end", gap: 8 }}>
+              <button type="button" className="admin-btn" onClick={() => setShowAddCourse(false)}>Cancel</button>
+              <button type="submit" className="admin-btn admin-btn-primary">Add Course</button>
             </div>
           </form>
         </div>
@@ -1821,6 +2778,15 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
                 }),
               });
               if (res.ok) {
+                await adminFetch("/api/admin/settings", {
+                  method: "PATCH",
+                  headers: { "Content-Type": "application/json" },
+                  body: JSON.stringify({
+                    courseFeePdfs: {
+                      [editingCourse.slug]: editingCoursePdfDraft.trim(),
+                    },
+                  }),
+                });
                 setEditingCourse(null);
                 await loadOverview();
                 notify("Course updated");
@@ -1837,72 +2803,40 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
             <div className="admin-field"><label>Eligibility</label><input name="eligibility" defaultValue={editingCourse.eligibility} /></div>
             <div className="admin-field"><label>Summary</label><textarea name="summary" rows={2} defaultValue={editingCourse.summary} /></div>
             <div className="admin-field"><label>Sub-programmes (one per line)</label><textarea name="subProgrammes" rows={4} defaultValue={editingCourse["sub-programmes"].join("\n")} /></div>
+            <div className="admin-grid-2">
+              <div className="admin-field">
+                <label>Upload Course Fee Structure PDF (≤ 10 MB)</label>
+                <input
+                  type="file"
+                  accept="application/pdf"
+                  onChange={async (e) => {
+                    const file = e.target.files?.[0];
+                    if (!file) return;
+                    const fd = new FormData();
+                    fd.append("file", file);
+                    const res = await adminFetch("/api/admin/media", { method: "POST", body: fd });
+                    const j = (await res.json().catch(() => ({}))) as { url?: string; error?: string };
+                    if (res.ok && j.url) {
+                      setEditingCoursePdfDraft(j.url);
+                      notify("Course PDF uploaded — click Save Course to apply");
+                    } else {
+                      notify(j.error || "PDF upload failed", "err");
+                    }
+                  }}
+                />
+              </div>
+              <div className="admin-field">
+                <label>Course Fee Structure PDF URL</label>
+                <input
+                  value={editingCoursePdfDraft}
+                  onChange={(e) => setEditingCoursePdfDraft(e.target.value)}
+                  placeholder="/api/media/... or https://..."
+                />
+              </div>
+            </div>
             <div style={{ display: "flex", justifyContent: "flex-end", gap: 8 }}>
               <button type="button" className="admin-btn" onClick={() => setEditingCourse(null)}>Cancel</button>
               <button type="submit" className="admin-btn admin-btn-primary">Save Course</button>
-            </div>
-          </form>
-        </div>
-      )}
-
-      {/* ==================== BLOG MARKDOWN EDITOR MODAL ==================== */}
-      {(showAddBlog || editingBlog) && (
-        <div className="admin-modal-backdrop" onMouseDown={(e) => { if (e.target === e.currentTarget) { setShowAddBlog(false); setEditingBlog(null); } }}>
-          <form
-            className="admin-modal"
-            style={{ maxWidth: 820 }}
-            onSubmit={async (e) => {
-              e.preventDefault();
-              const fd = new FormData(e.currentTarget);
-              const isEdit = Boolean(editingBlog);
-              const res = await adminFetch("/api/admin/blog", {
-                method: isEdit ? "PATCH" : "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({
-                  slug: editingBlog?.slug || fd.get("slug"),
-                  title: fd.get("title"),
-                  category: fd.get("category"),
-                  status: fd.get("status"),
-                  publishedAt: fd.get("publishedAt"),
-                  coverImage: fd.get("coverImage"),
-                  excerpt: fd.get("excerpt"),
-                  body: blogBodyDraft,
-                }),
-              });
-              if (res.ok) {
-                setShowAddBlog(false);
-                setEditingBlog(null);
-                await loadOverview();
-                notify(isEdit ? "Article updated" : "Article saved");
-              }
-            }}
-          >
-            <h3 style={{ marginTop: 0 }}>{editingBlog ? "Edit Article" : "New Blog Article"}</h3>
-            <div className="admin-grid-2">
-              <div className="admin-field"><label>Title *</label><input name="title" defaultValue={editingBlog?.title} required /></div>
-              <div className="admin-field"><label>Slug (optional)</label><input name="slug" defaultValue={editingBlog?.slug} readOnly={Boolean(editingBlog)} /></div>
-              <div className="admin-field"><label>Category</label><input name="category" defaultValue={editingBlog?.category ?? "Admissions"} /></div>
-              <div className="admin-field">
-                <label>Status</label>
-                <select name="status" defaultValue={editingBlog?.status ?? "published"}>
-                  <option value="published">Published</option>
-                  <option value="draft">Draft</option>
-                </select>
-              </div>
-              <div className="admin-field"><label>Publish Date</label><input name="publishedAt" defaultValue={editingBlog?.publishedAt ?? new Date().toISOString().slice(0, 10)} /></div>
-              <div className="admin-field"><label>Cover Image URL</label><input name="coverImage" defaultValue={editingBlog?.coverImage} /></div>
-            </div>
-            <div className="admin-field"><label>Excerpt *</label><textarea name="excerpt" rows={2} defaultValue={editingBlog?.excerpt} required /></div>
-            <div className="admin-field">
-              <label>Markdown Body &amp; Live Preview *</label>
-              <div className="admin-md-split">
-                <textarea rows={9} value={blogBodyDraft} onChange={(e) => setBlogBodyDraft(e.target.value)} required />
-                <div className="admin-md-preview" dangerouslySetInnerHTML={{ __html: `<p>${renderMarkdownPreview(blogBodyDraft)}</p>` }} />
-              </div>
-            </div>
-            <div style={{ display: "flex", justifyContent: "flex-end", gap: 8 }}>
-              <button type="button" className="admin-btn" onClick={() => { setShowAddBlog(false); setEditingBlog(null); }}>Cancel</button>
-              <button type="submit" className="admin-btn admin-btn-primary">Save Article</button>
             </div>
           </form>
         </div>

@@ -18,7 +18,7 @@
     {
       "binding": "DB",
       "database_name": "futurestep-db",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "aa4903ea-c8fb-4ca2-84f8-b041ad607246",
       "migrations_dir": "migrations"
     }
   ],

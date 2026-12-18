@@ -44,7 +44,21 @@ const heroSlides = [
   { before: "Education loan", accent: "guidance", after: "", eyebrow: "Plan your next step with confidence", next: "Your Future Step Starts Here", image: "/images/library-placeholder.webp", alt: "Representative photo placeholder: healthcare students in a clinical learning environment", replace: "REPLACE: students planning their education" },
 ];
 
-const popular = ["MBBS", "BDS", "B.E. CSE", "Nursing", "Law", "MBA", "Aviation"];
+const popular = [
+  "MBBS",
+  "BDS",
+  "B.E. CSE",
+  "Nursing",
+  "Pharmacy",
+  "Law",
+  "MBA",
+  "Allied Health",
+  "Agriculture",
+  "Architecture",
+  "Aviation",
+  "Marine",
+  "Hotel Management",
+];
 const popularAreas = [
   { name: "Tamil Nadu", href: "/study-in-india/tamil-nadu" },
   { name: "Puducherry", href: "/study-in-india/puducherry" },
@@ -287,7 +301,7 @@ export function StudySearch() {
         <span className="popular-searches-label">Popular courses</span>
         <div className="popular-marquee-wrap">
           <div className="popular-marquee-track">
-            {[...popular, ...popular].map((item, index) => (
+            {[...popular, ...popular, ...popular, ...popular].map((item, index) => (
               <span
                 key={`${item}-${index}`}
                 className="popular-course-item"
@@ -305,7 +319,7 @@ export function StudySearch() {
         <span className="popular-areas-label">Popular areas</span>
         <div className="popular-marquee-wrap">
           <div className="popular-marquee-track popular-marquee-reverse">
-            {[...popularAreas, ...popularAreas].map((area, index) => (
+            {[...popularAreas, ...popularAreas, ...popularAreas, ...popularAreas].map((area, index) => (
               <span
                 key={`${area.name}-${index}`}
                 className="popular-area-item"

@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Fragment, useEffect, useMemo, useState } from "react";
 import { ArrowRightIcon, ArrowUpRightIcon } from "@/components/icons";
+import engineeringData from "@data/engineering.json";
 
 export type CourseCollegeItem = {
   id?: string;
@@ -13,6 +14,7 @@ export type CourseCollegeItem = {
   type?: string;
   category?: string;
   counselling?: string;
+  zone?: string;
   photo?: string;
   logo?: string;
   info?: string[];
@@ -58,16 +60,60 @@ export function CollegeDp({ name, logo }: { name: string; logo?: string }) {
   );
 }
 
+const ENGINEERING_ZONES = [
+  "Chennai Zone",
+  "Coimbatore Zone",
+  "Salem–Namakkal–Erode Zone",
+  "Trichy Zone",
+  "Bengaluru",
+] as const;
+
+const ENGINEERING_ZONE_BY_NAME: Record<string, string> = (() => {
+  const map: Record<string, string> = {};
+  const walk = (node: unknown) => {
+    if (Array.isArray(node)) {
+      node.forEach(walk);
+    } else if (node && typeof node === "object") {
+      const rec = node as { name?: unknown; zone?: unknown };
+      if (typeof rec.name === "string" && typeof rec.zone === "string") {
+        map[rec.name.trim().toLowerCase()] = rec.zone;
+      }
+      Object.values(node).forEach(walk);
+    }
+  };
+  walk(engineeringData);
+  return map;
+})();
+
+function resolveEngineeringZone(c: CourseCollegeItem): string {
+  if (c.zone) return c.zone;
+  const exact = ENGINEERING_ZONE_BY_NAME[c.name.trim().toLowerCase()];
+  if (exact) return exact;
+  const loc = `${c.city ?? ""} ${c.state ?? ""} ${c.name}`.toLowerCase();
+  if (/bengaluru|bangalore|karnataka/.test(loc)) return "Bengaluru";
+  if (/coimbatore|pollachi|tiruppur|udumal/.test(loc)) return "Coimbatore Zone";
+  if (/salem|namakkal|erode|rasipuram|tiruchengode|perundurai|komarapalayam|sankari/.test(loc)) {
+    return "Salem–Namakkal–Erode Zone";
+  }
+  if (/trichy|tiruchirappalli|thanjavur|kumbakonam|pudukkottai|perambalur|ariyalur|karur|madurai|dindigul|tirunelveli|sivakasi/.test(loc)) {
+    return "Trichy Zone";
+  }
+  return "Chennai Zone";
+}
+
 export function CourseCollegeFilter({
   colleges,
   heading,
   defaultCounselling,
+  enableZones = false,
 }: {
   colleges: CourseCollegeItem[];
   heading: string;
   defaultCounselling?: string;
+  enableZones?: boolean;
 }) {
   const [selectedLocation, setSelectedLocation] = useState("all");
+  const [selectedZone, setSelectedZone] = useState("all");
   const [activeSection, setActiveSection] = useState("government");
   const [expandedKey, setExpandedKey] = useState<string | null>(null);
 
@@ -94,9 +140,12 @@ export function CourseCollegeFilter({
                 : c.city === selectedLocation;
         if (!matchesLocation) return false;
       }
+      if (enableZones && selectedZone !== "all") {
+        if (resolveEngineeringZone(c) !== selectedZone) return false;
+      }
       return true;
     });
-  }, [colleges, selectedLocation]);
+  }, [colleges, selectedLocation, enableZones, selectedZone]);
 
   const sections = useMemo(() => {
     const government: CourseCollegeItem[] = [];
@@ -141,6 +190,33 @@ export function CourseCollegeFilter({
           Showing {filtered.length} of {colleges.length} colleges
         </span>
       </div>
+
+      {enableZones && (
+        <div className="zone-filter-bar" role="group" aria-label="Filter by zone">
+          <div className="zone-filter-pills">
+            <button
+              type="button"
+              className={`zone-filter-pill${selectedZone === "all" ? " is-active" : ""}`}
+              onClick={() => { setSelectedZone("all"); setExpandedKey(null); }}
+            >
+              All Zones
+            </button>
+            {ENGINEERING_ZONES.map((zone) => {
+              const active = selectedZone === zone;
+              return (
+                <button
+                  key={zone}
+                  type="button"
+                  className={`zone-filter-pill${active ? " is-active" : ""}`}
+                  onClick={() => { setSelectedZone(zone); setExpandedKey(null); }}
+                >
+                  {zone}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
 
       {sections.length && currentSection ? (
         <div className="course-college-sections">

@@ -5,8 +5,14 @@ const ALLOWED_TYPES: Record<string, string> = {
   "image/jpeg": "jpg",
   "image/png": "png",
   "image/webp": "webp",
+  "application/pdf": "pdf",
+  "video/mp4": "mp4",
+  "video/webm": "webm",
+  "video/quicktime": "mov",
 };
-const MAX_BYTES = 2 * 1024 * 1024; // 2 MB
+const MAX_IMAGE_BYTES = 2 * 1024 * 1024; // 2 MB
+const MAX_PDF_BYTES = 10 * 1024 * 1024; // 10 MB
+const MAX_VIDEO_BYTES = 25 * 1024 * 1024; // 25 MB
 
 export async function GET() {
   const auth = await requireAdminRole(["super_admin", "content_editor"]);
@@ -50,10 +56,13 @@ export async function POST(request: Request) {
 
   const ext = ALLOWED_TYPES[file.type];
   if (!ext) {
-    return Response.json({ error: "Only JPG, PNG, and WEBP images are allowed." }, { status: 400 });
+    return Response.json({ error: "Only JPG, PNG, WEBP images, PDF documents, or MP4, WEBM, MOV videos are allowed." }, { status: 400 });
   }
-  if (file.size > MAX_BYTES) {
-    return Response.json({ error: "File exceeds 2 MB limit." }, { status: 400 });
+  const isVideo = file.type.startsWith("video/");
+  const isPdf = file.type === "application/pdf";
+  const maxAllowed = isVideo ? MAX_VIDEO_BYTES : isPdf ? MAX_PDF_BYTES : MAX_IMAGE_BYTES;
+  if (file.size > maxAllowed) {
+    return Response.json({ error: `File exceeds ${isVideo ? "25 MB" : isPdf ? "10 MB" : "2 MB"} limit.` }, { status: 400 });
   }
 
   const safeBase = file.name

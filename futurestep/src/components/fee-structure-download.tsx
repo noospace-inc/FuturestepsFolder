@@ -16,6 +16,7 @@ type FeeStructureDownloadProps = {
   entrance: string;
   recognition: string;
   fees?: string;
+  feePdfUrl?: string;
   programmes?: string[];
 };
 
@@ -142,7 +143,38 @@ export function FeeStructureDownloadButton(props: FeeStructureDownloadProps) {
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState("");
 
-  const triggerDownload = () => {
+  const triggerDownload = async () => {
+    if (props.feePdfUrl && props.feePdfUrl.trim()) {
+      const targetUrl = props.feePdfUrl.trim();
+      try {
+        if (targetUrl.startsWith("/")) {
+          const resp = await fetch(targetUrl);
+          if (resp.ok) {
+            const blob = await resp.blob();
+            const objUrl = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = objUrl;
+            a.download = `${props.id || "college"}-fee-structure.pdf`;
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            window.setTimeout(() => URL.revokeObjectURL(objUrl), 1000);
+            return;
+          }
+        }
+      } catch {
+        // Fall through to direct link open
+      }
+      const a = document.createElement("a");
+      a.href = targetUrl;
+      a.download = `${props.id || "college"}-fee-structure.pdf`;
+      a.target = "_blank";
+      a.rel = "noreferrer";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      return;
+    }
     const blob = buildFeeStructurePdf(props);
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
@@ -208,7 +240,7 @@ export function FeeStructureDownloadButton(props: FeeStructureDownloadProps) {
         return;
       }
 
-      triggerDownload();
+      await triggerDownload();
       setOpen(false);
       setStudentName("");
       setPhone("");

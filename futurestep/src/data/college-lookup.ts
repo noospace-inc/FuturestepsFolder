@@ -33,6 +33,7 @@ export type DetailedCollege = Omit<RawCollegeRecord, "category" | "counselling" 
   recognition: string;
   entrance: string;
   fees?: string;
+  feePdfUrl?: string;
   overviewText: string;
   quickFactsText: string;
 };

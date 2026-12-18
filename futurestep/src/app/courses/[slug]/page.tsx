@@ -9,7 +9,8 @@ import { DirectorySkeleton } from "@/components/skeletons";
 import { CourseCollegeFilter, type CourseCollegeItem } from "@/components/course-college-filter";
 import type { Course } from "@/components/course-directory";
 import courses from "@data/courses.json";
-import { getPublicCourseColleges, getPublicCourses } from "@/lib/admin-store";
+import { FeeStructureDownloadButton } from "@/components/fee-structure-download";
+import { getPublicCourseColleges, getPublicCourses, getPublicSiteSettings } from "@/lib/admin-store";
 import { seoMetadata } from "@/data/seo";
 
 export const dynamic = "force-dynamic";
@@ -23,7 +24,8 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const course = allCourses.find((item) => item.slug === slug);
+  const liveCourses = await getPublicCourses();
+  const course = liveCourses.find((item) => item.slug === slug) ?? allCourses.find((item) => item.slug === slug);
   return course
     ? seoMetadata(`${course.name} Courses`, `${course.summary} Explore course and college guidance. Confirm current admissions requirements before applying.`)
     : seoMetadata("Course not found", "The requested course page is unavailable.");
@@ -50,7 +52,11 @@ async function CourseDetailContent({ params }: Props) {
   const course = liveCourses.find((item) => item.slug === slug) ?? allCourses.find((item) => item.slug === slug);
   if (!course) notFound();
 
-  const liveColleges = await getPublicCourseColleges(slug);
+  const [liveColleges, siteSettings] = await Promise.all([
+    getPublicCourseColleges(slug),
+    getPublicSiteSettings(),
+  ]);
+  const courseFeePdfUrl = siteSettings.courseFeePdfs?.[slug] || undefined;
   const counsellingBody =
     slug === "medical" || slug === "dental"
       ? "TN Medical Selection / CENTAC / KEA / MCC Counselling"
@@ -58,23 +64,42 @@ async function CourseDetailContent({ params }: Props) {
         ? "TNEA (Anna University) / KEA / COMEDK / University Counselling"
         : "State & University Merit / Entrance Counselling";
 
-  const heroPhoto = `/course_photos/${slug}.jpg`;
+  const hasStaticPhoto = allCourses.some((item) => item.slug === slug);
+  const heroPhoto = hasStaticPhoto ? `/course_photos/${slug}.jpg` : "/images/campus-placeholder.webp";
 
   return <div className="course-detail-page study-region-page">
     <section className="study-region-hero">
-      <div className="study-region-hero-photo"><Image src={heroPhoto} alt={`${course.name} campus`} fill sizes="100vw" quality={60} preload /></div>
+      <div className="study-region-hero-photo"><Image src={heroPhoto} alt={`${course.name} campus`} fill sizes="100vw" quality={90} preload /></div>
       <div className="container study-region-hero-inner">
         <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Courses", href: "/courses" }, { label: course.name }]} />
         <div className="study-region-hero-copy">
           <p className="eyebrow">Course guide · {course.category}</p>
           <h1 className="display">{course.name} <span>Admissions</span></h1>
           <p className="study-region-photo-label">{course.summary}</p>
-          <a className="button button-primary" href="#colleges">Explore colleges <span aria-hidden="true">&#8595;</span></a>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", alignItems: "center" }}>
+            <a className="button button-primary" href="#colleges">Explore colleges <span aria-hidden="true">&#8595;</span></a>
+            <FeeStructureDownloadButton
+              id={`course-${course.slug}`}
+              name={`${course.name} Fee Structure`}
+              programme={course.name}
+              city="Tamil Nadu, Puducherry & Bengaluru"
+              state="South India"
+              type="Course Fee Guide"
+              category={course.category}
+              counselling={counsellingBody}
+              duration={course.duration}
+              eligibility={course.eligibility}
+              entrance={course.entrance}
+              recognition="Recognised by respective statutory council / university"
+              feePdfUrl={courseFeePdfUrl}
+              programmes={course["sub-programmes"]}
+            />
+          </div>
         </div>
       </div>
     </section>
 
-    <section className="region-college-directory" id="colleges"><div className="container"><SectionHeader number="01" label="College directory" before="Find a college for your" accent="course" />{liveColleges.length ? <CourseCollegeFilter colleges={liveColleges as CourseCollegeItem[]} heading={slug === "engineering" ? "Engineering college lists" : `${course.name} college list`} defaultCounselling={counsellingBody} /> : <div className="college-data-pending"><p>Colleges list coming soon - enquire now.</p><Link className="text-link" href="#enquiry">Enquire now <span aria-hidden="true"><ArrowRightIcon /></span></Link></div>}</div></section>
+    <section className="region-college-directory" id="colleges"><div className="container"><SectionHeader number="01" label="College directory" before="Find a college for your" accent="course" />{liveColleges.length ? <CourseCollegeFilter colleges={liveColleges as CourseCollegeItem[]} heading={slug === "engineering" ? "Engineering college lists" : `${course.name} college list`} defaultCounselling={counsellingBody} enableZones={slug === "engineering"} /> : <div className="college-data-pending"><p>Colleges list coming soon - enquire now.</p><Link className="text-link" href="#enquiry">Enquire now <span aria-hidden="true"><ArrowRightIcon /></span></Link></div>}</div></section>
 
     <section className="course-admission-section"><div className="container"><SectionHeader number="02" label="Admission process" before="A clear sequence of" accent="next steps" /><AdmissionTimeline steps={admissionSteps} note="Admission steps and timelines vary by course, counselling body, and academic year." /></div></section>
 

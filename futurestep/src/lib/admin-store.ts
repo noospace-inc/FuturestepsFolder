@@ -81,6 +81,7 @@ export type AdminCollegeItem = {
   category: string;
   counselling: string;
   fees?: string;
+  feePdfUrl?: string;
   programmes: string[];
   photo?: string;
   logo?: string;
@@ -120,9 +121,30 @@ export type AdminBlogPost = {
   updatedAt?: string;
 };
 
+export type HomeBannerSlide = {
+  id: string;
+  title: string;
+  subtitle?: string;
+  imageUrl: string;
+  href?: string;
+};
+
+export type BranchItem = {
+  id?: string;
+  city: string;
+  label?: string;
+  address: string;
+  phone?: string;
+};
+
 export type AdminSiteSettings = typeof siteSeed & {
   logoUrl?: string;
   emblemUrl?: string;
+  aboutVideoUrl?: string;
+  abroadCommonFeePdfUrl?: string;
+  courseFeePdfs?: Record<string, string>;
+  homeBanners?: HomeBannerSlide[];
+  branches?: BranchItem[];
 };
 
 export type AdminState = {
@@ -152,6 +174,7 @@ export function revalidatePublicPages() {
     revalidatePath("/blog/[slug]", "page");
     revalidatePath("/study-in-india");
     revalidatePath("/study-in-india/[region]", "page");
+    revalidatePath("/study-abroad/[country]", "page");
   } catch {
     // Ignore outside request context
   }
@@ -346,6 +369,7 @@ export function mapCollegeRow(r: RawCollegeRow): AdminCollegeItem {
     counselling?: string;
     info?: string[];
     note?: string;
+    feePdfUrl?: string;
   }>(r.details, {});
   return {
     id: r.id,
@@ -356,6 +380,7 @@ export function mapCollegeRow(r: RawCollegeRow): AdminCollegeItem {
     category: details.category || "",
     counselling: details.counselling || "",
     fees: r.fees || "",
+    feePdfUrl: details.feePdfUrl || undefined,
     logo: r.logo || undefined,
     photo: r.photo || undefined,
     info: details.info?.length ? details.info : undefined,
@@ -664,9 +689,16 @@ export async function getPublicCourseColleges(courseSlug: string): Promise<Admin
       return bucket?.colleges ?? [];
     }
     await ensureSeeded(db);
+    await db
+      .prepare(
+        "CREATE TABLE IF NOT EXISTS college_courses (college_id TEXT NOT NULL, course_slug TEXT NOT NULL, PRIMARY KEY (college_id, course_slug))",
+      )
+      .run();
     const res = await db
-      .prepare("SELECT * FROM colleges WHERE course_slug = ? AND active = 1 ORDER BY name ASC")
-      .bind(courseSlug)
+      .prepare(
+        "SELECT * FROM colleges WHERE active = 1 AND (course_slug = ? OR id IN (SELECT college_id FROM college_courses WHERE course_slug = ?)) ORDER BY name ASC",
+      )
+      .bind(courseSlug, courseSlug)
       .all<RawCollegeRow>();
     return (res.results ?? []).map(mapCollegeRow);
   } catch {
@@ -767,6 +799,7 @@ export async function getPublicCollegeById(id: string): Promise<DetailedCollege 
         logo: mapped.logo ?? staticMatch.logo,
         programmes: mapped.programmes?.length ? mapped.programmes : staticMatch.programmes,
         fees: mapped.fees ?? staticMatch.fees,
+        feePdfUrl: mapped.feePdfUrl ?? staticMatch.feePdfUrl,
         note: mapped.note ?? staticMatch.note,
         info: mapped.info?.length ? mapped.info : staticMatch.info,
       };
@@ -800,6 +833,7 @@ export async function getPublicCollegeById(id: string): Promise<DetailedCollege 
       recognition: "Recognised by respective statutory council / university",
       entrance: courseRow?.entrance || "Merit / Entrance Counselling",
       fees: mapped.fees,
+      feePdfUrl: mapped.feePdfUrl,
       overviewText: mapped.note || `${mapped.name} in ${mapped.city}, ${mapped.state} offers ${courseName} admissions with Future Step guidance.`,
       quickFactsText: `${mapped.type} institution in ${mapped.city}, ${mapped.state} offering ${courseName}.`,
     };

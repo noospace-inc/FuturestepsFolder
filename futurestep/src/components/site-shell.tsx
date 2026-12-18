@@ -23,7 +23,9 @@ const phoneHref = siteData.contact.phone ? `tel:${siteData.contact.phone}` : "#c
 const emailHref = siteData.contact.email ? `mailto:${siteData.contact.email}` : "#contact";
 const whatsappHref = siteData.contact.whatsapp ? `https://wa.me/${siteData.contact.whatsapp.replace(/\D/g, "")}` : "#contact";
 const instagramHref = siteData.contact.instagram || "#contact";
-const navItems = ["About Us", "Courses", "Study in India", /* "Study in Abroad", */ "Student Services", "Partner With Us", "Contact Us"];
+const facebookHref = siteData.contact.facebook || "#contact";
+const xHref = siteData.contact.x || "#contact";
+const navItems = ["About Us", "Courses", "Study in India", "Study in Abroad", "Student Services", "Partner With Us", "Contact Us"];
 const footerGroups = [
   { title: "About", links: ["Our approach", "Student guidance", "Partner with us"] },
   { title: "Courses", links: courses.slice(0, 5) },
@@ -152,7 +154,7 @@ export function SiteFooter() {
       <div className="footer-brand"><Link href="/" className="footer-logo-plate" aria-label="Future Step Global Edu Services Home"><BrandLogo /></Link><p>{siteData.brand}</p><address>{siteData.contact.address}</address><div className="footer-contact"><a href={phoneHref}>{siteData.contact.phone}</a><a href={siteData.contact.website} target="_blank" rel="noreferrer">futurestepsedu.in</a><a href={whatsappHref} target="_blank" rel="noreferrer">WhatsApp · {siteData.contact.whatsapp} <ArrowUpRightIcon /></a></div><div className="social-links"><a href={instagramHref} target="_blank" rel="noreferrer">Instagram</a><a href={siteData.contact.facebook} target="_blank" rel="noreferrer">Facebook</a></div></div>
       <div className="footer-links">{footerGroups.map((group) => <div key={group.title}><p className="footer-heading">{group.title}</p><ul>{group.links.map((link) => <li key={link}><Link href={group.title === "Courses" ? courseHref(link) : group.title === "Study in India" ? stateHref(link) : link === "FAQs" ? "/faqs" : link === "Blog" ? "/blog" : link === "Privacy Policy" ? "/privacy-policy" : link === "Terms & Conditions" ? "/terms-and-conditions" : link === "Partner with us" ? "/partner-with-us" : link === "Student services" ? "/student-services" : group.title === "About" ? "/about-us" : "/contact-us"}>{link}</Link></li>)}</ul></div>)}</div>
     </div>
-    <div className="container footer-bottom"><span>© Future Step Global Edu Services</span><span>Guidance for your next step.</span></div>
+    <div className="container footer-bottom"><span>© Future Step Global Edu Services</span><span>Developed by <a href="https://noospace.in/" target="_blank" rel="noreferrer"><strong>Noospace</strong></a></span></div>
   </footer>;
 }
 
@@ -231,6 +233,12 @@ export function EnquiryDrawer({
       </button>
       <a href={instagramHref} target={siteData.contact.instagram ? "_blank" : undefined} rel="noreferrer" className="instagram-action" aria-label="Instagram" title="Instagram">
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" strokeWidth="1.9"/><circle cx="12" cy="12" r="4" stroke="currentColor" strokeWidth="1.9"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg>
+      </a>
+      <a href={facebookHref} target={siteData.contact.facebook ? "_blank" : undefined} rel="noreferrer" className="facebook-action" aria-label="Facebook" title="Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8.1h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.6 1.6-1.6h1.7V3.2c-.3 0-1.3-.1-2.5-.1-2.4 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V21h3.3Z"/></svg>
+      </a>
+      <a href={xHref} target={siteData.contact.x ? "_blank" : undefined} rel="noreferrer" className="x-action" aria-label="X" title="X">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/></svg>
       </a>
     </div>
     {open && <div className="drawer-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) onClose(); }}>

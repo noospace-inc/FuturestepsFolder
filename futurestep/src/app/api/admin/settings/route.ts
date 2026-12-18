@@ -25,6 +25,19 @@ export async function PATCH(request: Request) {
     brand: d.brand ?? current.brand,
     logoUrl: d.logoUrl !== undefined ? d.logoUrl || "/images/Logo copy.png" : current.logoUrl,
     emblemUrl: d.emblemUrl !== undefined ? d.emblemUrl || "/images/logo-emblem.png" : current.emblemUrl,
+    aboutVideoUrl: d.aboutVideoUrl !== undefined ? d.aboutVideoUrl || "/images/StoryExport.mp4" : current.aboutVideoUrl || "/images/StoryExport.mp4",
+    abroadCommonFeePdfUrl:
+      d.abroadCommonFeePdfUrl !== undefined
+        ? d.abroadCommonFeePdfUrl
+        : current.abroadCommonFeePdfUrl ?? "",
+    courseFeePdfs:
+      d.courseFeePdfs !== undefined
+        ? { ...(current.courseFeePdfs ?? {}), ...d.courseFeePdfs }
+        : current.courseFeePdfs ?? {},
+    homeBanners:
+      d.homeBanners !== undefined ? d.homeBanners : current.homeBanners ?? undefined,
+    branches:
+      d.branches !== undefined ? d.branches : current.branches ?? undefined,
     contact: {
       ...current.contact,
       ...(d.contact ?? {}),

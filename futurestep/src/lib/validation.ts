@@ -81,11 +81,23 @@ export const collegeUpsertSchema = z.object({
   category: z.string().trim().max(140).default(""),
   counselling: z.string().trim().max(200).default(""),
   fees: z.string().trim().max(160).default(""),
+  feePdfUrl: z.string().trim().max(500).default(""),
   logo: z.string().trim().max(500).default(""),
   photo: z.string().trim().max(500).default(""),
   note: z.string().trim().max(3000).default(""),
   active: z.boolean().default(true),
   programmes: z.array(z.string().trim().min(1).max(160)).max(120).default([]),
+});
+
+export const courseCreateSchema = z.object({
+  slug: z.string().trim().max(120).optional(),
+  name: z.string().trim().min(2, "Course name is required.").max(120),
+  category: z.string().trim().min(2, "Category is required.").max(120),
+  duration: z.string().trim().max(120).default("3 to 4 Years"),
+  eligibility: z.string().trim().max(300).default("10+2 or equivalent"),
+  entrance: z.string().trim().max(300).default("Merit / Entrance Counselling"),
+  summary: z.string().trim().max(1000).default(""),
+  "sub-programmes": z.array(z.string().trim().min(1).max(160)).max(100).default([]),
 });
 
 export const coursePatchSchema = z.object({
@@ -115,6 +127,33 @@ export const settingsPatchSchema = z.object({
   brand: z.string().trim().min(2).max(160).optional(),
   logoUrl: z.string().trim().max(500).optional(),
   emblemUrl: z.string().trim().max(500).optional(),
+  aboutVideoUrl: z.string().trim().max(500).optional(),
+  abroadCommonFeePdfUrl: z.string().trim().max(500).optional(),
+  courseFeePdfs: z.record(z.string(), z.string().trim().max(500)).optional(),
+  homeBanners: z
+    .array(
+      z.object({
+        id: z.string().trim().min(1).max(80),
+        title: z.string().trim().max(160).optional().default(""),
+        subtitle: z.string().trim().max(300).optional().default(""),
+        imageUrl: z.string().trim().min(1).max(500),
+        href: z.string().trim().max(400).optional().default(""),
+      }),
+    )
+    .max(20)
+    .optional(),
+  branches: z
+    .array(
+      z.object({
+        id: z.string().trim().max(80).optional(),
+        city: z.string().trim().min(1, "City is required.").max(80),
+        label: z.string().trim().max(40).optional().default("Branch"),
+        address: z.string().trim().min(1, "Address is required.").max(300),
+        phone: z.string().trim().max(40).optional().default(""),
+      }),
+    )
+    .max(30)
+    .optional(),
   contact: z
     .object({
       phone: z.string().trim().max(40).optional(),

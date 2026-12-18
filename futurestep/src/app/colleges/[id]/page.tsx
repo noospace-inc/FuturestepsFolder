@@ -8,7 +8,7 @@ import { CollegeDetailSkeleton } from "@/components/skeletons";
 import { CollegeContactCard } from "@/components/college-contact-card";
 import { FeeStructureDownloadButton } from "@/components/fee-structure-download";
 import { allDetailedColleges } from "@/data/college-lookup";
-import { getPublicCollegeById } from "@/lib/admin-store";
+import { getPublicCollegeById, getPublicSiteSettings } from "@/lib/admin-store";
 import { seoMetadata } from "@/data/seo";
 
 export const revalidate = 60;
@@ -40,8 +40,13 @@ export default function CollegeDetailPage({ params }: Props) {
 
 async function CollegeDetailContent({ params }: Props) {
   const { id } = await params;
-  const college = await getPublicCollegeById(id);
+  const [college, siteSettings] = await Promise.all([
+    getPublicCollegeById(id),
+    getPublicSiteSettings(),
+  ]);
   if (!college) notFound();
+  const courseSlug = college.courseHref.replace(/^\/courses\//, "");
+  const effectiveFeePdfUrl = college.feePdfUrl || siteSettings.courseFeePdfs?.[courseSlug] || undefined;
 
   const photoSrc = college.photo ?? "/images/campus-placeholder.webp";
 
@@ -157,6 +162,7 @@ async function CollegeDetailContent({ params }: Props) {
                 entrance={college.entrance}
                 recognition={college.recognition}
                 fees={college.fees}
+                feePdfUrl={effectiveFeePdfUrl}
                 programmes={college.programmes}
               />
             </div>
