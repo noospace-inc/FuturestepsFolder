@@ -2,7 +2,7 @@ services:
   - type: web
     name: futurestep
     runtime: node
-    rootDir: futurestep
+    rootDir: frontend
     plan: free
     buildCommand: npm install && npm run build
     startCommand: npm run start

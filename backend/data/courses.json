@@ -1,0 +1,247 @@
+[
+  {
+    "slug": "engineering",
+    "name": "Engineering",
+    "category": "Engineering & Technology",
+    "summary": "Compare B.E. and B.Tech specialisations across Tamil Nadu and Bengaluru through TNEA, KCET, COMEDK, and university counselling.",
+    "duration": "4 Years (8 Semesters)",
+    "eligibility": "10+2 with Physics, Chemistry & Mathematics (min 45%–50% aggregate)",
+    "entrance": "TNEA Merit / KCET / COMEDK / VITEEE / SRMJEEE / JEE Main",
+    "sub-programmes": [
+      "B.E. Computer Science & Engineering (CSE)",
+      "B.Tech. Artificial Intelligence & Data Science (AI & DS)",
+      "B.E. Electronics & Communication (ECE)",
+      "B.E. Mechanical Engineering",
+      "B.E. Electrical & Electronics (EEE)",
+      "B.Tech. Information Technology (IT)",
+      "B.E. Civil Engineering",
+      "B.E. Biomedical Engineering",
+      "B.E. Mechatronics / Robotics",
+      "B.Tech. Biotechnology"
+    ]
+  },
+  {
+    "slug": "medical",
+    "name": "Medical",
+    "category": "Medical",
+    "summary": "Explore MBBS admission routes across Government, Private, and Deemed Medical Colleges via TN Medical Selection, CENTAC, KEA, and MCC.",
+    "duration": "5.5 Years (4.5 Years Academic + 1 Year Internship)",
+    "eligibility": "10+2 with Physics, Chemistry, Biology/Biotechnology & NEET UG Qualified",
+    "entrance": "NEET UG",
+    "sub-programmes": [
+      "MBBS (Bachelor of Medicine & Bachelor of Surgery)",
+      "MD / MS (Postgraduate Specialisations)",
+      "General Medicine & Surgery",
+      "Paediatrics & Obstetrics",
+      "Community Medicine & Clinical Rotations"
+    ]
+  },
+  {
+    "slug": "dental",
+    "name": "Dental",
+    "category": "Dental",
+    "summary": "Explore BDS admissions across Government, Private, and Deemed Dental Colleges in Tamil Nadu through TN Medical Selection and MCC.",
+    "duration": "5 Years (4 Years Academic + 1 Year Internship)",
+    "eligibility": "10+2 with Physics, Chemistry, Biology/Biotechnology & NEET UG Qualified",
+    "entrance": "NEET UG",
+    "sub-programmes": [
+      "BDS (Bachelor of Dental Surgery)",
+      "MDS — Orthodontics & Dentofacial Orthopaedics",
+      "MDS — Oral & Maxillofacial Surgery",
+      "MDS — Prosthodontics & Implantology",
+      "MDS — Conservative Dentistry & Endodontics"
+    ]
+  },
+  {
+    "slug": "nursing",
+    "name": "Nursing",
+    "category": "Nursing",
+    "summary": "Compare B.Sc. Nursing, GNM, and Post Basic Nursing programmes across INC-recognised colleges in Tamil Nadu.",
+    "duration": "4 Years (B.Sc. Nursing) / 3 Years (GNM)",
+    "eligibility": "10+2 with Physics, Chemistry & Biology (min 45% aggregate)",
+    "entrance": "TN Medical Selection / Merit-Based Counselling",
+    "sub-programmes": [
+      "B.Sc. Nursing",
+      "GNM (General Nursing & Midwifery)",
+      "Post Basic B.Sc. Nursing",
+      "M.Sc. Medical-Surgical Nursing",
+      "M.Sc. Paediatric / OBG Nursing"
+    ]
+  },
+  {
+    "slug": "allied-health-science",
+    "name": "Allied Health Science",
+    "category": "Allied Health",
+    "summary": "Review diagnostic, clinical, and therapeutic B.Sc. Allied Health Science programmes offered by medical universities and hospitals.",
+    "duration": "3 to 4 Years (incl. Clinical Internship)",
+    "eligibility": "10+2 with Physics, Chemistry & Biology",
+    "entrance": "Institutional Merit / State Allied Health Counselling",
+    "sub-programmes": [
+      "B.Sc. Cardiac Care Technology",
+      "B.Sc. Medical Laboratory Technology (MLT)",
+      "B.Sc. Radiology & Imaging Technology",
+      "B.Sc. Operation Theatre & Anaesthesia Technology",
+      "B.Sc. Dialysis Technology",
+      "BPT (Bachelor of Physiotherapy)",
+      "B.Optom (Optometry)"
+    ]
+  },
+  {
+    "slug": "pharmacy",
+    "name": "Pharmacy",
+    "category": "Pharmacy",
+    "summary": "Compare PCI-approved B.Pharm, D.Pharm, and Pharm.D programmes across Tamil Nadu and Bengaluru institutions.",
+    "duration": "4 Years (B.Pharm) / 2 Years (D.Pharm) / 6 Years (Pharm.D)",
+    "eligibility": "10+2 with Physics, Chemistry & Biology or Mathematics",
+    "entrance": "State Pharmacy Counselling / University Merit",
+    "sub-programmes": [
+      "B.Pharm (Bachelor of Pharmacy)",
+      "D.Pharm (Diploma in Pharmacy)",
+      "Pharm.D (Doctor of Pharmacy)",
+      "M.Pharm (Pharmaceutics / Pharmacology)"
+    ]
+  },
+  {
+    "slug": "arts-science",
+    "name": "Arts & Science",
+    "category": "Arts & Science",
+    "summary": "Explore undergraduate B.A., B.Sc., B.Com., and BCA degree programmes across autonomous and university-affiliated colleges.",
+    "duration": "3 Years (6 Semesters)",
+    "eligibility": "10+2 pass from a recognised board in relevant stream",
+    "entrance": "10+2 Merit / University Admission",
+    "sub-programmes": [
+      "B.Sc. Computer Science / Data Science",
+      "B.Com. (General / Accounting & Finance)",
+      "BCA (Bachelor of Computer Applications)",
+      "B.B.A. (Business Administration)",
+      "B.A. English / Economics",
+      "B.Sc. Biotechnology / Microbiology"
+    ]
+  },
+  {
+    "slug": "management",
+    "name": "Management",
+    "category": "Management",
+    "summary": "Compare BBA and MBA programmes across AICTE/UGC-approved business schools and universities.",
+    "duration": "3 Years (BBA) / 2 Years (MBA)",
+    "eligibility": "10+2 pass (BBA) / Bachelor's degree with min 50% (MBA)",
+    "entrance": "TANCET / CAT / MAT / CMAT / University Entrance",
+    "sub-programmes": [
+      "BBA (Bachelor of Business Administration)",
+      "MBA — Finance & Banking",
+      "MBA — Marketing & Analytics",
+      "MBA — Human Resource Management",
+      "MBA — Operations & Supply Chain",
+      "PGDM (Post Graduate Diploma in Management)"
+    ]
+  },
+  {
+    "slug": "law",
+    "name": "Law",
+    "category": "Law",
+    "summary": "Review BCI-approved 5-year integrated and 3-year LL.B. programmes through TNDALU and private law universities.",
+    "duration": "5 Years (Integrated) / 3 Years (LL.B.)",
+    "eligibility": "10+2 pass (5-Year) / Bachelor's degree (3-Year)",
+    "entrance": "TNDALU Merit / CLAT / LSAT-India / University Test",
+    "sub-programmes": [
+      "B.A. LL.B. (Hons) — 5 Years",
+      "B.Com. LL.B. (Hons) — 5 Years",
+      "B.B.A. LL.B. (Hons) — 5 Years",
+      "LL.B. — 3 Years",
+      "LL.M. (Master of Laws)"
+    ]
+  },
+  {
+    "slug": "agriculture",
+    "name": "Agriculture",
+    "category": "Agriculture",
+    "summary": "Explore ICAR/TNAU-affiliated B.Sc. (Hons.) Agriculture, Horticulture, and Agricultural Engineering programmes.",
+    "duration": "4 Years (8 Semesters)",
+    "eligibility": "10+2 with Science / Agriculture subjects",
+    "entrance": "TNAU Merit Counselling / ICAR AIEEA",
+    "sub-programmes": [
+      "B.Sc. (Hons) Agriculture",
+      "B.Sc. (Hons) Horticulture",
+      "B.Tech. Agricultural Engineering",
+      "B.Tech. Food Technology",
+      "B.Sc. (Hons) Forestry"
+    ]
+  },
+  {
+    "slug": "veterinary",
+    "name": "Veterinary",
+    "category": "Veterinary",
+    "summary": "Review B.V.Sc. & A.H. admission pathways regulated by the Veterinary Council of India (VCI) and state veterinary universities.",
+    "duration": "5.5 Years (incl. 1-Year Compulsory Internship)",
+    "eligibility": "10+2 with Physics, Chemistry, Biology & English",
+    "entrance": "NEET UG / TANUVAS & VCI Counselling",
+    "sub-programmes": [
+      "B.V.Sc. & A.H. (Bachelor of Veterinary Science & Animal Husbandry)",
+      "M.V.Sc. (Veterinary Surgery & Radiology)",
+      "M.V.Sc. (Veterinary Medicine)",
+      "Livestock Production & Management"
+    ]
+  },
+  {
+    "slug": "architecture",
+    "name": "Architecture",
+    "category": "Architecture",
+    "summary": "Compare COA-approved B.Arch. programmes with studio design training, portfolio guidance, and entrance preparation.",
+    "duration": "5 Years (10 Semesters)",
+    "eligibility": "10+2 with Physics, Chemistry & Mathematics (min 50% aggregate)",
+    "entrance": "NATA / JEE Main Paper 2",
+    "sub-programmes": [
+      "B.Arch (Bachelor of Architecture)",
+      "B.Plan (Bachelor of Planning)",
+      "B.Des (Interior & Spatial Design)",
+      "M.Arch (Urban / Sustainable Architecture)"
+    ]
+  },
+  {
+    "slug": "aviation",
+    "name": "Aviation",
+    "category": "Aviation",
+    "summary": "Explore DGCA-aligned Aircraft Maintenance Engineering, B.Sc. Aviation, and Airport Management programmes.",
+    "duration": "3 Years (Degree) / 2–3 Years (AME)",
+    "eligibility": "10+2 with Physics, Chemistry & Mathematics (for AME/Technical)",
+    "entrance": "AME CET / Institutional Merit",
+    "sub-programmes": [
+      "B.Sc. Aviation / Aeronautical Science",
+      "B.Tech. Aeronautical / Aerospace Engineering",
+      "AME (Aircraft Maintenance Engineering — DGCA)",
+      "BBA Aviation & Airport Management",
+      "Commercial Pilot Ground Training"
+    ]
+  },
+  {
+    "slug": "marine",
+    "name": "Marine",
+    "category": "Marine",
+    "summary": "Compare DGS-approved Marine Engineering and Nautical Science programmes at maritime universities and academies.",
+    "duration": "4 Years (B.Tech Marine) / 3 Years (B.Sc. Nautical Science)",
+    "eligibility": "10+2 with PCM (min 60%) & Medical Fitness (DGS norms)",
+    "entrance": "IMU CET + Sponsorship / Medical Screening",
+    "sub-programmes": [
+      "B.E. / B.Tech. Marine Engineering",
+      "B.Sc. Nautical Science",
+      "GME (Graduate Marine Engineering)",
+      "DNS (Diploma in Nautical Science)",
+      "GP Rating (General Purpose Rating)"
+    ]
+  },
+  {
+    "slug": "hotel-management",
+    "name": "Hotel Management",
+    "category": "Hospitality",
+    "summary": "Review B.Sc. Hospitality & Hotel Administration and Culinary Arts programmes with industrial training.",
+    "duration": "3 to 4 Years",
+    "eligibility": "10+2 pass in any stream from a recognised board",
+    "entrance": "NCHM JEE / Institutional Interview",
+    "sub-programmes": [
+      "B.Sc. Hospitality & Hotel Administration",
+      "B.Sc. Catering Science & Hotel Management",
+      "BHM (Bachelor of Hotel Management)",
+      "Diploma in Culinary Arts & Bakery"
+    ]
+  }
+]

@@ -1,0 +1,911 @@
+/* ==========================================================================
+   Future Step Global Edu Services (FSGES) — Hero Section Styles
+   ========================================================================== */
+
+.fs-hero {
+  --fs-bg: #eef6ff;
+  --fs-navy: #0B1F4B;
+  --fs-blue: #1E6FD9;
+  --fs-cyan: #4FD8E8;
+  --fs-gold: #C98B4A;
+  --fs-ink: #0B1F4B;
+  --fs-muted: #526075;
+  --fs-card-shadow: 0 12px 32px rgba(11, 31, 75, 0.12);
+
+  position: relative;
+  z-index: 10;
+  display: flex;
+  min-height: calc(100vh - 104px);
+  width: 100%;
+  align-items: center;
+  overflow: hidden;
+  background: var(--fs-bg);
+  padding-block: clamp(32px, 4.5vw, 60px);
+}
+
+/* Staircase-style animated background: gradient mesh, drifting circuits, orbit rings, black dots & hexagons */
+.fs-bg-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.fs-hero-mesh {
+  position: absolute;
+  inset: -12%;
+  background:
+    radial-gradient(circle at 76% 32%, rgba(79, 216, 232, 0.18), transparent 44%),
+    radial-gradient(circle at 20% 78%, rgba(30, 111, 217, 0.11), transparent 46%),
+    radial-gradient(circle at 52% 16%, rgba(201, 139, 74, 0.06), transparent 40%);
+  animation: fs-mesh-drift 16s ease-in-out infinite alternate;
+}
+
+@keyframes fs-mesh-drift {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  100% {
+    transform: translate3d(-2%, 2%, 0) scale(1.04);
+  }
+}
+
+.fs-hero-circuit-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  animation: fs-circuit-drift 28s linear infinite alternate;
+}
+
+@keyframes fs-circuit-drift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  100% {
+    transform: translate3d(-28px, -18px, 0);
+  }
+}
+
+.fs-hero-orbits-bg {
+  position: absolute;
+  top: 50%;
+  right: 2%;
+  width: min(56vw, 720px);
+  height: auto;
+  transform: translateY(-50%);
+}
+
+.fs-bg-orbit {
+  transform-origin: 325px 235px;
+  animation: fs-orbit-cw 64s linear infinite;
+}
+
+.fs-bg-orbit-inner {
+  transform-origin: 325px 235px;
+  animation: fs-orbit-ccw 46s linear infinite;
+}
+
+@keyframes fs-orbit-cw {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fs-orbit-ccw {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+.fs-dot {
+  animation: fs-dot-drift 6.2s ease-in-out infinite;
+}
+
+.fs-dot-2 {
+  animation-duration: 7.4s;
+  animation-delay: -1.5s;
+}
+
+.fs-dot-3 {
+  animation-duration: 5.8s;
+  animation-delay: -2.4s;
+}
+
+.fs-dot-4 {
+  animation-duration: 6.8s;
+  animation-delay: -0.9s;
+}
+
+.fs-dot-5 {
+  animation-duration: 7.1s;
+  animation-delay: -3.2s;
+}
+
+@keyframes fs-dot-drift {
+
+  0%,
+  100% {
+    transform: translate3d(0, -6px, 0);
+  }
+
+  50% {
+    transform: translate3d(0, 6px, 0);
+  }
+}
+
+.fs-parallax-slot {
+  transform: translate3d(var(--px, 0px), var(--py, 0px), 0);
+  will-change: transform;
+}
+
+/* Container & Two-Column Grid (48% / 52%) */
+.fs-hero-inner {
+  position: relative;
+  z-index: 2;
+  width: min(100% - (var(--gutter, 24px) * 2), var(--content-max, 1340px));
+  margin-inline: auto;
+}
+
+.fs-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 48fr) minmax(0, 52fr);
+  align-items: center;
+  gap: clamp(24px, 3.6vw, 48px);
+}
+
+/* ==========================================================================
+   LEFT COLUMN
+   ========================================================================== */
+.fs-hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.fs-slide-swap {
+  animation: fs-slide-in 480ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes fs-slide-in {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.fs-hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 18px;
+  border: 1px solid rgba(30, 111, 217, 0.25);
+  border-radius: 999px;
+  background: rgba(79, 216, 232, 0.14);
+  padding: 8px 16px;
+  color: var(--fs-navy);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.fs-hero-tag::before {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--fs-cyan), var(--fs-blue));
+  content: "";
+}
+
+.fs-h1 {
+  margin: 0;
+  color: var(--fs-navy);
+  font-family: var(--font-display), "Plus Jakarta Sans", "Inter", sans-serif;
+  font-size: clamp(2.45rem, 4.4vw, 4.1rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.06;
+}
+
+.fs-line-mask {
+  display: block;
+  overflow: hidden;
+}
+
+.fs-line-mask.fs-line-underlined {
+  overflow: visible;
+  padding-bottom: 14px;
+}
+
+.fs-line-inner {
+  position: relative;
+  display: inline-block;
+}
+
+.fs-grad-sweep {
+  background: linear-gradient(110deg, var(--fs-blue) 0%, var(--fs-cyan) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.fs-underline-svg {
+  position: absolute;
+  bottom: -11px;
+  left: 0;
+  width: 94%;
+  height: 16px;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.fs-cursor-mark {
+  position: absolute;
+  top: 2px;
+  right: -28px;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  filter: drop-shadow(0 4px 10px rgba(30, 111, 217, 0.28));
+}
+
+.fs-sub {
+  max-width: 470px;
+  margin: 18px 0 0;
+  color: var(--fs-muted);
+  font-size: clamp(1rem, 1.25vw, 1.125rem);
+  line-height: 1.58;
+}
+
+.fs-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.fs-btn-navy {
+  display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(110deg, var(--fs-blue) 0%, var(--fs-cyan) 100%);
+  padding: 13px 26px;
+  color: #FFFFFF;
+  font-size: 14.5px;
+  font-weight: 650;
+  cursor: pointer;
+  box-shadow: 0 12px 26px rgba(30, 111, 217, 0.28);
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.fs-btn-navy:hover {
+  transform: translate3d(0, -3px, 0);
+  box-shadow: 0 16px 32px rgba(30, 111, 217, 0.36);
+}
+
+.fs-btn-outline {
+  display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1.5px solid rgba(11, 31, 75, 0.22);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.88);
+  padding: 13px 24px;
+  color: var(--fs-navy);
+  font-size: 14.5px;
+  font-weight: 650;
+  text-decoration: none;
+  transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.fs-btn-outline:hover {
+  transform: translate3d(0, -3px, 0);
+  border-color: var(--fs-blue);
+  box-shadow: 0 10px 24px rgba(11, 31, 75, 0.1);
+}
+
+.fs-btn-arrow {
+  display: inline-flex;
+  transition: transform 200ms ease;
+}
+
+.fs-btn-navy:hover .fs-btn-arrow {
+  transform: translate3d(3px, -2px, 0);
+}
+
+/* ==========================================================================
+   RIGHT COLUMN: Layered Composition + Far-Right Stats
+   ========================================================================== */
+.fs-visual-col {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(18px, 2.2vw, 30px);
+}
+
+.fs-collage {
+  position: relative;
+  width: 100%;
+  max-width: 490px;
+  min-height: 500px;
+  margin-inline: auto;
+}
+
+/* 1. Campus Photo Card (top, behind everything) */
+.fs-campus-slot {
+  position: absolute;
+  top: 72px;
+  left: 16px;
+  z-index: 1;
+}
+
+.fs-campus-card {
+  width: 240px;
+  height: 152px;
+  overflow: hidden;
+  border: 4px solid #FFFFFF;
+  border-radius: 16px;
+  background: var(--fs-navy);
+  box-shadow: var(--fs-card-shadow);
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.fs-campus-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 2. Large Navy-Blue Rounded Card (24px radius, below & right of campus) */
+.fs-navy-slot {
+  position: absolute;
+  right: 12px;
+  bottom: 18px;
+  z-index: 2;
+  width: 72%;
+  height: 335px;
+}
+
+.fs-navy-card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 24px;
+  background: linear-gradient(155deg, #38BDF8 0%, #1E6FD9 52%, #1659B8 100%);
+  box-shadow: 0 22px 48px rgba(30, 111, 217, 0.24);
+}
+
+.fs-card-waves {
+  position: absolute;
+  right: -12px;
+  bottom: 0;
+  left: -12px;
+  width: calc(100% + 24px);
+  height: 132px;
+  pointer-events: none;
+}
+
+/* 3. Transparent PNG Student Cut-Out standing on the Navy Card (head & shoulders rise above) */
+.fs-student-slot {
+  position: absolute;
+  right: 22px;
+  bottom: 18px;
+  z-index: 3;
+  width: 66%;
+  height: 410px;
+  pointer-events: none;
+}
+
+.fs-student-cutout {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.fs-student-png {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 12px 24px rgba(11, 31, 75, 0.24));
+}
+
+/* 4. White Card: Popular Courses (overlapping top-left of campus) */
+.fs-courses-slot {
+  position: absolute;
+  top: -46px;
+  left: 28px;
+  z-index: 4;
+}
+
+.fs-courses-card {
+  width: 188px;
+  border: 1px solid rgba(11, 31, 75, 0.06);
+  border-radius: 16px;
+  background: #FFFFFF;
+  padding: 13px 15px;
+  box-shadow: var(--fs-card-shadow);
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.fs-card-title {
+  margin: 0 0 10px;
+  color: var(--fs-navy);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.fs-course-toggles {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fs-course-toggles li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--fs-navy);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.fs-course-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.fs-course-icon {
+  display: grid;
+  width: 20px;
+  height: 20px;
+  place-items: center;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.fs-course-icon svg {
+  width: 12px;
+  height: 12px;
+}
+
+.fs-toggle {
+  position: relative;
+  display: inline-flex;
+  width: 32px;
+  min-width: 32px;
+  height: 18px;
+  min-height: 18px;
+  align-items: center;
+  border: 0;
+  border-radius: 999px;
+  background: #DCE3EE;
+  padding: 2px;
+  cursor: pointer;
+  transition: background-color 260ms ease;
+}
+
+.fs-toggle.is-on {
+  background: var(--fs-blue);
+}
+
+.fs-toggle-knob {
+  display: block;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  box-shadow: 0 1px 3px rgba(11, 31, 75, 0.22);
+  transform: translate3d(0, 0, 0);
+  transition: transform 260ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.fs-toggle.is-on .fs-toggle-knob {
+  transform: translate3d(14px, 0, 0);
+}
+
+/* 5. White Card: Our Counsellors (overlapping bottom-left of student card) */
+.fs-counsellors-slot {
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+  z-index: 4;
+}
+
+.fs-counsellors-card {
+  position: relative;
+  overflow: hidden;
+  width: 248px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  background: #1b1715;
+  padding: 16px 18px;
+  box-shadow: 0 18px 40px rgba(11, 31, 75, 0.24);
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.fs-trust-bg {
+  object-fit: cover;
+  opacity: 0.42;
+}
+
+.fs-trust-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(155deg, rgba(44, 30, 18, 0.7) 0%, rgba(11, 24, 48, 0.9) 100%);
+  pointer-events: none;
+}
+
+.fs-counsellor-list {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.fs-counsellor-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.fs-avatar {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  place-items: center;
+  border: 1.5px solid rgba(255, 255, 255, 0.36);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+}
+
+.fs-person-meta {
+  display: grid;
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.fs-person-meta strong {
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.fs-person-meta small {
+  color: var(--fs-muted);
+  font-size: 10px;
+}
+
+/* Hover lift on cards */
+.fs-hover-card:hover {
+  transform: translate3d(0, -4px, 0);
+  box-shadow: 0 18px 42px rgba(11, 31, 75, 0.18);
+}
+
+/* 6. Blue Pill: Admission Guidance (right edge, overlapping student card) */
+.fs-pill-slot {
+  position: absolute;
+  right: -8px;
+  bottom: 118px;
+  z-index: 4;
+}
+
+.fs-guidance-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #2D8EFF 0%, var(--fs-blue) 100%);
+  padding: 10px 16px;
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+  box-shadow: 0 12px 28px rgba(30, 111, 217, 0.36);
+}
+
+@keyframes fs-pill-glow {
+
+  0%,
+  100% {
+    box-shadow: 0 12px 28px rgba(30, 111, 217, 0.36);
+  }
+
+  50% {
+    box-shadow: 0 14px 36px rgba(79, 216, 232, 0.58);
+  }
+}
+
+.fs-cap-icon {
+  width: 18px;
+  height: 18px;
+  color: #FFFFFF;
+}
+
+/* 7. Stats Stacked at Far Right */
+.fs-stats-col {
+  display: grid;
+  gap: 28px;
+  padding-left: 6px;
+}
+
+.fs-stat-block {
+  display: grid;
+  gap: 4px;
+}
+
+.fs-stat-num {
+  color: var(--fs-navy);
+  font-family: var(--font-display), "Plus Jakarta Sans", "Inter", sans-serif;
+  font-size: clamp(2rem, 2.8vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.fs-stat-lbl {
+  color: var(--fs-muted);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+
+/* Tablet (768px - 1024px): scale right composition down, stats below it */
+@media (max-width: 1024px) {
+  .fs-hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: 24px;
+  }
+
+  .fs-h1 {
+    font-size: clamp(2.3rem, 4.4vw, 3.3rem);
+  }
+
+  .fs-visual-col {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .fs-collage {
+    max-width: 390px;
+    min-height: 410px;
+  }
+
+  .fs-campus-slot {
+    top: 56px;
+    left: 10px;
+  }
+
+  .fs-campus-card {
+    width: 185px;
+    height: 122px;
+  }
+
+  .fs-navy-slot {
+    right: 8px;
+    bottom: 14px;
+    width: 74%;
+    height: 278px;
+  }
+
+  .fs-student-slot {
+    right: 16px;
+    bottom: 14px;
+    width: 68%;
+    height: 340px;
+  }
+
+  .fs-courses-slot {
+    top: -36px;
+    left: 20px;
+  }
+
+  .fs-courses-card {
+    width: 168px;
+    padding: 11px 12px;
+  }
+
+  .fs-counsellors-card {
+    width: 200px;
+    padding: 12px 13px;
+  }
+
+  .fs-stats-col {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    justify-items: center;
+    gap: 16px;
+    padding-left: 0;
+    text-align: center;
+  }
+}
+
+/* Mobile (< 768px): animation first, then copy, student card + pill + counsellors only */
+@media (max-width: 767px) {
+  .fs-hero {
+    min-height: auto;
+    padding-block: 28px 44px;
+  }
+
+  .fs-hero-orbits-bg {
+    top: 24px;
+    right: 50%;
+    bottom: auto;
+    width: 110vw;
+    transform: translateX(50%);
+  }
+
+  .fs-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .fs-visual-col {
+    order: -1;
+  }
+
+  .fs-h1 {
+    font-size: 2.5rem;
+  }
+
+  .fs-cursor-mark {
+    right: -22px;
+    width: 20px;
+    height: 20px;
+  }
+
+  .fs-actions,
+  .fs-btn-navy,
+  .fs-btn-outline {
+    width: 100%;
+  }
+
+  .fs-collage {
+    max-width: 350px;
+    min-height: 390px;
+  }
+
+  .fs-campus-slot {
+    top: 88px;
+    left: 4px;
+  }
+
+  .fs-campus-card {
+    width: 152px;
+    height: 98px;
+    border-width: 3px;
+    border-radius: 12px;
+  }
+
+  .fs-courses-slot {
+    top: 0;
+    left: 10px;
+  }
+
+  .fs-courses-card {
+    width: 148px;
+    padding: 9px 10px;
+    border-radius: 12px;
+  }
+
+  .fs-card-title {
+    margin-bottom: 6px;
+    font-size: 10px;
+  }
+
+  .fs-course-toggles {
+    gap: 5px;
+  }
+
+  .fs-course-toggles li {
+    font-size: 10px;
+  }
+
+  .fs-navy-slot {
+    right: 4px;
+    bottom: 14px;
+    width: 74%;
+    height: 245px;
+  }
+
+  .fs-student-slot {
+    right: 12px;
+    bottom: 14px;
+    width: 68%;
+    height: 300px;
+  }
+
+  .fs-counsellors-slot {
+    bottom: 4px;
+    left: 0;
+  }
+
+  .fs-counsellors-card {
+    width: 186px;
+    padding: 10px 12px;
+  }
+
+  .fs-avatar {
+    width: 24px;
+    height: 24px;
+    flex-basis: 24px;
+    font-size: 9px;
+  }
+
+  .fs-person-meta strong {
+    font-size: 11px;
+  }
+
+  .fs-person-meta small {
+    font-size: 9px;
+  }
+
+  .fs-pill-slot {
+    top: 0;
+    right: 0;
+    bottom: auto;
+  }
+
+  .fs-guidance-pill {
+    padding: 8px 13px;
+    font-size: 11px;
+  }
+}
+
+/* Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+
+  .fs-dot,
+  .fs-hero-mesh,
+  .fs-hero-circuit-bg,
+  .fs-bg-orbit,
+  .fs-bg-orbit-inner,
+  .fs-slide-swap,
+  .fs-guidance-pill {
+    animation: none !important;
+  }
+
+  .fs-hover-card,
+  .fs-btn-navy,
+  .fs-btn-outline,
+  .fs-btn-arrow,
+  .fs-toggle,
+  .fs-toggle-knob {
+    transition: none !important;
+  }
+
+  .fs-parallax-slot {
+    transform: none !important;
+  }
+}
