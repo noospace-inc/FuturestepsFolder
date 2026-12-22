@@ -579,10 +579,6 @@ export function AdminDashboard({ initialAuthenticated }: { initialAuthenticated:
           <button type="submit" className="admin-btn admin-btn-primary" style={{ width: "100%", padding: "11px 16px" }}>
             Sign in to Admin Panel
           </button>
-
-          <p className="admin-hint">
-            Protected by 12-hour sliding HMAC sessions and 15-minute lockout after 5 failed attempts.
-          </p>
         </form>
       </div>
     );

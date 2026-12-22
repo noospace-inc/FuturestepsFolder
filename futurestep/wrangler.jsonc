@@ -21,11 +21,5 @@
       "database_id": "aa4903ea-c8fb-4ca2-84f8-b041ad607246",
       "migrations_dir": "migrations"
     }
-  ],
-  "r2_buckets": [
-    {
-      "binding": "MEDIA",
-      "bucket_name": "futurestep-media"
-    }
   ]
 }
