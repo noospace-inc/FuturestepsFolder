@@ -1,0 +1,42 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import { Breadcrumb, SectionHeader } from "@frontend/components/foundation";
+import { DirectorySkeleton } from "@frontend/components/skeletons";
+import { RegionDirectory } from "@frontend/components/region-directory";
+import { studyRegions } from "@shared/data/regions";
+import { seoMetadata } from "@shared/seo";
+
+type Props = { params: Promise<{ region: string }> };
+
+export function generateStaticParams() {
+  return studyRegions.map((region) => ({ region: region.slug }));
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { region: slug } = await params;
+  const region = studyRegions.find((item) => item.slug === slug);
+  return region
+    ? seoMetadata(`Study in ${region.name}`, `Explore MBBS admission, BDS colleges and engineering options in ${region.name}. Browse the college directory and verify current admission details.`)
+    : seoMetadata("Study destination not found", "The requested study destination is unavailable.");
+}
+
+export default function StudyRegionPage({ params }: Props) {
+  return (
+    <Suspense fallback={<DirectorySkeleton />}>
+      <StudyRegionContent params={params} />
+    </Suspense>
+  );
+}
+
+async function StudyRegionContent({ params }: Props) {
+  const { region: slug } = await params;
+  const region = studyRegions.find((item) => item.slug === slug);
+  if (!region) notFound();
+
+  return <div className="study-region-page">
+    <section className="study-region-hero"><div className="study-region-hero-photo"><Image src={region.photo} alt={region.photoAlt} fill sizes="100vw" quality={60} preload /></div><div className="container study-region-hero-inner"><Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Study in India", href: "/study-in-india" }, { label: region.name }]} /><div className="study-region-hero-copy"><p className="eyebrow">{region.eyebrow}</p><h1 className="display">Study in <span>{region.name}</span></h1><p className="study-region-photo-label">REPLACE: approved photograph for {region.name}</p><a className="button button-primary" href="#college-directory">Explore colleges <span aria-hidden="true">&#8595;</span></a></div></div></section>
+    <section className="region-college-directory"><div className="container"><SectionHeader number="01" label="College directory" before="Find a college for your" accent="course" /><RegionDirectory regionSlug={region.slug} regionName={region.name} /></div></section>
+  </div>;
+}

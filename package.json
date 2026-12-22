@@ -1,0 +1,16 @@
+{
+  "name": "futurestep-monorepo",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix frontend run start",
+    "lint": "npm --prefix frontend run lint",
+    "cf:build": "npm --prefix frontend run cf:build",
+    "cf:deploy": "npm --prefix frontend run cf:deploy",
+    "db:seed": "node backend/scripts/seed-d1.mjs"
+  }
+}
